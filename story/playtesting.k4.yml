@@ -1,0 +1,1033 @@
+kamishibai: "4.0"
+controls:
+  keymaps:
+    production:
+      Space: navigation.nextAction
+bubbleStyles:
+  lesson:
+    maxWidth: 320
+    textLocale: ja
+    distance: 0
+    tailLength: 8
+assets:
+  PuraIdle:
+    kind: costume
+    target: Pura
+    file: assets/pura.png
+  MokoIdle:
+    kind: costume
+    target: Moko
+    file: assets/moko.png
+  Unit1:
+    kind: costume
+    file: assets/Unit1.svg
+    target: Unit1
+  Unit2:
+    kind: costume
+    file: assets/Unit2.svg
+    target: Unit2
+  Unit3:
+    kind: costume
+    file: assets/Unit3.svg
+    target: Unit3
+  Unit4:
+    kind: costume
+    file: assets/Unit4.svg
+    target: Unit4
+  Unit5:
+    kind: costume
+    file: assets/Unit5.svg
+    target: Unit5
+  Unit6:
+    kind: costume
+    file: assets/Unit6.svg
+    target: Unit6
+  AnswerA:
+    kind: costume
+    file: assets/AnswerA.svg
+    target: AnswerA
+  AnswerB:
+    kind: costume
+    file: assets/AnswerB.svg
+    target: AnswerB
+  NextUnit:
+    kind: costume
+    file: assets/NextUnit.svg
+    target: NextUnit
+  Menu:
+    kind: costume
+    file: assets/Menu.svg
+    target: Menu
+  playtestingMenu:
+    kind: backdrop
+    file: assets/playtestingMenu.svg
+  playtestingButton1:
+    kind: costume
+    file: assets/playtestingButton1.svg
+    target: Unit1
+  playtestingButton2:
+    kind: costume
+    file: assets/playtestingButton2.svg
+    target: Unit2
+  playtestingButton3:
+    kind: costume
+    file: assets/playtestingButton3.svg
+    target: Unit3
+  playtestingButton4:
+    kind: costume
+    file: assets/playtestingButton4.svg
+    target: Unit4
+  playtestingButton5:
+    kind: costume
+    file: assets/playtestingButton5.svg
+    target: Unit5
+  playtestingButton6:
+    kind: costume
+    file: assets/playtestingButton6.svg
+    target: Unit6
+  Board_playtesting_question:
+    kind: backdrop
+    file: assets/Board_playtesting_question.svg
+  Quiz_playtesting_question:
+    kind: backdrop
+    file: assets/Quiz_playtesting_question.svg
+  Recap_playtesting_question:
+    kind: backdrop
+    file: assets/Recap_playtesting_question.svg
+  Board_playtesting_observe:
+    kind: backdrop
+    file: assets/Board_playtesting_observe.svg
+  Quiz_playtesting_observe:
+    kind: backdrop
+    file: assets/Quiz_playtesting_observe.svg
+  Recap_playtesting_observe:
+    kind: backdrop
+    file: assets/Recap_playtesting_observe.svg
+  Board_playtesting_ask:
+    kind: backdrop
+    file: assets/Board_playtesting_ask.svg
+  Quiz_playtesting_ask:
+    kind: backdrop
+    file: assets/Quiz_playtesting_ask.svg
+  Recap_playtesting_ask:
+    kind: backdrop
+    file: assets/Recap_playtesting_ask.svg
+  Board_playtesting_change:
+    kind: backdrop
+    file: assets/Board_playtesting_change.svg
+  Quiz_playtesting_change:
+    kind: backdrop
+    file: assets/Quiz_playtesting_change.svg
+  Recap_playtesting_change:
+    kind: backdrop
+    file: assets/Recap_playtesting_change.svg
+  Board_playtesting_again:
+    kind: backdrop
+    file: assets/Board_playtesting_again.svg
+  Quiz_playtesting_again:
+    kind: backdrop
+    file: assets/Quiz_playtesting_again.svg
+  Recap_playtesting_again:
+    kind: backdrop
+    file: assets/Recap_playtesting_again.svg
+  Board_playtesting_iterate:
+    kind: backdrop
+    file: assets/Board_playtesting_iterate.svg
+  Quiz_playtesting_iterate:
+    kind: backdrop
+    file: assets/Quiz_playtesting_iterate.svg
+  Recap_playtesting_iterate:
+    kind: backdrop
+    file: assets/Recap_playtesting_iterate.svg
+actors:
+  Pura: PuraIdle
+  Moko: MokoIdle
+  Unit1: Unit1
+  Unit2: Unit2
+  Unit3: Unit3
+  Unit4: Unit4
+  Unit5: Unit5
+  Unit6: Unit6
+  AnswerA: AnswerA
+  AnswerB: AnswerB
+  NextUnit: NextUnit
+  Menu: Menu
+cover:
+  backdrop: playtestingMenu
+scenes:
+  menu:
+    - stage: playtestingMenu
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.hide: {}
+    - Moko.hide: {}
+    - Unit1.show:
+        skin: playtestingButton1
+        x: -112
+        y: 55
+        scale: 100
+    - Unit2.show:
+        skin: playtestingButton2
+        x: 112
+        y: 55
+        scale: 100
+    - Unit3.show:
+        skin: playtestingButton3
+        x: -112
+        y: -12
+        scale: 100
+    - Unit4.show:
+        skin: playtestingButton4
+        x: 112
+        y: -12
+        scale: 100
+    - Unit5.show:
+        skin: playtestingButton5
+        x: -112
+        y: -79
+        scale: 100
+    - Unit6.show:
+        skin: playtestingButton6
+        x: 112
+        y: -79
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_menu
+    - goto: menu
+  question_intro:
+    - stage: Board_playtesting_question
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 友だちに感想を聞くよ。「楽しいでしょ？」。
+        seconds: 4.8
+        styles:
+          - lesson
+    - Pura.say:
+        text: 質問が先に答えを教えているよ。今回は、初めて遊ぶ人が説明なしでGを押すと気づくかを見よう。
+        seconds: 8.7
+        styles:
+          - lesson
+    - Pura.say:
+        text: 好き嫌いも大事だけど、操作が伝わったかを知りたいときは「どこを見た」「何を押した」のような観察を決めておく。
+        seconds: 10.1
+        styles:
+          - lesson
+    - goto: question_quiz
+  question_quiz:
+    - stage: Quiz_playtesting_question
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_question_quiz
+    - goto: question_quiz
+  question_retry:
+    - stage: Quiz_playtesting_question
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: question_quiz
+  question_yes:
+    - stage: Recap_playtesting_question
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 知りたいことを具体的にすると、次に変える場所を見つけやすい。
+        seconds: 6.2
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_question_yes
+    - goto: menu
+  observe_intro:
+    - stage: Board_playtesting_observe
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 止まった！ ぼくが説明する、今すぐGだよ！
+        seconds: 4.8
+        styles:
+          - lesson
+    - Pura.say:
+        text: 今回は案内が伝わるかを見るので、まず本人が何をするか待とう。困ったらやめられると最初に伝えておく。
+        seconds: 9.3
+        styles:
+          - lesson
+    - Pura.say:
+        text: 「左上を見てからSpaceを押した」は観察。「たぶん嫌い」は推測。分けてメモすると、直す理由が分かりやすい。
+        seconds: 10.1
+        styles:
+          - lesson
+    - goto: observe_quiz
+  observe_quiz:
+    - stage: Quiz_playtesting_observe
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_observe_quiz
+    - goto: observe_quiz
+  observe_retry:
+    - stage: Quiz_playtesting_observe
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: observe_quiz
+  observe_yes:
+    - stage: Recap_playtesting_observe
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 行動を短く書けば、別の人も同じ改善の案を考えられる。
+        seconds: 5.6
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_observe_yes
+    - goto: menu
+  ask_intro:
+    - stage: Board_playtesting_ask
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: Gキーの説明があれば絶対できたよね？
+        seconds: 4.5
+        styles:
+          - lesson
+    - Pura.say:
+        text: まず「何をすると始まると思った？」「どこを見た？」と聞く。こちらが思った理由と、遊んだ人の理由は違うかもしれない。
+        seconds: 10.6
+        styles:
+          - lesson
+    - Pura.say:
+        text: 説明を読まなかったのか、見えていなかったのか、ボタンだと思ったのか。観察したことに質問を足して確かめる。
+        seconds: 9.8
+        styles:
+          - lesson
+    - goto: ask_quiz
+  ask_quiz:
+    - stage: Quiz_playtesting_ask
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_ask_quiz
+    - goto: ask_quiz
+  ask_retry:
+    - stage: Quiz_playtesting_ask
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: ask_quiz
+  ask_yes:
+    - stage: Recap_playtesting_ask
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 思ったことを自由に答えられる質問なら、こちらの予想と違う理由も出てくる。
+        seconds: 7.2
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_ask_yes
+    - goto: menu
+  change_intro:
+    - stage: Board_playtesting_change
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 説明を増やすついでに、音もキーも背景も変えたよ。
+        seconds: 5.3
+        styles:
+          - lesson
+    - Pura.say:
+        text: 変えすぎると何が効いたか分からない。まず案内文を「Gキーで星を出す」にして、キーやルールは保とう。
+        seconds: 9.3
+        styles:
+          - lesson
+    - Pura.say:
+        text: 練習ではHで案内係を一度出せる。案内がある状態を見せ、どう遊ぼうと思うか比べる。案内スプライトは数秒で消えるよ。
+        seconds: 10.4
+        styles:
+          - lesson
+    - broadcastMessageAndWait: lesson:playtesting_change
+    - goto: change_quiz
+  change_quiz:
+    - stage: Quiz_playtesting_change
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_change_quiz
+    - goto: change_quiz
+  change_retry:
+    - stage: Quiz_playtesting_change
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: change_quiz
+  change_yes:
+    - stage: Recap_playtesting_change
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 一つ変えると、前と後の違いを説明しやすい。
+        seconds: 4.8
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_change_yes
+    - goto: menu
+  again_intro:
+    - stage: Board_playtesting_again
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 一人目はもうGを知ってるから、改良版はすぐできた！
+        seconds: 5.4
+        styles:
+          - lesson
+    - Pura.say:
+        text: 同じ人は一度学ぶと覚えている。最初の気づき方を比べるなら、できれば初めての別の人に同じ手順で試してもらう。
+        seconds: 9.9
+        styles:
+          - lesson
+    - Pura.say:
+        text: 同じ人に頼む場合は、案内が見やすくなったかなど、覚えていても聞ける質問を選ぶ。試した条件も記録する。
+        seconds: 9.5
+        styles:
+          - lesson
+    - goto: again_quiz
+  again_quiz:
+    - stage: Quiz_playtesting_again
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_again_quiz
+    - goto: again_quiz
+  again_retry:
+    - stage: Quiz_playtesting_again
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: again_quiz
+  again_yes:
+    - stage: Recap_playtesting_again
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 試す相手と条件をそろえると、改良の効果を判断しやすい。
+        seconds: 5.8
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_again_yes
+    - goto: menu
+  iterate_intro:
+    - stage: Board_playtesting_iterate
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 友だち三人の意見を全部取り入れよう。
+        seconds: 4.5
+        styles:
+          - lesson
+    - Pura.say:
+        text: 意見を並べて、同じ困りごとが繰り返し出るか、今回の目標に合うか考えよう。まず一つだけ選ぶ。
+        seconds: 8.7
+        styles:
+          - lesson
+    - Pura.say:
+        text: 「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残せば、次の改良を考える材料になる。
+        seconds: 9.3
+        styles:
+          - lesson
+    - goto: iterate_quiz
+  iterate_quiz:
+    - stage: Quiz_playtesting_iterate
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_iterate_quiz
+    - goto: iterate_quiz
+  iterate_retry:
+    - stage: Quiz_playtesting_iterate
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: iterate_quiz
+  iterate_yes:
+    - stage: Recap_playtesting_iterate
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
+        seconds: 6.1
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:playtesting_iterate_yes
+    - goto: menu

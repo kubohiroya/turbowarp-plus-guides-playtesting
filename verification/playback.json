@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "headless": true,
+  "editorRevision": "2a2791fb675ceae88dcfb485909814f3aa20ad83",
+  "artifact": {
+    "filename": "playtesting-4.0.sb3",
+    "bytes": 5244134,
+    "sha256": "7fa92c5a60c05d894aa93b23c075f535695076b30f2250fbb5a5c0d40b12604b"
+  },
+  "checks": [
+    {
+      "practice": [
+        "G creates five star clones and releases them",
+        "H shows the instruction and hides it after three seconds"
+      ]
+    },
+    {
+      "unit": "question",
+      "route": "next unit and green-flag reset"
+    },
+    {
+      "unit": "question",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "next unit"
+      ]
+    },
+    {
+      "unit": "observe",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "ask",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "change",
+      "guide": "click"
+    },
+    {
+      "unit": "change",
+      "guide": "X skip"
+    },
+    {
+      "unit": "change",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "again",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    },
+    {
+      "unit": "iterate",
+      "paths": [
+        "selected",
+        "retry",
+        "correct",
+        "menu"
+      ]
+    }
+  ],
+  "errors": []
+}
