@@ -23,8 +23,8 @@
   },
   "artifact": {
     "filename": "playtesting-4.0.sb3",
-    "bytes": 5217776,
-    "sha256": "942b7f5b29aaffa1b93c68f3d6f8c0f51b299a366e6660098053dde499fe27d5"
+    "bytes": 2481004,
+    "sha256": "92a89fa9a46bf6f6b047e1e27b4d5c27ad92a4bb060afc5348104365fa418f06"
   },
   "units": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "unit": "observe",
-      "dialogueSeconds": 30
+      "dialogueSeconds": 39
     },
     {
       "unit": "ask",
