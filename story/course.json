@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "playtesting",
+  "title": "プラとモコのプレイテスト講座",
+  "summary": "遊び手の行動と言葉を分けて記録し、一つの変更を同じ条件で試します。",
+  "legacyName": "playtesting",
+  "extraSources": [],
+  "lessons": [
+    {
+      "id": "playtesting-question",
+      "unit": "question",
+      "file": "question.json",
+      "source": "lessons/playtesting-question.k4.yml",
+      "presentation": "lessons/playtesting-question.presentation.json"
+    },
+    {
+      "id": "playtesting-observe",
+      "unit": "observe",
+      "file": "observe.json",
+      "source": "lessons/playtesting-observe.k4.yml",
+      "presentation": "lessons/playtesting-observe.presentation.json"
+    },
+    {
+      "id": "playtesting-ask",
+      "unit": "ask",
+      "file": "ask.json",
+      "source": "lessons/playtesting-ask.k4.yml",
+      "presentation": "lessons/playtesting-ask.presentation.json"
+    },
+    {
+      "id": "playtesting-change",
+      "unit": "change",
+      "file": "change.json",
+      "source": "lessons/playtesting-change.k4.yml",
+      "presentation": "lessons/playtesting-change.presentation.json"
+    },
+    {
+      "id": "playtesting-again",
+      "unit": "again",
+      "file": "again.json",
+      "source": "lessons/playtesting-again.k4.yml",
+      "presentation": "lessons/playtesting-again.presentation.json"
+    },
+    {
+      "id": "playtesting-iterate",
+      "unit": "iterate",
+      "file": "iterate.json",
+      "source": "lessons/playtesting-iterate.k4.yml",
+      "presentation": "lessons/playtesting-iterate.presentation.json"
+    }
+  ]
+}

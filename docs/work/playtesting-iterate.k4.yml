@@ -1,0 +1,133 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: プレイテスト：次に変えることを決める
+  summary: 観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: 観察メモが増えたけれど、次に何を変えるか決められなくなった。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: 多くの案を一度に入れず、目的に影響する問題から一つ選びたいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: うん。根拠と次の確認方法を一緒に書きたい。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: 友だち三人の意見を全部取り入れよう。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 意見を並べて、同じ困りごとが繰り返し出るか、今回の目標に合うか考えよう。まず一つだけ選ぶ。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-2
+        text: 「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残せば、次の改良を考える材料になる。
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「次に変えることを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: 観察した事実を並べ、最初の操作を妨げた問題を選ぼう。作者の好みだけの変更とは分ける。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: 「案内が消えてから読み始めた」なら、次は表示時間だけを変える案を考えるね。どの結果になればよいか先に書く。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: Gの星の数など他の条件を保って変更し、同じ問いで再び観察しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 保存した版、変えた点、実際に確認した結果、次に残した問いを記録するね。Gitや配布講座の版管理と組み合わせられるよ。
+        waitFor: advance
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          この場面で試すなら、どちら？
+          A：出た意見をすべて一度に反映する
+          B：同じ困りごとに関わる変更を選ぶ
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: B。遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: 実際に試していない改善を、効果があったと書かない。予定と結果を分ける。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: すべての指摘を採用する必要はない。目的・制約・観察結果から今回扱う範囲を決める。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null

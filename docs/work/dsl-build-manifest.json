@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "course": "playtesting",
+  "app": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "artifacts": [
+    {
+      "filename": "playtesting-question-4.0.sb3",
+      "bytes": 1845541,
+      "sha256": "479397d725d50ec51813856f184b55eadbc8bae36a398b659a4a5b942db2c18a",
+      "source": "story/lessons/playtesting-question.k4.yml",
+      "sourceSha256": "d9f7d063f12ce5709b99b2408492591daa4cce4d5dd61243fb09308ca286d484",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：何を知りたい？",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "playtesting-observe-4.0.sb3",
+      "bytes": 1845836,
+      "sha256": "6d23ad7060eebb1077472dd3bc609d0aeb3cd33670e8806026168a0219c7d025",
+      "source": "story/lessons/playtesting-observe.k4.yml",
+      "sourceSha256": "d88a7a39f4b99f0c02ac557cd6228332cb3ec7448bf0ab8bb0b192e20215a56c",
+      "sections": 4,
+      "speeches": 19,
+      "targets": [
+        "Stage",
+        "講座：黙って見てみる",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "playtesting-ask-4.0.sb3",
+      "bytes": 1845453,
+      "sha256": "0423a4cbf5fac99b07a49a8082dd58429034a493b1c1638791e7982099e9acf2",
+      "source": "story/lessons/playtesting-ask.k4.yml",
+      "sourceSha256": "562ffb64b3f0df626bd42a10c46275ab972a0c6f065fe2152b8fdafabb4edb5a",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：遊び手の言葉を聞く",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "playtesting-change-4.0.sb3",
+      "bytes": 1845896,
+      "sha256": "aeb76a72922313ad091a247f7ee47639204c39f08dbd728c451778fd53a8aa31",
+      "source": "story/lessons/playtesting-change.k4.yml",
+      "sourceSha256": "a24b57eb32a1a636b26e28062640e70bb4e12bbd78d08cebfd176c0cb8da2963",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：一度に一つ直す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "playtesting-again-4.0.sb3",
+      "bytes": 1845497,
+      "sha256": "80e3b02e444d9e63caa4772391cbe6571420f44fd5f2a5c8e57b51ad6a1f4dbe",
+      "source": "story/lessons/playtesting-again.k4.yml",
+      "sourceSha256": "c9eeeea16f2c1432a7eaf64ffdc43b161e33e09bfbc6889d231760de3fd8c2c5",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：もう一度試してもらう",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "playtesting-iterate-4.0.sb3",
+      "bytes": 1845708,
+      "sha256": "17b4c61e9d558fa26475060bdcbb3655f9a18a7d8574ad7fbb139fda98ab1b71",
+      "source": "story/lessons/playtesting-iterate.k4.yml",
+      "sourceSha256": "e67e4855c891574c29e75e6605870b3a839a1a54f877c56a6bad47a83d7147cd",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：次に変えることを決める",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "playtesting-4.0.sb3",
+      "bytes": 1883812,
+      "sha256": "a58319c583f321a42c3823c74d6bf3aa1a8f1c5587f9f1cd2a9cd6b18d79e54f",
+      "source": "story/playtesting.k4.yml",
+      "sourceSha256": "065f621328f161d81d77bff2db0bb7f828271ea4e36d94e2093da3e48c4306b9",
+      "sections": 24,
+      "speeches": 109,
+      "targets": [
+        "Stage",
+        "講座：何を知りたい？",
+        "講座：黙って見てみる",
+        "講座：遊び手の言葉を聞く",
+        "講座：一度に一つ直す",
+        "講座：もう一度試してもらう",
+        "講座：次に変えることを決める",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
+    }
+  ]
+}
