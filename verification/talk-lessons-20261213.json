@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-13",
+  "issue": "https://github.com/kubohiroya/turbowarp-plus-guides-intro/issues/5#issuecomment-7661821655",
+  "course": "playtesting",
+  "base": "e476a9f97a94ba54d0e5b5f4defb669efaca69fa",
+  "branch": "feat/guide/structured-lessons",
+  "guideBase": "a8f7142424fd8d1ed70645f6a53278f482a22551",
+  "guideHostSHA256": "713bfb8ab245c76c92db31f6bdf3c58c196e60adea2053462b20d0449e8947c1",
+  "editorBase": "32cd7e555616198e3995e9c2055a1e13848a876d",
+  "scratchGui": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+  "scratchVm": "bf7040f667a15bd93b0149085311bd1655a9af1a",
+  "static": {
+    "course": "playtesting",
+    "lessons": 6,
+    "sections": 24,
+    "steps": 109,
+    "references": 36,
+    "blocks": 210,
+    "status": "passed"
+  },
+  "nativeUnits": [
+    {
+      "id": "playtesting-question",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0,
+        "案内文": ""
+      }
+    },
+    {
+      "id": "playtesting-observe",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0,
+        "案内文": ""
+      }
+    },
+    {
+      "id": "playtesting-ask",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0,
+        "案内文": ""
+      }
+    },
+    {
+      "id": "playtesting-change",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0,
+        "案内文": "Gキーで星を出す"
+      }
+    },
+    {
+      "id": "playtesting-again",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0,
+        "案内文": "Gキーで星を出す"
+      }
+    },
+    {
+      "id": "playtesting-iterate",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0,
+        "案内文": "Gキーで星を出す"
+      }
+    }
+  ],
+  "generatedManifestSHA256": "5773f4de1c0b6c88c9d02ae4312303c6c1da2cccab0d49377e2873315a029330",
+  "scope": "共通画面、実VMへの追加・選択、実ピクセル、使い方セクションの案内先、練習コードの値、停止と再オン、既存作品の保持をヘッドレスで確認。GitHub認証・push・別の人によるプレイテストなど外部操作の完了は主張しない。",
+  "publication": "未実施"
+}

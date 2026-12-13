@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "course": "playtesting",
+  "title": "プレイテスト",
+  "lessons": [
+    {
+      "id": "playtesting-question",
+      "unit": "question",
+      "title": "プレイテスト：何を知りたい？",
+      "summary": "作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。",
+      "file": "question.json"
+    },
+    {
+      "id": "playtesting-observe",
+      "unit": "observe",
+      "title": "プレイテスト：黙って見てみる",
+      "summary": "見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。",
+      "file": "observe.json"
+    },
+    {
+      "id": "playtesting-ask",
+      "unit": "ask",
+      "title": "プレイテスト：遊び手の言葉を聞く",
+      "summary": "答えを誘導しない質問で、遊び手が期待していたことを聞けます。",
+      "file": "ask.json"
+    },
+    {
+      "id": "playtesting-change",
+      "unit": "change",
+      "title": "プレイテスト：一度に一つ直す",
+      "summary": "操作ルールを保って案内文だけを変え、その変更の効果を比べられます。",
+      "file": "change.json"
+    },
+    {
+      "id": "playtesting-again",
+      "unit": "again",
+      "title": "プレイテスト：もう一度試してもらう",
+      "summary": "変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認できます。",
+      "file": "again.json"
+    },
+    {
+      "id": "playtesting-iterate",
+      "unit": "iterate",
+      "title": "プレイテスト：次に変えることを決める",
+      "summary": "観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。",
+      "file": "iterate.json"
+    }
+  ]
+}
