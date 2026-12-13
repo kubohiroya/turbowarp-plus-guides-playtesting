@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "id": "playtesting-question",
+  "title": "プレイテスト：何を知りたい？",
+  "summary": "作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。",
+  "sprite": "assets/question.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "遊んでもらったけれど、何を見ればよいか決めずに感想だけ聞いてしまった。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "最初の操作が分かるかなど、具体的な一場面を観察したいのかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。説明なしで星を出す操作を見つけられるか知りたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "友だちに感想を聞くよ。「楽しいでしょ？」。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "質問が先に答えを教えているよ。今回は、初めて遊ぶ人が説明なしでGを押すと気づくかを見よう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "好き嫌いも大事だけど、操作が伝わったかを知りたいときは「どこを見た」「何を押した」のような観察を決めておく。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「何を知りたい？」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-question"
+            },
+            {
+              "label": "機能ガイド：実行画面",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/stage/"
+            },
+            {
+              "label": "機能ガイド：保存",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/save/"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "問いを「初めての人が、案内なしでGキーを使って星を出せるか」と書こう。楽しさ全体とは別の問いだよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "講座用スプライトのGをコード画面でクリックし、5個の星が出ることを作者側で確認するね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "案内文が空の状態で実行画面を見せ、遊び手に試してもらう。どの操作から始めたかを、答えを先に教えずに記録しよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "一人で試した場合は操作確認だけと記すね。初めての遊び手の反応を実際に観察したことにはしない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "この場面で試すなら、どちら？\nA：最初に何を押したかを見る\nB：楽しいはずと先に伝える\n自分の答えを考えてから「次」で説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。知りたいことを具体的にすると、次に変える場所を見つけやすい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "遊び手が使う入力機器や、実行画面にフォーカスがあるかも条件に含める。キーボードがない環境へ同じ試し方を要求しない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "困っている人を長く放置しない。打ち切る条件や説明するタイミングを先に決め、助言した事実も記録する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "操作した場所と結果を自分で確かめるね。\n知りたいことを具体的にすると、次に変える場所を見つけやすい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-question"
+            },
+            {
+              "label": "機能ガイド：実行画面",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/stage/"
+            },
+            {
+              "label": "機能ガイド：保存",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/save/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

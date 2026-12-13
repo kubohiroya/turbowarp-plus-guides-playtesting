@@ -1,0 +1,62 @@
+[
+  {
+    "id": "playtesting-question",
+    "fixture": "assets/question.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "playtesting-observe",
+    "fixture": "assets/observe.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "playtesting-ask",
+    "fixture": "assets/ask.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "playtesting-change",
+    "fixture": "assets/change.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "playtesting-again",
+    "fixture": "assets/again.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "playtesting-iterate",
+    "fixture": "assets/iterate.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  }
+]

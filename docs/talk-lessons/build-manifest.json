@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "course": "playtesting",
+  "lessons": 6,
+  "sources": {
+    "story/lesson.ts": "f2737844e092e318d35c2b4d1c7355844bb96ccb5ccfb79023afba48e27b032e",
+    "story/talk-lessons.json": "19eb77cb8191c2964b3eccfd211c049a191860cc0d6a14f1509597c958b9a964",
+    "scripts/build-talk-lessons.ts": "679eb9c68a646e3940d1991c8a0ea94c9987c71aea83a7de16fb25527d7d8a38",
+    "scripts/talk-sprite-builder.ts": "679dff554ac95afc2483bbdf19c807000b6181b89df1af304deb30d58c0c897f",
+    "scripts/talk-star-practice.ts": "608d9fce03c4d17639683fdb26c31fc4ebfb8bed504ba8af075470f14f112302",
+    "exercises/talk/practice.ts": "eccfe89161383307ead23a9f0f9c0f6f8400b1ddd02557d7b79be23cfe3e133b",
+    "story/assets/pura-explain.png": "dba18c3e6a36ad4878ea00ef523facffec7242d4a045935d491852ccd17068c4",
+    "story/assets/moko-think.png": "e63c011190b84cdc3acd0edc1737cde517c068e94cebe772e905f81203306831",
+    "story/assets/moko-celebrate.png": "1a17f3aece81f6ced883104ca13f8543d446d57bbe1775e8aa3784ad9c71d7a8"
+  },
+  "files": {
+    "index.json": "96bf285d7a458cc92a5264e1ec678bb11503f2a201bbc82f4c0262509d91d632",
+    "index.html": "d58cd4bfad6b5b95f61689f3f2c16e716a53c03eea3a1679f1c765563b86b246",
+    "../index.html": "f0592c091b2e4ce8f553bf33c78bc5ace62a18e0b27dda0c64aac6ea5e7cd35c",
+    "practice-checks.json": "fafaf9e68c88670f166a1d791080a753bdf86102842dd77a336805bd9a0ca6c8",
+    "question.json": "1122fa3aa76e460ca1e83455f3ab05445d5cd30fcab12c1e868778711fde6d9e",
+    "observe.json": "8369d35fc2638f569d34bd28a6332c2282f0474be225503ce3b5cdbaf8327ae1",
+    "ask.json": "4b532dd79d5a586de7d1ccca5ac3c055de01d9c042f39c9461d6a99698676d85",
+    "change.json": "47f1f10c41b66fb89a320d2e3fe5b5640298764bf203c04178026459478851aa",
+    "again.json": "5493c9b7566e11216e2958df65a0cb361149edb47e67f777ac35d1e1264622d1",
+    "iterate.json": "50d1f5428fc68063f299393c54198007e1c50a7e8ba77ef71e1bc853c41c750b",
+    "assets/again.sprite3": "60e897308d0162291362d99bedb7758638ec0a8fe5675715554ea099df8f5e05",
+    "assets/ask.sprite3": "1fb38968cd00ba1d1ab317b79f788665cf294cb0f58fb653db2e0510af5f5b17",
+    "assets/change.sprite3": "0ff68e6e806af8224c48eba02cbd654cb7aae1e1704237ec38331c7d20c99560",
+    "assets/iterate.sprite3": "eff3c9d6feaba7ba6a07c7ac355dedd33630ce03c97c724115a889530c42a80a",
+    "assets/moko-celebrate.png": "1a17f3aece81f6ced883104ca13f8543d446d57bbe1775e8aa3784ad9c71d7a8",
+    "assets/moko-think.png": "e63c011190b84cdc3acd0edc1737cde517c068e94cebe772e905f81203306831",
+    "assets/moko.sprite3": "c1bf5dfb13276a15af9c8655c75455ec89899523b016ba10bb37105ed20f0a98",
+    "assets/observe.sprite3": "60ef58c7be0f73850135526f1a9e2c2c54305fade26f9da41e3643149e17dac6",
+    "assets/pura-explain.png": "dba18c3e6a36ad4878ea00ef523facffec7242d4a045935d491852ccd17068c4",
+    "assets/pura.sprite3": "a98b24381698fe46103da8b949f2f391fdbef431e9f2d8ae5f1e454fc2496e13",
+    "assets/question.sprite3": "647803d2a5b3c00f6d0fa6eca0cf3e3dea6011eabb49b13399ece4a1975c748e"
+  }
+}
