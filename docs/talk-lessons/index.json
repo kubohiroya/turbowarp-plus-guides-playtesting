@@ -1,49 +1,73 @@
 {
   "version": 1,
   "course": "playtesting",
-  "title": "プレイテスト",
+  "title": "プラとモコのプレイテスト講座",
   "lessons": [
     {
       "id": "playtesting-question",
       "unit": "question",
+      "file": "question.json",
+      "source": "lessons/playtesting-question.k4.yml",
+      "presentation": "lessons/playtesting-question.presentation.json",
       "title": "プレイテスト：何を知りたい？",
       "summary": "作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。",
-      "file": "question.json"
+      "project": "../work/playtesting-question-4.0.sb3",
+      "script": "../work/playtesting-question.k4.yml"
     },
     {
       "id": "playtesting-observe",
       "unit": "observe",
+      "file": "observe.json",
+      "source": "lessons/playtesting-observe.k4.yml",
+      "presentation": "lessons/playtesting-observe.presentation.json",
       "title": "プレイテスト：黙って見てみる",
       "summary": "見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。",
-      "file": "observe.json"
+      "project": "../work/playtesting-observe-4.0.sb3",
+      "script": "../work/playtesting-observe.k4.yml"
     },
     {
       "id": "playtesting-ask",
       "unit": "ask",
+      "file": "ask.json",
+      "source": "lessons/playtesting-ask.k4.yml",
+      "presentation": "lessons/playtesting-ask.presentation.json",
       "title": "プレイテスト：遊び手の言葉を聞く",
       "summary": "答えを誘導しない質問で、遊び手が期待していたことを聞けます。",
-      "file": "ask.json"
+      "project": "../work/playtesting-ask-4.0.sb3",
+      "script": "../work/playtesting-ask.k4.yml"
     },
     {
       "id": "playtesting-change",
       "unit": "change",
+      "file": "change.json",
+      "source": "lessons/playtesting-change.k4.yml",
+      "presentation": "lessons/playtesting-change.presentation.json",
       "title": "プレイテスト：一度に一つ直す",
       "summary": "操作ルールを保って案内文だけを変え、その変更の効果を比べられます。",
-      "file": "change.json"
+      "project": "../work/playtesting-change-4.0.sb3",
+      "script": "../work/playtesting-change.k4.yml"
     },
     {
       "id": "playtesting-again",
       "unit": "again",
+      "file": "again.json",
+      "source": "lessons/playtesting-again.k4.yml",
+      "presentation": "lessons/playtesting-again.presentation.json",
       "title": "プレイテスト：もう一度試してもらう",
       "summary": "変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認できます。",
-      "file": "again.json"
+      "project": "../work/playtesting-again-4.0.sb3",
+      "script": "../work/playtesting-again.k4.yml"
     },
     {
       "id": "playtesting-iterate",
       "unit": "iterate",
+      "file": "iterate.json",
+      "source": "lessons/playtesting-iterate.k4.yml",
+      "presentation": "lessons/playtesting-iterate.presentation.json",
       "title": "プレイテスト：次に変えることを決める",
       "summary": "観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。",
-      "file": "iterate.json"
+      "project": "../work/playtesting-iterate-4.0.sb3",
+      "script": "../work/playtesting-iterate.k4.yml"
     }
   ]
 }

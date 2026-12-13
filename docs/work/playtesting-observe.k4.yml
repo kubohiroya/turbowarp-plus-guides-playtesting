@@ -1,0 +1,137 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: プレイテスト：黙って見てみる
+  summary: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: 止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: 観察できたことと、自分の解釈を別の欄へ書きたいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: そう。何を見て、何を押したかから記録したい。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: 止まった！ ぼくが説明する、今すぐGだよ！
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 今回は案内が伝わるかを見るので、まず本人が何をするか待とう。困ったらやめられると最初に伝えておく。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-2
+        text: 「左上を見てからSpaceを押した」は観察。「たぶん嫌い」は推測。分けてメモすると、直す理由が分かりやすい。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-3
+        text: 「短い時間に二回押した」は見えたこと。「入口に迷ったかも」は仮説。別々に書いておこう。
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「黙って見てみる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: 実行画面と入力条件を揃え、「最初の操作」「結果」「発言」「作者の推測」の欄を用意しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: 遊び手がクリックした場所や押したキーを、見えた順に書くね。G以外で星が出ない場合も、そのまま事実として残す。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: 星が出たら、五つ見えたか、消えるまで気づいたかを観察しよう。作者の説明を挟んだ場合は、その箇所も書く。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 「3秒操作しなかった」と「迷ったように見えた」を分けて読み返すね。理由は次の質問で本人に確かめる。
+        waitFor: advance
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          この場面で試すなら、どちら？
+          A：たぶん遊ぶ気がない
+          B：Spaceを押し、そのあと何もしなかった
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: B。行動を短く書けば、別の人も同じ改善の案を考えられる。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: 記録や録画を共有する場合は、遊び手に目的と扱いを伝える。必要のない個人情報を集めない。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: 作者が操作を代わると、遊び手が自力でできたかは分からなくなる。助けた場合は条件が変わったと記録する。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          行動を短く書けば、別の人も同じ改善の案を考えられる。
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null

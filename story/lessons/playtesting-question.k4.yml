@@ -1,0 +1,133 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: プレイテスト：何を知りたい？
+  summary: 作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: 遊んでもらったけれど、何を見ればよいか決めずに感想だけ聞いてしまった。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: 最初の操作が分かるかなど、具体的な一場面を観察したいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: うん。説明なしで星を出す操作を見つけられるか知りたい。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: 友だちに感想を聞くよ。「楽しいでしょ？」。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 質問が先に答えを教えているよ。今回は、初めて遊ぶ人が説明なしでGを押すと気づくかを見よう。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-2
+        text: 好き嫌いも大事だけど、操作が伝わったかを知りたいときは「どこを見た」「何を押した」のような観察を決めておく。
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「何を知りたい？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: 問いを「初めての人が、案内なしでGキーを使って星を出せるか」と書こう。楽しさ全体とは別の問いだよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: 講座用スプライトのGをコード画面でクリックし、5個の星が出ることを作者側で確認するね。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: 案内文が空の状態で実行画面を見せ、遊び手に試してもらう。どの操作から始めたかを、答えを先に教えずに記録しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 一人で試した場合は操作確認だけと記すね。初めての遊び手の反応を実際に観察したことにはしない。
+        waitFor: advance
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          この場面で試すなら、どちら？
+          A：最初に何を押したかを見る
+          B：楽しいはずと先に伝える
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: A。知りたいことを具体的にすると、次に変える場所を見つけやすい。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: 遊び手が使う入力機器や、実行画面にフォーカスがあるかも条件に含める。キーボードがない環境へ同じ試し方を要求しない。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: 困っている人を長く放置しない。打ち切る条件や説明するタイミングを先に決め、助言した事実も記録する。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          知りたいことを具体的にすると、次に変える場所を見つけやすい。
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null

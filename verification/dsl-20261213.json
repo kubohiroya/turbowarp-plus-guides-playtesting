@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "course": "playtesting",
+  "baseCommit": "91b47ac6000bd12a836b44250f78be8024f6a8a8",
+  "branch": "codex/guide/all-tutorial-dsl",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "lessons": 6,
+  "sections": 24,
+  "speeches": 109,
+  "references": 36,
+  "wordingChanges": 13,
+  "contentParity": "All original speech IDs, actors, order, stamps, links and placement retained; only documented wording adapted to native playback.",
+  "practiceSprites": "Original practice target JSON and every asset matched the pre-migration git contents.",
+  "staticChecks": {
+    "talk": "passed",
+    "dslTests": 6,
+    "gitDiffCheck": "passed"
+  },
+  "headless": {
+    "editorCommit": "88477f07cbf7d0799e987595a18998cbaf904126",
+    "guiCommit": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+    "artifacts": [
+      {
+        "course": "playtesting",
+        "artifact": "playtesting-question-4.0.sb3",
+        "source": "story/lessons/playtesting-question.k4.yml",
+        "sha256": "479397d725d50ec51813856f184b55eadbc8bae36a398b659a4a5b942db2c18a",
+        "fullFlow": true,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "playtesting",
+        "artifact": "playtesting-ask-4.0.sb3",
+        "source": "story/lessons/playtesting-ask.k4.yml",
+        "sha256": "0423a4cbf5fac99b07a49a8082dd58429034a493b1c1638791e7982099e9acf2",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "playtesting",
+        "artifact": "playtesting-again-4.0.sb3",
+        "source": "story/lessons/playtesting-again.k4.yml",
+        "sha256": "80e3b02e444d9e63caa4772391cbe6571420f44fd5f2a5c8e57b51ad6a1f4dbe",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "playtesting",
+        "artifact": "playtesting-4.0.sb3",
+        "source": "story/playtesting.k4.yml",
+        "sha256": "a58319c583f321a42c3823c74d6bf3aa1a8f1c5587f9f1cd2a9cd6b18d79e54f",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "playtesting",
+        "artifact": "playtesting-observe-4.0.sb3",
+        "source": "story/lessons/playtesting-observe.k4.yml",
+        "sha256": "6d23ad7060eebb1077472dd3bc609d0aeb3cd33670e8806026168a0219c7d025",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "playtesting",
+        "artifact": "playtesting-change-4.0.sb3",
+        "source": "story/lessons/playtesting-change.k4.yml",
+        "sha256": "aeb76a72922313ad091a247f7ee47639204c39f08dbd728c451778fd53a8aa31",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "playtesting",
+        "artifact": "playtesting-iterate-4.0.sb3",
+        "source": "story/lessons/playtesting-iterate.k4.yml",
+        "sha256": "17b4c61e9d558fa26475060bdcbb3655f9a18a7d8574ad7fbb139fda98ab1b71",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      }
+    ],
+    "errors": [],
+    "scope": "Every unit and combined course: editable source, direct start, default triangle, stable pair. Full dialogue playback for the first unit of each course and keyword search.",
+    "documentEditor": {
+      "version": "0.4.1",
+      "shasum": "3e7a81de8421cdfb6018bd808b71dbe0dbf9602a",
+      "integrity": "sha512-jmBlO5OY6YfiqOySCmQk97k8nBN2qgHYGLfyfteSu+eW4tgiCTzCDeI6+73RKW3ZDTggWL2RP6AwxsvijfTngw==",
+      "runtimeFilesMatchLocalPreview": true,
+      "provenance": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@kubohiroya%2fturbowarp-document-editor@0.4.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      }
+    },
+    "previewSnapshot": "1797150744198-c0657051"
+  },
+  "runtime": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "publication": "Built from the published App package and official SB3; every archive matches the headless-tested bytes. PR and Pages publication are tracked in GitHub.",
+  "publishedArtifactParity": {
+    "appRelease": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.91",
+    "appCommit": "4be764e233247b71897928ad0dd59a82592902b2",
+    "allCourseArchivesMatchBrowserTestedBytes": true,
+    "sha256": {
+      "playtesting-question-4.0.sb3": "479397d725d50ec51813856f184b55eadbc8bae36a398b659a4a5b942db2c18a",
+      "playtesting-observe-4.0.sb3": "6d23ad7060eebb1077472dd3bc609d0aeb3cd33670e8806026168a0219c7d025",
+      "playtesting-ask-4.0.sb3": "0423a4cbf5fac99b07a49a8082dd58429034a493b1c1638791e7982099e9acf2",
+      "playtesting-change-4.0.sb3": "aeb76a72922313ad091a247f7ee47639204c39f08dbd728c451778fd53a8aa31",
+      "playtesting-again-4.0.sb3": "80e3b02e444d9e63caa4772391cbe6571420f44fd5f2a5c8e57b51ad6a1f4dbe",
+      "playtesting-iterate-4.0.sb3": "17b4c61e9d558fa26475060bdcbb3655f9a18a7d8574ad7fbb139fda98ab1b71",
+      "playtesting-4.0.sb3": "a58319c583f321a42c3823c74d6bf3aa1a8f1c5587f9f1cd2a9cd6b18d79e54f"
+    }
+  }
+}
