@@ -2,114 +2,120 @@
   "version": 1,
   "course": "playtesting",
   "app": {
-    "version": "4.0.91",
-    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
-    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "version": "4.0.102",
+    "baseSha256": "5f4b558b2e2ee140d07f9e5ff9972cb105b5a1ad728896a5434a851875e0729f",
+    "runtimeSha256": "79b0cb408c2f8ef72bf7bfa97e3501657059a1183ff68889ab13dd4d7283c718",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "playtesting-question-4.0.sb3",
-      "bytes": 1845541,
-      "sha256": "479397d725d50ec51813856f184b55eadbc8bae36a398b659a4a5b942db2c18a",
+      "bytes": 1853669,
+      "sha256": "1adb50407d1caf8c1474e88acea19c2e01d2b11d24744c2a1a827b5ab378187e",
       "source": "story/lessons/playtesting-question.k4.yml",
-      "sourceSha256": "d9f7d063f12ce5709b99b2408492591daa4cce4d5dd61243fb09308ca286d484",
+      "sourceSha256": "0dd1837bb5ff53345c300538c753ca44bbfc2ba3f30ada248f905e4aadecbfac",
       "sections": 4,
       "speeches": 18,
       "targets": [
         "Stage",
         "講座：何を知りたい？",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "playtesting-observe-4.0.sb3",
-      "bytes": 1845836,
-      "sha256": "6d23ad7060eebb1077472dd3bc609d0aeb3cd33670e8806026168a0219c7d025",
+      "bytes": 1854034,
+      "sha256": "89c62f610c469d633c6a7c58cb41ee35eaac0be22d8ee481ab776ae22e77ef59",
       "source": "story/lessons/playtesting-observe.k4.yml",
-      "sourceSha256": "d88a7a39f4b99f0c02ac557cd6228332cb3ec7448bf0ab8bb0b192e20215a56c",
+      "sourceSha256": "ac35f884056e70eeee0de1c1150766c531ab63910db0375461b1d966a0957544",
       "sections": 4,
       "speeches": 19,
       "targets": [
         "Stage",
         "講座：黙って見てみる",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "playtesting-ask-4.0.sb3",
-      "bytes": 1845453,
-      "sha256": "0423a4cbf5fac99b07a49a8082dd58429034a493b1c1638791e7982099e9acf2",
+      "bytes": 1853564,
+      "sha256": "510470b6737506b8b1d28b8444f44126a0e005c4ea5e8571a84467e08211083d",
       "source": "story/lessons/playtesting-ask.k4.yml",
-      "sourceSha256": "562ffb64b3f0df626bd42a10c46275ab972a0c6f065fe2152b8fdafabb4edb5a",
+      "sourceSha256": "1a4a827775514eb1ade17bda57d848e08943132f6855e26166198734e582b0fb",
       "sections": 4,
       "speeches": 18,
       "targets": [
         "Stage",
         "講座：遊び手の言葉を聞く",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "playtesting-change-4.0.sb3",
-      "bytes": 1845896,
-      "sha256": "aeb76a72922313ad091a247f7ee47639204c39f08dbd728c451778fd53a8aa31",
+      "bytes": 1853826,
+      "sha256": "5bb4deb806dbfb4c93b5c28eecd501cbc44fc1a88194e275cd509a6835971566",
       "source": "story/lessons/playtesting-change.k4.yml",
-      "sourceSha256": "a24b57eb32a1a636b26e28062640e70bb4e12bbd78d08cebfd176c0cb8da2963",
+      "sourceSha256": "612aa82093aa856f120137a960968c5006857d29e57375a4397a1deefd2c0451",
       "sections": 4,
       "speeches": 18,
       "targets": [
         "Stage",
         "講座：一度に一つ直す",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 1
     },
     {
       "filename": "playtesting-again-4.0.sb3",
-      "bytes": 1845497,
-      "sha256": "80e3b02e444d9e63caa4772391cbe6571420f44fd5f2a5c8e57b51ad6a1f4dbe",
+      "bytes": 1853653,
+      "sha256": "0080e7cd641e00b13a10abd6c284d4b1ef08ef830e0ffb72f0d813b7fbb156ca",
       "source": "story/lessons/playtesting-again.k4.yml",
-      "sourceSha256": "c9eeeea16f2c1432a7eaf64ffdc43b161e33e09bfbc6889d231760de3fd8c2c5",
+      "sourceSha256": "c5b780726add379d48004344f521434c9a1d0dc1a15d29bd548f83a83704098d",
       "sections": 4,
       "speeches": 18,
       "targets": [
         "Stage",
         "講座：もう一度試してもらう",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "playtesting-iterate-4.0.sb3",
-      "bytes": 1845708,
-      "sha256": "17b4c61e9d558fa26475060bdcbb3655f9a18a7d8574ad7fbb139fda98ab1b71",
+      "bytes": 1853829,
+      "sha256": "2e42661b81227ffad37abd72646aa6177ce38843d5eb53269ead608598a7fab4",
       "source": "story/lessons/playtesting-iterate.k4.yml",
-      "sourceSha256": "e67e4855c891574c29e75e6605870b3a839a1a54f877c56a6bad47a83d7147cd",
+      "sourceSha256": "1ba7f46809ca0c4d09587e8afe737b6e5121ea5f811d7ff5ac833ccbdd2001ee",
       "sections": 4,
       "speeches": 18,
       "targets": [
         "Stage",
         "講座：次に変えることを決める",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 0
     },
     {
       "filename": "playtesting-4.0.sb3",
-      "bytes": 1883812,
-      "sha256": "a58319c583f321a42c3823c74d6bf3aa1a8f1c5587f9f1cd2a9cd6b18d79e54f",
+      "bytes": 1887416,
+      "sha256": "53b27bab037e6ed33c517787ff3971ed3e43fd8e4a7dad5ea2e6b7c02873cab4",
       "source": "story/playtesting.k4.yml",
-      "sourceSha256": "065f621328f161d81d77bff2db0bb7f828271ea4e36d94e2093da3e48c4306b9",
+      "sourceSha256": "4cda8245ffe744940e06019adbb8042a138840e5c35c4da87c96c2c56c2107bb",
       "sections": 24,
       "speeches": 109,
       "targets": [
@@ -121,7 +127,8 @@
         "講座：もう一度試してもらう",
         "講座：次に変えることを決める",
         "Pura",
-        "Moko"
+        "Moko",
+        "Heading"
       ],
       "operationWaits": 1
     }
