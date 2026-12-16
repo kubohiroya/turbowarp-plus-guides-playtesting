@@ -5,7 +5,7 @@ variables:
   summary: 遊び手の行動と言葉を分けて記録し、一つの変更を同じ条件で試します。
 scenes:
   playtesting-question__motivation:
-    - stage: playtesting-question__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -16,21 +16,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：何を知りたい？
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__want
         text: 遊んでもらったけれど、何を見ればよいか決めずに感想だけ聞いてしまった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__clarify
         text: 最初の操作が分かるかなど、具体的な一場面を観察したいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__answer
         text: うん。説明なしで星を出す操作を見つけられるか知りたい。
         waitFor: advance
     - goto: playtesting-question__feature
   playtesting-question__feature:
-    - stage: playtesting-question__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -41,29 +57,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：何を知りたい？
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__capability
         text: 作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__feature-0
         text: 友だちに感想を聞くよ。「楽しいでしょ？」。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__feature-1
         text: 質問が先に答えを教えているよ。今回は、初めて遊ぶ人が説明なしでGを押すと気づくかを見よう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__feature-2
         text: 好き嫌いも大事だけど、操作が伝わったかを知りたいときは「どこを見た」「何を押した」のような観察を決めておく。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__how
         text: 「何を知りたい？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: playtesting-question__practice
   playtesting-question__practice:
-    - stage: playtesting-question__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -74,29 +110,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：何を知りたい？
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__practice-0
         text: 問いを「初めての人が、案内なしでGキーを使って星を出せるか」と書こう。楽しさ全体とは別の問いだよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__practice-1
         text: 講座用スプライトのGをコード画面でクリックし、5個の星が出ることを作者側で確認するね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__practice-2
         text: 案内文が空の状態で実行画面を見せ、遊び手に試してもらう。どの操作から始めたかを、答えを先に教えずに記録しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__practice-3
         text: 一人で試した場合は操作確認だけと記すね。初めての遊び手の反応を実際に観察したことにはしない。
         waitFor: advance
     - goto: playtesting-question__more
   playtesting-question__more:
-    - stage: playtesting-question__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -107,7 +163,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：何を知りたい？
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__question
         text: |-
           この場面で試すなら、どちら？
@@ -116,19 +184,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__explanation
         text: A。知りたいことを具体的にすると、次に変える場所を見つけやすい。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-question__caution-0
         text: 遊び手が使う入力機器や、実行画面にフォーカスがあるかも条件に含める。キーボードがない環境へ同じ試し方を要求しない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__caution-1
         text: 困っている人を長く放置しない。打ち切る条件や説明するタイミングを先に決め、助言した事実も記録する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-question__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -136,7 +212,7 @@ scenes:
         waitFor: advance
     - goto: playtesting-observe__motivation
   playtesting-observe__motivation:
-    - stage: playtesting-observe__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -147,21 +223,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：黙って見てみる
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__want
         text: 止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__clarify
         text: 観察できたことと、自分の解釈を別の欄へ書きたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__answer
         text: そう。何を見て、何を押したかから記録したい。
         waitFor: advance
     - goto: playtesting-observe__feature
   playtesting-observe__feature:
-    - stage: playtesting-observe__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -172,33 +264,55 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：黙って見てみる
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__capability
         text: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__feature-0
         text: 止まった！ ぼくが説明する、今すぐGだよ！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__feature-1
         text: 今回は案内が伝わるかを見るので、まず本人が何をするか待とう。困ったらやめられると最初に伝えておく。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__feature-2
         text: 「左上を見てからSpaceを押した」は観察。「たぶん嫌い」は推測。分けてメモすると、直す理由が分かりやすい。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__feature-3
         text: 「短い時間に二回押した」は見えたこと。「入口に迷ったかも」は仮説。別々に書いておこう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__how
         text: 「黙って見てみる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: playtesting-observe__practice
   playtesting-observe__practice:
-    - stage: playtesting-observe__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -209,29 +323,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：黙って見てみる
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__practice-0
         text: 実行画面と入力条件を揃え、「最初の操作」「結果」「発言」「作者の推測」の欄を用意しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__practice-1
         text: 遊び手がクリックした場所や押したキーを、見えた順に書くね。G以外で星が出ない場合も、そのまま事実として残す。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__practice-2
         text: 星が出たら、五つ見えたか、消えるまで気づいたかを観察しよう。作者の説明を挟んだ場合は、その箇所も書く。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__practice-3
         text: 「3秒操作しなかった」と「迷ったように見えた」を分けて読み返すね。理由は次の質問で本人に確かめる。
         waitFor: advance
     - goto: playtesting-observe__more
   playtesting-observe__more:
-    - stage: playtesting-observe__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -242,7 +376,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：黙って見てみる
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__question
         text: |-
           この場面で試すなら、どちら？
@@ -251,19 +397,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__explanation
         text: B。行動を短く書けば、別の人も同じ改善の案を考えられる。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-observe__caution-0
         text: 記録や録画を共有する場合は、遊び手に目的と扱いを伝える。必要のない個人情報を集めない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__caution-1
         text: 作者が操作を代わると、遊び手が自力でできたかは分からなくなる。助けた場合は条件が変わったと記録する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-observe__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -271,7 +425,7 @@ scenes:
         waitFor: advance
     - goto: playtesting-ask__motivation
   playtesting-ask__motivation:
-    - stage: playtesting-ask__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -282,21 +436,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：遊び手の言葉を聞く
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__want
         text: 「Gの説明があればできたよね」と聞いたら、うなずいてくれたけれど本音が分からない。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__clarify
         text: こちらの改善案への同意より、遊び手が何をしようとしていたかを聞きたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__answer
         text: うん。押した理由と期待した結果を知りたい。
         waitFor: advance
     - goto: playtesting-ask__feature
   playtesting-ask__feature:
-    - stage: playtesting-ask__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -307,29 +477,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：遊び手の言葉を聞く
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__capability
         text: 答えを誘導しない質問で、遊び手が期待していたことを聞けます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__feature-0
         text: Gキーの説明があれば絶対できたよね？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__feature-1
         text: まず「何をすると始まると思った？」「どこを見た？」と聞く。こちらが思った理由と、遊んだ人の理由は違うかもしれない。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__feature-2
         text: 説明を読まなかったのか、見えていなかったのか、ボタンだと思ったのか。観察したことに質問を足して確かめる。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__how
         text: 「遊び手の言葉を聞く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: playtesting-ask__practice
   playtesting-ask__practice:
-    - stage: playtesting-ask__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -340,29 +530,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：遊び手の言葉を聞く
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__practice-0
         text: まず、観察した操作を一つ選ぼう。たとえば星が出る前に画面をクリックした場面を取り上げる。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__practice-1
         text: 「そのとき何が起きると思いましたか」と聞くね。「Gと書けばよいですよね」のように答えを先に含めない。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__practice-2
         text: 本人の言葉をできるだけそのまま記録し、作者の解釈と別に置こう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__practice-3
         text: 案内文を足す案は、聞いた内容を読み返してから考えるね。次の変更で何を改善するかを、一つの仮説として書く。
         waitFor: advance
     - goto: playtesting-ask__more
   playtesting-ask__more:
-    - stage: playtesting-ask__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -373,7 +583,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：遊び手の言葉を聞く
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__question
         text: |-
           この場面で試すなら、どちら？
@@ -382,19 +604,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__explanation
         text: A。思ったことを自由に答えられる質問なら、こちらの予想と違う理由も出てくる。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-ask__caution-0
         text: 一人の発言だけで、すべての遊び手が同じ理由で止まるとは判断しない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__caution-1
         text: 答えにくそうな場合は追及しない。分からなかったことも結果として残せる。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-ask__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -402,7 +632,7 @@ scenes:
         waitFor: advance
     - goto: playtesting-change__motivation
   playtesting-change__motivation:
-    - stage: playtesting-change__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -413,21 +643,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：一度に一つ直す
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__want
         text: 説明も速さも色も一度に変えたら、何がよかったのか分からなくなった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__clarify
         text: 今回は最初の操作の説明だけを変えて、星の数やキーは揃えたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__answer
         text: そう。案内文がある場合を、同じGの操作で試したい。
         waitFor: advance
     - goto: playtesting-change__feature
   playtesting-change__feature:
-    - stage: playtesting-change__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -438,29 +684,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：一度に一つ直す
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__capability
         text: 操作ルールを保って案内文だけを変え、その変更の効果を比べられます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__feature-0
         text: 説明を増やすついでに、音もキーも背景も変えたよ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__feature-1
         text: 変えすぎると何が効いたか分からない。まず案内文を「Gキーで星を出す」にして、キーやルールは保とう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__feature-2
         text: この教材ではHのかたまりで、講座用スプライトが変数「案内文」を3秒表示する。案内がある場合に、どう操作しようとするか比べよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__how
         text: 「一度に一つ直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: playtesting-change__practice
   playtesting-change__practice:
-    - stage: playtesting-change__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -471,30 +737,50 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：一度に一つ直す
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__practice-0
         text: この単元の案内文は「Gキーで星を出す」になっている。Gで5個出ることは変えず、Hのかたまりで文を表示しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__practice-1
         text: Hを実行すると講座用スプライトが文を3秒表示するね。実行画面で文字と星の場所が読めるか確認する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__practice-2
         text: 遊び手には案内が見える状態で試してもらい、Gを選べたかと、その前の行動を記録しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__practice-3
         text: 文を変える場合は変数「案内文」だけを書き換えるね。星の個数・間隔・消える時間は同じにして比べる。
         waitFor: advance
     - broadcastMessageAndWait: playtesting-change__講座の操作を確かめる
     - goto: playtesting-change__more
   playtesting-change__more:
-    - stage: playtesting-change__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -505,7 +791,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：一度に一つ直す
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__question
         text: |-
           この場面で試すなら、どちら？
@@ -514,19 +812,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__explanation
         text: B。一つ変えると、前と後の違いを説明しやすい。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-change__caution-0
         text: 案内文は3秒で消える。この短い例で読めることを確認しても、すべての人に十分な時間だとは限らない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__caution-1
         text: 同じ人に前の答えを教えた後では、学習した影響が混ざる。条件の違いを記録する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-change__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -534,7 +840,7 @@ scenes:
         waitFor: advance
     - goto: playtesting-again__motivation
   playtesting-again__motivation:
-    - stage: playtesting-again__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -545,21 +851,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：もう一度試してもらう
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__want
         text: 案内を足した後、すぐ「改善した」と言い切ってよいか迷った。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__clarify
         text: 同じ問いをもう一度試し、案内を読めたかも見たいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__answer
         text: そう。初めての人と、すでに答えを知っている人を区別したい。
         waitFor: advance
     - goto: playtesting-again__feature
   playtesting-again__feature:
-    - stage: playtesting-again__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -570,29 +892,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：もう一度試してもらう
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__capability
         text: 変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__feature-0
         text: 一人目はもうGを知ってるから、改良版はすぐできた！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__feature-1
         text: 同じ人は一度学ぶと覚えている。最初の気づき方を比べるなら、できれば初めての別の人に同じ手順で試してもらう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__feature-2
         text: 同じ人に頼む場合は、案内が見やすくなったかなど、覚えていても聞ける質問を選ぶ。試した条件も記録する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__how
         text: 「もう一度試してもらう」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: playtesting-again__practice
   playtesting-again__practice:
-    - stage: playtesting-again__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -603,29 +945,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：もう一度試してもらう
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__practice-0
         text: 最初の問いと、変更前の観察記録を読み返そう。比較するのは最初にGを見つけられるかだよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__practice-1
         text: 案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__practice-2
         text: 星を出せたか、説明が消える前に読めたか、別の操作で困らなかったかを分けて観察しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__practice-3
         text: 成功した人数だけでなく、どの条件で何が起きたかを変更前と並べるね。まだ観察できていない条件は未確認とする。
         waitFor: advance
     - goto: playtesting-again__more
   playtesting-again__more:
-    - stage: playtesting-again__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -636,7 +998,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：もう一度試してもらう
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__question
         text: |-
           この場面で試すなら、どちら？
@@ -645,19 +1019,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__explanation
         text: A。試す相手と条件をそろえると、改良の効果を判断しやすい。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-again__caution-0
         text: 再試行で慣れた効果と、変更の効果を混同しない。同じ人しか参加できない場合は、その制約を残す。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__caution-1
         text: 少人数の練習結果を、利用者全体の割合の推定として扱わない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-again__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -665,7 +1047,7 @@ scenes:
         waitFor: advance
     - goto: playtesting-iterate__motivation
   playtesting-iterate__motivation:
-    - stage: playtesting-iterate__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -676,21 +1058,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：次に変えることを決める
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__want
         text: 観察メモが増えたけれど、次に何を変えるか決められなくなった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__clarify
         text: 多くの案を一度に入れず、目的に影響する問題から一つ選びたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__answer
         text: うん。根拠と次の確認方法を一緒に書きたい。
         waitFor: advance
     - goto: playtesting-iterate__feature
   playtesting-iterate__feature:
-    - stage: playtesting-iterate__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -701,29 +1099,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：次に変えることを決める
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__capability
         text: 観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__feature-0
         text: 友だち三人の意見を全部取り入れよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__feature-1
         text: 意見を並べて、同じ困りごとが繰り返し出るか、今回の目標に合うか考えよう。まず一つだけ選ぶ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__feature-2
         text: 「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残せば、次の改良を考える材料になる。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__how
         text: 「次に変えることを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: playtesting-iterate__practice
   playtesting-iterate__practice:
-    - stage: playtesting-iterate__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -734,29 +1152,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：次に変えることを決める
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__practice-0
         text: 観察した事実を並べ、最初の操作を妨げた問題を選ぼう。作者の好みだけの変更とは分ける。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__practice-1
         text: 「案内が消えてから読み始めた」なら、次は表示時間だけを変える案を考えるね。どの結果になればよいか先に書く。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__practice-2
         text: Gの星の数など他の条件を保って変更し、同じ問いで再び観察しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__practice-3
         text: 保存した版、変えた点、実際に確認した結果、次に残した問いを記録するね。Gitや配布講座の版管理と組み合わせられるよ。
         waitFor: advance
     - goto: playtesting-iterate__more
   playtesting-iterate__more:
-    - stage: playtesting-iterate__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -767,7 +1205,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          プレイテスト：次に変えることを決める
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__question
         text: |-
           この場面で試すなら、どちら？
@@ -776,24 +1226,43 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__explanation
         text: B。遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: playtesting-iterate__caution-0
         text: 実際に試していない改善を、効果があったと書かない。予定と結果を分ける。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__caution-1
         text: すべての指摘を採用する必要はない。目的・制約・観察結果から今回扱う範囲を決める。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: playtesting-iterate__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
         waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
 assets:
   PuraExplain:
     kind: costume
@@ -807,83 +1276,19 @@ assets:
     kind: costume
     target: Moko
     name: MokoCelebrate
-  playtesting-question__motivationBoard:
+  board:
     kind: backdrop
-    name: playtesting-question__motivation
-  playtesting-question__featureBoard:
-    kind: backdrop
-    name: playtesting-question__feature
-  playtesting-question__practiceBoard:
-    kind: backdrop
-    name: playtesting-question__practice
-  playtesting-question__moreBoard:
-    kind: backdrop
-    name: playtesting-question__more
-  playtesting-observe__motivationBoard:
-    kind: backdrop
-    name: playtesting-observe__motivation
-  playtesting-observe__featureBoard:
-    kind: backdrop
-    name: playtesting-observe__feature
-  playtesting-observe__practiceBoard:
-    kind: backdrop
-    name: playtesting-observe__practice
-  playtesting-observe__moreBoard:
-    kind: backdrop
-    name: playtesting-observe__more
-  playtesting-ask__motivationBoard:
-    kind: backdrop
-    name: playtesting-ask__motivation
-  playtesting-ask__featureBoard:
-    kind: backdrop
-    name: playtesting-ask__feature
-  playtesting-ask__practiceBoard:
-    kind: backdrop
-    name: playtesting-ask__practice
-  playtesting-ask__moreBoard:
-    kind: backdrop
-    name: playtesting-ask__more
-  playtesting-change__motivationBoard:
-    kind: backdrop
-    name: playtesting-change__motivation
-  playtesting-change__featureBoard:
-    kind: backdrop
-    name: playtesting-change__feature
-  playtesting-change__practiceBoard:
-    kind: backdrop
-    name: playtesting-change__practice
-  playtesting-change__moreBoard:
-    kind: backdrop
-    name: playtesting-change__more
-  playtesting-again__motivationBoard:
-    kind: backdrop
-    name: playtesting-again__motivation
-  playtesting-again__featureBoard:
-    kind: backdrop
-    name: playtesting-again__feature
-  playtesting-again__practiceBoard:
-    kind: backdrop
-    name: playtesting-again__practice
-  playtesting-again__moreBoard:
-    kind: backdrop
-    name: playtesting-again__more
-  playtesting-iterate__motivationBoard:
-    kind: backdrop
-    name: playtesting-iterate__motivation
-  playtesting-iterate__featureBoard:
-    kind: backdrop
-    name: playtesting-iterate__feature
-  playtesting-iterate__practiceBoard:
-    kind: backdrop
-    name: playtesting-iterate__practice
-  playtesting-iterate__moreBoard:
-    kind: backdrop
-    name: playtesting-iterate__more
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
 actors:
   Pura: PuraExplain
   Moko: MokoThink
+  Heading: Heading
 cover:
-  backdrop: playtesting-question__motivationBoard
+  backdrop: board
 controls:
   keymaps:
     production:
