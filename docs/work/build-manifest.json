@@ -5,43 +5,43 @@
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.103",
-    "tag": "v4.0.103",
-    "commit": "e1e52ccecc01517f360cdbc9a01533f6500cfe50",
-    "publishedAt": "2026-12-16T10:55:54Z",
-    "sourceIdentity": "sha256:c53b2a829071065f849c5d522b78a2c3eabbed3b2e3dc1faad47d06c0107d519",
+    "version": "4.0.105",
+    "tag": "v4.0.105",
+    "commit": "beacc982c77581e345d203e8d474b47951beac62",
+    "publishedAt": "2026-12-18T21:18:37Z",
+    "sourceIdentity": "sha256:a17b7cdebcf707f1bfed271ba59b820b892c1e9de591bc2d6f4949fd9357dc60",
     "artifact": {
-      "filename": "kamishibai-4.0.103.sb3",
-      "sha256": "35ae0f537f3eb057295fed65164b4746a0429f8148a0646e50c5cfcab863fd8a",
-      "size": 1784800,
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.103/kamishibai-4.0.103.sb3"
+      "filename": "kamishibai-4.0.105.sb3",
+      "sha256": "5a1f55e2a7e8d63ed613b567c675b0eb66e0ab6cf60c2a1dec4e0e13e4fae678",
+      "size": 1786723,
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.105/kamishibai-4.0.105.sb3"
     }
   },
   "runtime": {
-    "version": "4.0.103",
-    "baseSha256": "35ae0f537f3eb057295fed65164b4746a0429f8148a0646e50c5cfcab863fd8a",
-    "runtimeSha256": "4b5198b9892bb1479685998a4215151848aa51ed0e57e365662d8108921e63a1",
+    "version": "4.0.105",
+    "baseSha256": "5a1f55e2a7e8d63ed613b567c675b0eb66e0ab6cf60c2a1dec4e0e13e4fae678",
+    "runtimeSha256": "dac370a9f88f459aa14350bf6c3748c3a6f4616b82852b221bc9fc51775a9d42",
     "requiredCapability": "direct-story-start-v1"
   },
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
-    "scripts/build-dsl-lessons.ts": "6c5dad5a2e3022eb427cee10cb003b36c58ca91c67998a251bc7eeafedf213fb",
+    "scripts/build-dsl-lessons.ts": "af3d446574c95ef96a26d1968c860d5b71930e4b327ec4c8247cda53335e43d4",
     "scripts/lesson-dsl.ts": "671e0f67540e128c14a9c039c5f9fda0f4b2a05fd2dcb2d7788cc6d17b5d4591",
     "story/course.json": "8297a5ccb6ab1a79db2b87207f6d59b496f9d97c19fd3b5041314c3777403276",
-    "story/lessons/playtesting-question.k4.yml": "0dd1837bb5ff53345c300538c753ca44bbfc2ba3f30ada248f905e4aadecbfac",
-    "story/lessons/playtesting-observe.k4.yml": "ac35f884056e70eeee0de1c1150766c531ab63910db0375461b1d966a0957544",
-    "story/lessons/playtesting-ask.k4.yml": "1a4a827775514eb1ade17bda57d848e08943132f6855e26166198734e582b0fb",
-    "story/lessons/playtesting-change.k4.yml": "612aa82093aa856f120137a960968c5006857d29e57375a4397a1deefd2c0451",
-    "story/lessons/playtesting-again.k4.yml": "c5b780726add379d48004344f521434c9a1d0dc1a15d29bd548f83a83704098d",
-    "story/lessons/playtesting-iterate.k4.yml": "1ba7f46809ca0c4d09587e8afe737b6e5121ea5f811d7ff5ac833ccbdd2001ee",
-    "story/playtesting.k4.yml": "4cda8245ffe744940e06019adbb8042a138840e5c35c4da87c96c2c56c2107bb"
+    "story/lessons/playtesting-question.k4.yml": "4ae5184f8fb62f27e6cc539fe857e4529d8da442428d4943224dc5a5a979c7b0",
+    "story/lessons/playtesting-observe.k4.yml": "d9df10f7b8aaff7e1c20a16a54dd15c15733a330734e6657a1986bc48bb6c377",
+    "story/lessons/playtesting-ask.k4.yml": "01e7057018e453ac69e04eb82a2402c4993f1765b083aaf95239d584233ef9cd",
+    "story/lessons/playtesting-change.k4.yml": "10d22086d846ea410bde28b41c50534209d20ce3c981d59c5a94276102c932a4",
+    "story/lessons/playtesting-again.k4.yml": "bac15c1179007d3eb0aa895a630fe6f833754fec38108df3cfb7ff39ef1ea197",
+    "story/lessons/playtesting-iterate.k4.yml": "c38fc55c11883743a674e0804be8a9285852945ea16ea0d994a57708b01c2184",
+    "story/playtesting.k4.yml": "5a04ac5941dc46c3a589dc03544609e17e71dd3ba538c3f6b5a9014898c347c6"
   },
   "artifact": {
     "filename": "playtesting-4.0.sb3",
-    "bytes": 1891154,
-    "sha256": "8549584ba67eee563c1cc3b3049b2a0ac51f3154f0f35bcd1794955a3ab0e9a3",
+    "bytes": 1891872,
+    "sha256": "9040d3e5b7e6f91c6f92b5c0b95ba5e37dcafff4a322f09e4f6785133a0b3d49",
     "source": "story/playtesting.k4.yml",
-    "sourceSha256": "4cda8245ffe744940e06019adbb8042a138840e5c35c4da87c96c2c56c2107bb",
+    "sourceSha256": "5a04ac5941dc46c3a589dc03544609e17e71dd3ba538c3f6b5a9014898c347c6",
     "sections": 24,
     "speeches": 109,
     "targets": [
@@ -61,10 +61,10 @@
   "artifacts": [
     {
       "filename": "playtesting-question-4.0.sb3",
-      "bytes": 1855793,
-      "sha256": "1de3f55ad16c8e7c863b7eeb5b51aa4ed6846694f7402a922b32d5ea32a324ad",
+      "bytes": 1856159,
+      "sha256": "dac488368abf20b54fc6ab8a19816fadcdbfa0502814b4dcd554e78701c4bf10",
       "source": "story/lessons/playtesting-question.k4.yml",
-      "sourceSha256": "0dd1837bb5ff53345c300538c753ca44bbfc2ba3f30ada248f905e4aadecbfac",
+      "sourceSha256": "4ae5184f8fb62f27e6cc539fe857e4529d8da442428d4943224dc5a5a979c7b0",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -78,10 +78,10 @@
     },
     {
       "filename": "playtesting-observe-4.0.sb3",
-      "bytes": 1856160,
-      "sha256": "c98c3db75d5da1884e4973a8aacc78203333e4c7a4743312a42a63ba5583675a",
+      "bytes": 1856524,
+      "sha256": "432bc7f5237987d7956855bac7c60ed2212b748fb925215eabfbc6f10feb566f",
       "source": "story/lessons/playtesting-observe.k4.yml",
-      "sourceSha256": "ac35f884056e70eeee0de1c1150766c531ab63910db0375461b1d966a0957544",
+      "sourceSha256": "d9df10f7b8aaff7e1c20a16a54dd15c15733a330734e6657a1986bc48bb6c377",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -95,10 +95,10 @@
     },
     {
       "filename": "playtesting-ask-4.0.sb3",
-      "bytes": 1855681,
-      "sha256": "cdef2ee37794b172b45b78c2e678edef8bcef489426147fcc3aeef00718efb0a",
+      "bytes": 1856037,
+      "sha256": "94335632020e30c38d64687da1a609d5d89d27d7e1353ce8171418f48efe3e85",
       "source": "story/lessons/playtesting-ask.k4.yml",
-      "sourceSha256": "1a4a827775514eb1ade17bda57d848e08943132f6855e26166198734e582b0fb",
+      "sourceSha256": "01e7057018e453ac69e04eb82a2402c4993f1765b083aaf95239d584233ef9cd",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -112,10 +112,10 @@
     },
     {
       "filename": "playtesting-change-4.0.sb3",
-      "bytes": 1855976,
-      "sha256": "65416510650647cc4bb8ba2946938942660f99df14c8b78407736302bb6cf52b",
+      "bytes": 1856487,
+      "sha256": "6f1eff724e169e7976b155cf01ba223eeeebc8c833b57cfad7f3bc3fed9771ee",
       "source": "story/lessons/playtesting-change.k4.yml",
-      "sourceSha256": "612aa82093aa856f120137a960968c5006857d29e57375a4397a1deefd2c0451",
+      "sourceSha256": "10d22086d846ea410bde28b41c50534209d20ce3c981d59c5a94276102c932a4",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -129,10 +129,10 @@
     },
     {
       "filename": "playtesting-again-4.0.sb3",
-      "bytes": 1855756,
-      "sha256": "338f9c4b499a29b8703fec9ae1b72c950fad1778ddf314f4f24b5ad382ace01a",
+      "bytes": 1856141,
+      "sha256": "707bc8d045bb18d77f2043682f88fdcff8a57e3b5703ce5ae9136141cf42ae6d",
       "source": "story/lessons/playtesting-again.k4.yml",
-      "sourceSha256": "c5b780726add379d48004344f521434c9a1d0dc1a15d29bd548f83a83704098d",
+      "sourceSha256": "bac15c1179007d3eb0aa895a630fe6f833754fec38108df3cfb7ff39ef1ea197",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -146,10 +146,10 @@
     },
     {
       "filename": "playtesting-iterate-4.0.sb3",
-      "bytes": 1855914,
-      "sha256": "e8b88232dea392d7d60a41a63939c8f317b49d7f077ecf3a42335fb52d93cc68",
+      "bytes": 1856302,
+      "sha256": "2012a66ec0c6847003ee1285f4f8ef21a2f1d24153c3ab917c9f534e41c83367",
       "source": "story/lessons/playtesting-iterate.k4.yml",
-      "sourceSha256": "1ba7f46809ca0c4d09587e8afe737b6e5121ea5f811d7ff5ac833ccbdd2001ee",
+      "sourceSha256": "c38fc55c11883743a674e0804be8a9285852945ea16ea0d994a57708b01c2184",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -163,10 +163,10 @@
     },
     {
       "filename": "playtesting-4.0.sb3",
-      "bytes": 1891154,
-      "sha256": "8549584ba67eee563c1cc3b3049b2a0ac51f3154f0f35bcd1794955a3ab0e9a3",
+      "bytes": 1891872,
+      "sha256": "9040d3e5b7e6f91c6f92b5c0b95ba5e37dcafff4a322f09e4f6785133a0b3d49",
       "source": "story/playtesting.k4.yml",
-      "sourceSha256": "4cda8245ffe744940e06019adbb8042a138840e5c35c4da87c96c2c56c2107bb",
+      "sourceSha256": "5a04ac5941dc46c3a589dc03544609e17e71dd3ba538c3f6b5a9014898c347c6",
       "sections": 24,
       "speeches": 109,
       "targets": [
