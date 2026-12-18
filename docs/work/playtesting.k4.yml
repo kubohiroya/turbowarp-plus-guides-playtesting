@@ -181,7 +181,7 @@ scenes:
           この場面で試すなら、どちら？
           A：最初に何を押したかを見る
           B：楽しいはずと先に伝える
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -394,7 +394,7 @@ scenes:
           この場面で試すなら、どちら？
           A：たぶん遊ぶ気がない
           B：Spaceを押し、そのあと何もしなかった
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -601,7 +601,7 @@ scenes:
           この場面で試すなら、どちら？
           A：何をすると始まると思った？
           B：分かりにくい説明だったよね？
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -809,7 +809,7 @@ scenes:
           この場面で試すなら、どちら？
           A：見た目も音もキーも同時に変える
           B：最初は案内文だけを変える
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1016,7 +1016,7 @@ scenes:
           この場面で試すなら、どちら？
           A：初めての人に同じ条件で頼む
           B：一度覚えた人の成功で全部直ったと決める
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1223,7 +1223,7 @@ scenes:
           この場面で試すなら、どちら？
           A：出た意見をすべて一度に反映する
           B：同じ困りごとに関わる変更を選ぶ
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1292,7 +1292,6 @@ cover:
 controls:
   keymaps:
     tutorial:
-      Space: null
       ArrowLeft: history.previousAction
       ArrowRight: navigation.nextAction
       ArrowUp: history.previousScene
