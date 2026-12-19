@@ -1,5 +1,21 @@
 # 各単元の story/lessons/*.k4.yml から生成した通し台本。作品内では直接編集できます。
 kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: プラとモコ
+  speakers:
+    Pura:
+      name: プラ
+      side: left
+    Moko:
+      name: モコ
+      side: right
 variables:
   title: プラとモコのプレイテスト講座
   summary: 遊び手の行動と言葉を分けて記録し、一つの変更を同じ条件で試します。
