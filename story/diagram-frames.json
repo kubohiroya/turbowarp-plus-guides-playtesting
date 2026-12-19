@@ -1,0 +1,438 @@
+{
+  "inputs": "8e92891437b8ba38544006a7a9a5dd9a9060b2fed0f04033992e472b9d0d1391",
+  "renderer": "9194208b0a08ac000fc4f628148e183c083d3be79df6ba71df5d811628a675bc",
+  "files": {
+    "assets/diagram-playtesting-question-0.gif": {
+      "input": "a989fa5159b13a703e8142e15a9e4d878ef055890a35e232b062076c4f80e718",
+      "sha256": "c709820ac72878e6c88460dd189ccd15b11645a9c7a06bbb8046846c78270145",
+      "frames": [
+        [
+          800,
+          18534
+        ],
+        [
+          60324,
+          78734
+        ],
+        [
+          117240,
+          135685
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-question-1.gif": {
+      "input": "48ae44266053870501327680e72af5a42c6ab6562aebe0906f6a0027df039e89",
+      "sha256": "b1f86c6c7ec34a4d96a9b37c6c9731f6d70c76286077419c00415ace7209090b",
+      "frames": [
+        [
+          800,
+          15537
+        ],
+        [
+          31680,
+          48608
+        ],
+        [
+          66407,
+          85614
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-question-2.gif": {
+      "input": "8c54450c55b53f00da13a92a0d6aae7584b80efbc88df82c9457dfb05989278b",
+      "sha256": "e0554c054dbd0bcb0b8bbe2ae66086414d8653d573d9ac784bf2ea0d75442970",
+      "frames": [
+        [
+          800,
+          16636
+        ],
+        [
+          44191,
+          59653
+        ],
+        [
+          87839,
+          103864
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-question-3.gif": {
+      "input": "e2045a14003ad2e72b6a17e8460e3a1c23728496f70a15352bebe8eb173ace75",
+      "sha256": "538b19549e550d1e3a96cb83f8ab14b49461b613e0ffd4848df8713e6d362044",
+      "frames": [
+        [
+          800,
+          19213
+        ],
+        [
+          52892,
+          72165
+        ],
+        [
+          105614,
+          124598
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-observe-0.gif": {
+      "input": "91a470114f02e9d51dbd461860c323eb4dd0e229c87a2595c38386dc3ebb80f5",
+      "sha256": "c3a7c567dbfb77551c7dc5ad3756c37f229f2614915021a5509706dcd22772d3",
+      "frames": [
+        [
+          800,
+          18817
+        ],
+        [
+          61424,
+          80333
+        ],
+        [
+          121611,
+          140493
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-observe-1.gif": {
+      "input": "b1a6097e66101448a998fe465c28b9f3e8fd4f434a506849471f64f539550a35",
+      "sha256": "29583a42cbc0eb9337875e24d04a75df2dbfeb4036a834a5b11f1efd6ff992f5",
+      "frames": [
+        [
+          800,
+          15132
+        ],
+        [
+          32389,
+          49189
+        ],
+        [
+          67723,
+          85703
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-observe-2.gif": {
+      "input": "711907bd449763a0a780dd75be9e821afaed9be243949cc2cc6e95e51703f901",
+      "sha256": "a7af6387297d293f139daeabb3b3aa145788518f3c04530b2f88db48bf6580fe",
+      "frames": [
+        [
+          800,
+          17297
+        ],
+        [
+          48411,
+          65815
+        ],
+        [
+          96247,
+          113331
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-observe-3.gif": {
+      "input": "e7db6a212befe0610d5900567993d5bf397ca2ab3b0620b757cee4bcf86ed5fc",
+      "sha256": "d64266e41cc825a36c0e34d9e47bc5ade69ae2a34a04f0e6109fde364f2a58d5",
+      "frames": [
+        [
+          800,
+          18680
+        ],
+        [
+          52774,
+          72168
+        ],
+        [
+          108627,
+          127982
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-ask-0.gif": {
+      "input": "3548ebf8b03f13c7c539556db0706aef25143d5c9640976a3d27301a013b5924",
+      "sha256": "dd6e91c41e3e6f538003751682abcfaa158f2224d561f319dd2384059dfeea4f",
+      "frames": [
+        [
+          800,
+          18909
+        ],
+        [
+          57573,
+          75861
+        ],
+        [
+          114053,
+          132607
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-ask-1.gif": {
+      "input": "eaf198e7006c334c7512b8aedaa18e351893a0ebcf05d4f65de3b4bdb1796c70",
+      "sha256": "11db3453b2f6c93cdf56dc455ab407c08878cc90ab573ab7d8615ce878c3930a",
+      "frames": [
+        [
+          800,
+          15302
+        ],
+        [
+          31262,
+          48364
+        ],
+        [
+          66009,
+          84372
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-ask-2.gif": {
+      "input": "13eb7c988ba70e72b40a746989c166bab5e1fb404bfdcbff9110b997b4766422",
+      "sha256": "027b5cd5239b2ea52fe047e364851534eb9c96fec0ce3579c5dff7ddcc5e4a81",
+      "frames": [
+        [
+          800,
+          17533
+        ],
+        [
+          46948,
+          64872
+        ],
+        [
+          94437,
+          111456
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-ask-3.gif": {
+      "input": "8dd0a1b2a4c96633e68cebbe0c47758d1d3ec9e1423ae48587bde87fb0c9492e",
+      "sha256": "66d2c5da88fc88172eecc9b2fcd6dc31ec487c46ec674703f9311850934e9a92",
+      "frames": [
+        [
+          800,
+          18622
+        ],
+        [
+          49857,
+          68877
+        ],
+        [
+          103065,
+          122594
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-change-0.gif": {
+      "input": "1eb8d1d0f4e1d5fe32225e7a738f8e6b46315e5063b454d587747dd502a7bef4",
+      "sha256": "2751cc89ba024afdf451a4f8445e7a35d341a766d0dd4e698eb3bff80d313b38",
+      "frames": [
+        [
+          800,
+          19195
+        ],
+        [
+          56523,
+          74090
+        ],
+        [
+          112322,
+          130787
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-change-1.gif": {
+      "input": "07098ce530bbe295f0e24e15ec7a7efcdbda4e5dd4d4986c11c3a21d31794a76",
+      "sha256": "9c9298c56a2165d9531e54e1361b5fb0d4c442342e0939c124fa8e58c0a202c4",
+      "frames": [
+        [
+          800,
+          13057
+        ],
+        [
+          27640,
+          41163
+        ],
+        [
+          58343,
+          74483
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-change-2.gif": {
+      "input": "a656b94c34a7aecd79bf17e15d480779daeba56356352f74fa43eb07a8ce54bc",
+      "sha256": "1b33c29899b296338f0fa209c8130e29d25c3a9709bb2019a049b293f49fd3fc",
+      "frames": [
+        [
+          800,
+          16555
+        ],
+        [
+          45267,
+          61674
+        ],
+        [
+          90444,
+          107210
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-change-3.gif": {
+      "input": "892488918164e38707d339558e83040869812d6e4e964eee986e6edb1c77c596",
+      "sha256": "698db22dea5890f8220787139b4fc859539cc29f4b51f4cd93b6bb9b202c3667",
+      "frames": [
+        [
+          800,
+          18876
+        ],
+        [
+          49831,
+          69110
+        ],
+        [
+          102911,
+          122376
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-again-0.gif": {
+      "input": "7d85be20a454fda20d9d1a183a6038b6225acd5e7761da1c47cac61aa0cbf5a4",
+      "sha256": "4ead0bd507b412b76001628860b5f030c04ee1b88bb7b11508befc7a31e2cf40",
+      "frames": [
+        [
+          800,
+          19776
+        ],
+        [
+          59844,
+          79238
+        ],
+        [
+          118847,
+          138268
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-again-1.gif": {
+      "input": "d7d918ca77574ee48ca70acf8f98d23908cfa742db0892f370716d28d1a98905",
+      "sha256": "25b533e6a21850cfc837cad6f97ee814f351c3df98cca4f2a24837030d272ddf",
+      "frames": [
+        [
+          800,
+          14370
+        ],
+        [
+          30918,
+          47073
+        ],
+        [
+          65339,
+          83746
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-again-2.gif": {
+      "input": "d97c67c5a481d056b432817928d355a99ea148f95a2da192bae5f3616081b929",
+      "sha256": "f8b69af43171bc1fa3a15ed8e2b0db13be39f83d42593fb11c4be0778daaf49f",
+      "frames": [
+        [
+          800,
+          19420
+        ],
+        [
+          50907,
+          70333
+        ],
+        [
+          102491,
+          122617
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-again-3.gif": {
+      "input": "86101e6648f0e7fa369e2df3a82b968ac6d38c922e9789e8888b858308b007c6",
+      "sha256": "9934993721d85f80823758da4bb37551b052ca11291f9eef6d97090568359852",
+      "frames": [
+        [
+          800,
+          20016
+        ],
+        [
+          52125,
+          72414
+        ],
+        [
+          107933,
+          128571
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-iterate-0.gif": {
+      "input": "b2dde750846348cd770898d62fb08821bc6bef3ab13f413d0c6c7df272e23db1",
+      "sha256": "eca49525802a04795939b560dfd2af09a2e9dbfc34f2aa8f4c40f8d228534a11",
+      "frames": [
+        [
+          800,
+          20676
+        ],
+        [
+          64631,
+          84715
+        ],
+        [
+          131522,
+          151790
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-iterate-1.gif": {
+      "input": "6e02a416369868ba5018f9350aae4d6fd30034aa370f14e08dc89e2578d5936d",
+      "sha256": "0034f2ef52e8cca790d2d71f957a0382cbdc972bb59461ffe2c35a9032be1330",
+      "frames": [
+        [
+          800,
+          16215
+        ],
+        [
+          37825,
+          57047
+        ],
+        [
+          81038,
+          100759
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-iterate-2.gif": {
+      "input": "07913f2c32429c6ca74f4d3c0cb83d6963c2bd6863a8c4328e9aeb91ccee18b6",
+      "sha256": "73aa8f1cd45eb3da9bfa40153fde0b9e4bbb1ba62784ad4249e15c60dc1c3b18",
+      "frames": [
+        [
+          800,
+          19376
+        ],
+        [
+          53971,
+          72550
+        ],
+        [
+          107836,
+          126657
+        ]
+      ]
+    },
+    "assets/diagram-playtesting-iterate-3.gif": {
+      "input": "9a4fa2c3713401178957e9284dc870dd90ca883233177eecf5e742aa1cc0a322",
+      "sha256": "43949d56d37989c151c0319926288ea3ea2d75a1d324a04f7b4e72fd9407347e",
+      "frames": [
+        [
+          800,
+          19919
+        ],
+        [
+          54962,
+          75653
+        ],
+        [
+          117284,
+          138538
+        ]
+      ]
+    }
+  }
+}
