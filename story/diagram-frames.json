@@ -1,436 +1,436 @@
 {
-  "inputs": "8e92891437b8ba38544006a7a9a5dd9a9060b2fed0f04033992e472b9d0d1391",
-  "renderer": "9194208b0a08ac000fc4f628148e183c083d3be79df6ba71df5d811628a675bc",
+  "inputs": "b6ebf8be365ab1ef737eb901767022b7aa947cee42984f7ac67ad3269ff4fb9f",
+  "renderer": "f17fb199746d98b5b93704f7a9ec1d63d24cbe6ef8ecd0260e90802c5fdf736e",
   "files": {
     "assets/diagram-playtesting-question-0.gif": {
-      "input": "a989fa5159b13a703e8142e15a9e4d878ef055890a35e232b062076c4f80e718",
-      "sha256": "c709820ac72878e6c88460dd189ccd15b11645a9c7a06bbb8046846c78270145",
+      "input": "ad0d53b3ffb7909a15ac84311c9d84ee51779482711149cdb96f64916fd3dbb8",
+      "sha256": "26ca031682c52d62f61510538a82e458a33104327047211281bddb3c4e15c70e",
       "frames": [
         [
           800,
-          18534
+          18559
         ],
         [
-          60324,
-          78734
+          60837,
+          79251
         ],
         [
-          117240,
-          135685
+          115484,
+          133635
         ]
       ]
     },
     "assets/diagram-playtesting-question-1.gif": {
-      "input": "48ae44266053870501327680e72af5a42c6ab6562aebe0906f6a0027df039e89",
-      "sha256": "b1f86c6c7ec34a4d96a9b37c6c9731f6d70c76286077419c00415ace7209090b",
+      "input": "24f9c00574493ec6af4392c701f2b8bc5c119bfdf987bc5fa7867c4756db16be",
+      "sha256": "720c4e3a27050503d2fc076f881d46e7170da393bc70d2fe1df76b5cdb67f388",
       "frames": [
         [
           800,
-          15537
+          16156
         ],
         [
-          31680,
-          48608
+          34951,
+          53541
         ],
         [
-          66407,
-          85614
+          73728,
+          93426
         ]
       ]
     },
     "assets/diagram-playtesting-question-2.gif": {
-      "input": "8c54450c55b53f00da13a92a0d6aae7584b80efbc88df82c9457dfb05989278b",
-      "sha256": "e0554c054dbd0bcb0b8bbe2ae66086414d8653d573d9ac784bf2ea0d75442970",
+      "input": "a0848786d147e0b642206e43638a751e43e6f47c8945a87791f1fdee10335caa",
+      "sha256": "e2bc70e9ed1af10392ddbea64e1adf2e414ea5735fe3053caa8a8b766c3b300a",
       "frames": [
         [
           800,
-          16636
+          18466
         ],
         [
-          44191,
-          59653
+          44440,
+          61829
         ],
         [
-          87839,
-          103864
+          93423,
+          111958
         ]
       ]
     },
     "assets/diagram-playtesting-question-3.gif": {
-      "input": "e2045a14003ad2e72b6a17e8460e3a1c23728496f70a15352bebe8eb173ace75",
-      "sha256": "538b19549e550d1e3a96cb83f8ab14b49461b613e0ffd4848df8713e6d362044",
+      "input": "c3a3b94be26891e60d81a0211770551163e5eb8ab2c86742b4bcbe285d74d648",
+      "sha256": "257c372fabf20fda01880d7e13c58304b903dd892fa5b4801baf0bf49fbdbe60",
       "frames": [
         [
           800,
-          19213
+          18260
         ],
         [
-          52892,
-          72165
+          34763,
+          54060
         ],
         [
-          105614,
-          124598
+          75578,
+          93849
         ]
       ]
     },
     "assets/diagram-playtesting-observe-0.gif": {
-      "input": "91a470114f02e9d51dbd461860c323eb4dd0e229c87a2595c38386dc3ebb80f5",
-      "sha256": "c3a7c567dbfb77551c7dc5ad3756c37f229f2614915021a5509706dcd22772d3",
+      "input": "dfc7df61603002752a3c0e51364fff4f8ae533148cad1757c07c70aeb8d30e81",
+      "sha256": "86130eaf7c64fd74543783f01059b57cb6a5a0c46e6d0aad94efc4ea1c5745f1",
       "frames": [
         [
           800,
           18817
         ],
         [
-          61424,
-          80333
+          61519,
+          80428
         ],
         [
-          121611,
-          140493
+          121730,
+          140612
         ]
       ]
     },
     "assets/diagram-playtesting-observe-1.gif": {
-      "input": "b1a6097e66101448a998fe465c28b9f3e8fd4f434a506849471f64f539550a35",
-      "sha256": "29583a42cbc0eb9337875e24d04a75df2dbfeb4036a834a5b11f1efd6ff992f5",
+      "input": "38bc541e3b21bd63847d868997d1095e0986dae26ed83dc4aef83dd881920cd9",
+      "sha256": "5c3c1e89a7e606e958b1d0d1262a3b236e5dd8b060593ddf1e9793f28366d9c7",
       "frames": [
         [
           800,
-          15132
+          15250
         ],
         [
-          32389,
-          49189
+          30813,
+          46884
         ],
         [
-          67723,
-          85703
+          64487,
+          82764
         ]
       ]
     },
     "assets/diagram-playtesting-observe-2.gif": {
-      "input": "711907bd449763a0a780dd75be9e821afaed9be243949cc2cc6e95e51703f901",
-      "sha256": "a7af6387297d293f139daeabb3b3aa145788518f3c04530b2f88db48bf6580fe",
+      "input": "3513eada30fbe441dd65f7049d6b7c4099f4a44f6677b92311799540a414a610",
+      "sha256": "f31ec34b05cff84408b6833f85233c3301164afdf69368f07e64e09e3e5ec3c8",
       "frames": [
         [
           800,
-          17297
+          19069
         ],
         [
-          48411,
-          65815
+          50236,
+          68776
         ],
         [
-          96247,
-          113331
+          100537,
+          120112
         ]
       ]
     },
     "assets/diagram-playtesting-observe-3.gif": {
-      "input": "e7db6a212befe0610d5900567993d5bf397ca2ab3b0620b757cee4bcf86ed5fc",
-      "sha256": "d64266e41cc825a36c0e34d9e47bc5ade69ae2a34a04f0e6109fde364f2a58d5",
+      "input": "de1ed4401b8fc2378eda00170a368ec3f11bccd0842fa73fed1305c05acecceb",
+      "sha256": "ddfa9e23f4a46422b9761d8b09e6e10ce45f3217c90fefc39a27a89c0948fbb2",
       "frames": [
         [
           800,
-          18680
+          16418
         ],
         [
-          52774,
-          72168
+          32798,
+          50980
         ],
         [
-          108627,
-          127982
+          72325,
+          89902
         ]
       ]
     },
     "assets/diagram-playtesting-ask-0.gif": {
-      "input": "3548ebf8b03f13c7c539556db0706aef25143d5c9640976a3d27301a013b5924",
-      "sha256": "dd6e91c41e3e6f538003751682abcfaa158f2224d561f319dd2384059dfeea4f",
+      "input": "9761aa6ce72d37e81fd4fcb2adbf0d21da9e174ca2659228f86b991976696628",
+      "sha256": "929c601c26123070eb08768218d8ad5c9aa13d109b93d704fd271babd6dc4abe",
       "frames": [
         [
           800,
           18909
         ],
         [
-          57573,
-          75861
+          57629,
+          75917
         ],
         [
-          114053,
-          132607
+          114138,
+          132692
         ]
       ]
     },
     "assets/diagram-playtesting-ask-1.gif": {
-      "input": "eaf198e7006c334c7512b8aedaa18e351893a0ebcf05d4f65de3b4bdb1796c70",
-      "sha256": "11db3453b2f6c93cdf56dc455ab407c08878cc90ab573ab7d8615ce878c3930a",
+      "input": "d039dffd4ccc6966d07665f9a0c40c5a098530ef273be7684a4854e6d248a7f9",
+      "sha256": "90b443927a0c11a4c3454e475ce27aae0e239b3fc2a99b6de46964d494379815",
       "frames": [
         [
           800,
-          15302
+          15494
         ],
         [
-          31262,
-          48364
+          29738,
+          46797
         ],
         [
-          66009,
-          84372
+          63835,
+          83148
         ]
       ]
     },
     "assets/diagram-playtesting-ask-2.gif": {
-      "input": "13eb7c988ba70e72b40a746989c166bab5e1fb404bfdcbff9110b997b4766422",
-      "sha256": "027b5cd5239b2ea52fe047e364851534eb9c96fec0ce3579c5dff7ddcc5e4a81",
+      "input": "6c5f57f88127df5cd8a4731e2f6bc3690e51f88935cfeee8024c5ab0f914208d",
+      "sha256": "4b45176eef50cc29e0dddaf77036dc0373bdbf68c9cdb0b41615eabca7af83cf",
       "frames": [
         [
           800,
-          17533
+          19577
         ],
         [
-          46948,
-          64872
+          50057,
+          68815
         ],
         [
-          94437,
-          111456
+          98786,
+          117107
         ]
       ]
     },
     "assets/diagram-playtesting-ask-3.gif": {
-      "input": "8dd0a1b2a4c96633e68cebbe0c47758d1d3ec9e1423ae48587bde87fb0c9492e",
-      "sha256": "66d2c5da88fc88172eecc9b2fcd6dc31ec487c46ec674703f9311850934e9a92",
+      "input": "ac071f5946ee48a12dc49d8e583a10928b8ceae6cdcef27570517a6ab37e2a06",
+      "sha256": "dbe47d850f2677d65afe1cd693f21aa8c93a77942004b981b6a1801d43b799d5",
       "frames": [
         [
           800,
-          18622
+          16506
         ],
         [
-          49857,
-          68877
+          32460,
+          50404
         ],
         [
-          103065,
-          122594
+          70132,
+          87949
         ]
       ]
     },
     "assets/diagram-playtesting-change-0.gif": {
-      "input": "1eb8d1d0f4e1d5fe32225e7a738f8e6b46315e5063b454d587747dd502a7bef4",
-      "sha256": "2751cc89ba024afdf451a4f8445e7a35d341a766d0dd4e698eb3bff80d313b38",
+      "input": "2aa1ddffc5f97806c89d3015d638164b35046937dd288aa12c0caae841fbc400",
+      "sha256": "784a27627e90b7c54a090244d81871c3b3c30f9e540ba142b5ef1651347b3cb5",
       "frames": [
         [
           800,
-          19195
+          19220
         ],
         [
-          56523,
-          74090
+          57024,
+          74592
         ],
         [
-          112322,
-          130787
+          110430,
+          128638
         ]
       ]
     },
     "assets/diagram-playtesting-change-1.gif": {
-      "input": "07098ce530bbe295f0e24e15ec7a7efcdbda4e5dd4d4986c11c3a21d31794a76",
-      "sha256": "9c9298c56a2165d9531e54e1361b5fb0d4c442342e0939c124fa8e58c0a202c4",
+      "input": "2fb5e697cbf06b7d0ed82311c4dd0505313dbb3f2cf4dc2ec985e36b06f4ccb5",
+      "sha256": "60c49513e0b55a2765af6d96906d145c191b1ea198efff5b909dd86f580d2540",
       "frames": [
         [
           800,
-          13057
+          13328
         ],
         [
-          27640,
-          41163
+          26449,
+          40252
         ],
         [
-          58343,
-          74483
+          56363,
+          72612
         ]
       ]
     },
     "assets/diagram-playtesting-change-2.gif": {
-      "input": "a656b94c34a7aecd79bf17e15d480779daeba56356352f74fa43eb07a8ce54bc",
-      "sha256": "1b33c29899b296338f0fa209c8130e29d25c3a9709bb2019a049b293f49fd3fc",
+      "input": "a56f10ddbb89b45e89abc9a3a968d62721037a67e491e4fa54c0a5d23a59479d",
+      "sha256": "0b00df752ceaf455ae82af163dd4c834d81d61bc4d80f8b11b4189ac057bf00a",
       "frames": [
         [
           800,
-          16555
+          17678
         ],
         [
-          45267,
-          61674
+          52165,
+          70597
         ],
         [
-          90444,
-          107210
+          96800,
+          113956
         ]
       ]
     },
     "assets/diagram-playtesting-change-3.gif": {
-      "input": "892488918164e38707d339558e83040869812d6e4e964eee986e6edb1c77c596",
-      "sha256": "698db22dea5890f8220787139b4fc859539cc29f4b51f4cd93b6bb9b202c3667",
+      "input": "e5d576b2c4329f369b9150ccecc7675035a500a69207f9768b26855ec3d28bf0",
+      "sha256": "eb5c4d598237e90a25cd751a27c8ea05bfc003d1996a2e8813dbd9c19985ba7b",
       "frames": [
         [
           800,
-          18876
+          17898
         ],
         [
-          49831,
-          69110
+          35246,
+          54471
         ],
         [
-          102911,
-          122376
+          74817,
+          93406
         ]
       ]
     },
     "assets/diagram-playtesting-again-0.gif": {
-      "input": "7d85be20a454fda20d9d1a183a6038b6225acd5e7761da1c47cac61aa0cbf5a4",
-      "sha256": "4ead0bd507b412b76001628860b5f030c04ee1b88bb7b11508befc7a31e2cf40",
+      "input": "0368281d5765f8801e8439b55893428ed77bf80d6ebac39b90d95066c2dc3d66",
+      "sha256": "696fc09828390f3581a6e7f4ff1c3049fed7620e29f7ed3ee67d0eb6217ad346",
       "frames": [
         [
           800,
-          19776
+          19806
         ],
         [
-          59844,
-          79238
+          59893,
+          79278
         ],
         [
-          118847,
-          138268
+          118888,
+          138296
         ]
       ]
     },
     "assets/diagram-playtesting-again-1.gif": {
-      "input": "d7d918ca77574ee48ca70acf8f98d23908cfa742db0892f370716d28d1a98905",
-      "sha256": "25b533e6a21850cfc837cad6f97ee814f351c3df98cca4f2a24837030d272ddf",
+      "input": "c409dce4983f65706f810d1dc6bf7dea2e6d4ba62026d9aa3d83d1c8004b78d1",
+      "sha256": "86e676181a84d4cd416c495a5f52fe290c537c0767beb8e5eae35ba17d9654f1",
       "frames": [
         [
           800,
-          14370
+          14593
         ],
         [
-          30918,
-          47073
+          33274,
+          49576
         ],
         [
-          65339,
-          83746
+          69992,
+          88093
         ]
       ]
     },
     "assets/diagram-playtesting-again-2.gif": {
-      "input": "d97c67c5a481d056b432817928d355a99ea148f95a2da192bae5f3616081b929",
-      "sha256": "f8b69af43171bc1fa3a15ed8e2b0db13be39f83d42593fb11c4be0778daaf49f",
+      "input": "104ea6a7bad4ce23a589717db5fe25c26acbf8f9521b62537e0789aae904ac64",
+      "sha256": "ffaf79c9bc9cbb103a8ed479a839567e45e61456049ce0ac90c5d5d1c4e28fb6",
       "frames": [
         [
           800,
-          19420
+          19751
         ],
         [
-          50907,
-          70333
+          50372,
+          69238
         ],
         [
-          102491,
-          122617
+          104195,
+          124535
         ]
       ]
     },
     "assets/diagram-playtesting-again-3.gif": {
-      "input": "86101e6648f0e7fa369e2df3a82b968ac6d38c922e9789e8888b858308b007c6",
-      "sha256": "9934993721d85f80823758da4bb37551b052ca11291f9eef6d97090568359852",
+      "input": "f33b5179fb3a1c14053a65788c27116766f3ca81c38cdb46fa2c76f7f2ffc30d",
+      "sha256": "7593f06de01ee159c8af8e539a533977b8392d34ddeece3e38e3a153f238a0bc",
       "frames": [
         [
           800,
-          20016
+          18805
         ],
         [
-          52125,
-          72414
+          36614,
+          56378
         ],
         [
-          107933,
-          128571
+          77788,
+          97377
         ]
       ]
     },
     "assets/diagram-playtesting-iterate-0.gif": {
-      "input": "b2dde750846348cd770898d62fb08821bc6bef3ab13f413d0c6c7df272e23db1",
-      "sha256": "eca49525802a04795939b560dfd2af09a2e9dbfc34f2aa8f4c40f8d228534a11",
+      "input": "9858f40a504ac13b3a57c604870598f2be084e7ef21cd2e557cfe737fbc8df34",
+      "sha256": "7a2aed979bbd94046d04902e28316f58410ce3b99be494ebacbe43d195fa6426",
       "frames": [
         [
           800,
-          20676
+          20965
         ],
         [
-          64631,
-          84715
+          65064,
+          85168
         ],
         [
-          131522,
-          151790
+          132106,
+          152376
         ]
       ]
     },
     "assets/diagram-playtesting-iterate-1.gif": {
-      "input": "6e02a416369868ba5018f9350aae4d6fd30034aa370f14e08dc89e2578d5936d",
-      "sha256": "0034f2ef52e8cca790d2d71f957a0382cbdc972bb59461ffe2c35a9032be1330",
+      "input": "c7fe7b9c96f8baa6b2ac4611b3dfc373ecae505e24fa43303308e62ad517de50",
+      "sha256": "5dd4456ef761f50d448eea35388501e9203072ac1aa5db0ee99e5ba8e8044987",
       "frames": [
         [
           800,
-          16215
+          16421
         ],
         [
-          37825,
-          57047
+          37414,
+          56733
         ],
         [
-          81038,
-          100759
+          78838,
+          98662
         ]
       ]
     },
     "assets/diagram-playtesting-iterate-2.gif": {
-      "input": "07913f2c32429c6ca74f4d3c0cb83d6963c2bd6863a8c4328e9aeb91ccee18b6",
-      "sha256": "73aa8f1cd45eb3da9bfa40153fde0b9e4bbb1ba62784ad4249e15c60dc1c3b18",
+      "input": "a30670b4fc3c08fd1273d1eb584484e96b793e19842e0f2d7c7e693f483cca21",
+      "sha256": "7777ff2ca72e405c7e794ac76f92d1055393e018cd10daf25009a276102ccdae",
       "frames": [
         [
           800,
-          19376
+          19773
         ],
         [
-          53971,
-          72550
+          54215,
+          73009
         ],
         [
-          107836,
-          126657
+          104650,
+          123522
         ]
       ]
     },
     "assets/diagram-playtesting-iterate-3.gif": {
-      "input": "9a4fa2c3713401178957e9284dc870dd90ca883233177eecf5e742aa1cc0a322",
-      "sha256": "43949d56d37989c151c0319926288ea3ea2d75a1d324a04f7b4e72fd9407347e",
+      "input": "97aeac5e2da7d1a81b82d02f51295b20d5c6eda25a4f57dd2f9c9b70ba1bd867",
+      "sha256": "ad657c4e61ac2125cb78951cee5058ec01d560600d6e0b650293e5f615ca7885",
       "frames": [
         [
           800,
-          19919
+          17475
         ],
         [
-          54962,
-          75653
+          34703,
+          53931
         ],
         [
-          117284,
-          138538
+          76010,
+          95217
         ]
       ]
     }
