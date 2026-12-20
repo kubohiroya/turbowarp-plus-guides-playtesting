@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: プレイテスト：もう一度試してもらう
   summary: 変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認できます。
@@ -65,7 +68,14 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: 同じ人は一度学ぶと覚えている。最初の気づき方を比べるなら、できれば初めての別の人に同じ手順で試してもらう。
+        text:
+          - "同じ人は一度学ぶと覚えている。最初の気づき方を比べるなら、できれば"
+          - span: {text: "初めての別の人に同じ手順", style: keyword}
+          - "で試してもらう。"
+        figure:
+          asset: figure_playtesting_again
+          alt: "もう一度試してもらうの説明図"
+          caption: "もう一度試してもらう"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -158,6 +168,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_playtesting_again:
+    kind: image
+    file: figures/again.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

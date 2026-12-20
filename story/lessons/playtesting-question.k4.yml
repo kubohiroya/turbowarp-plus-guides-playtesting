@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: プレイテスト：何を知りたい？
   summary: 作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。
@@ -65,7 +68,16 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: 質問が先に答えを教えているよ。今回は、初めて遊ぶ人が説明なしでGを押すと気づくかを見よう。
+        text:
+          - "質問が先に答えを教えているよ。今回は、"
+          - span: {text: "初めて遊ぶ人", style: keyword}
+          - "が"
+          - span: {text: "説明なしでGを押すと気づくか", style: keyword}
+          - "を見よう。"
+        figure:
+          asset: figure_playtesting_question
+          alt: "何を知りたい？の説明図"
+          caption: "何を知りたい？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -158,6 +170,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_playtesting_question:
+    kind: image
+    file: figures/question.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
