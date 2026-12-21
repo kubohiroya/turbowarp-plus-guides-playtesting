@@ -153,6 +153,7 @@ scenes:
         styles:
           - pura
         stableId: playtesting-question__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
@@ -165,6 +166,8 @@ scenes:
         styles:
           - moko
         stableId: playtesting-question__practice-1
+        point:
+          block: key
         text: 講座用スプライトのGをコード画面でクリックし、5個の星が出ることを作者側で確認するね。
         waitFor: advance
     - Pura.say:
@@ -375,6 +378,7 @@ scenes:
         styles:
           - pura
         stableId: playtesting-observe__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
@@ -595,6 +599,7 @@ scenes:
         styles:
           - pura
         stableId: playtesting-ask__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
@@ -815,18 +820,23 @@ scenes:
         styles:
           - pura
         stableId: playtesting-change__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: playtesting-change__practice-0
+        point:
+          block: hkey
         text: この単元の案内文は「Gキーで星を出す」になっている。Gで5個出ることは変えず、Hのかたまりで文を表示しよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: playtesting-change__practice-1
+        point:
+          block: show
         text: Hを実行すると講座用スプライトが文を3秒表示するね。実行画面で文字と星の場所が読めるか確認する。
         waitFor: advance
     - Pura.say:
@@ -1032,6 +1042,7 @@ scenes:
         styles:
           - pura
         stableId: playtesting-again__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
@@ -1044,6 +1055,8 @@ scenes:
         styles:
           - moko
         stableId: playtesting-again__practice-1
+        point:
+          block: hkey
         text: 案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。
         waitFor: advance
     - Pura.say:
@@ -1248,6 +1261,7 @@ scenes:
         styles:
           - pura
         stableId: playtesting-iterate__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
