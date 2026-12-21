@@ -162,6 +162,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -206,6 +207,9 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。",
+          "point": {
+            "block": "hkey"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

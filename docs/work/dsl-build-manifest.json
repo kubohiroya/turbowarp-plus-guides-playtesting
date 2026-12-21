@@ -11,10 +11,10 @@
   "artifacts": [
     {
       "filename": "playtesting-question-4.0.sb3",
-      "bytes": 87425,
-      "sha256": "40731114c4c6588120c55e8c0a6fe332261056280b0c7ad6b776b483d300fec0",
+      "bytes": 87546,
+      "sha256": "b399ae6d15edd8df2845a2b1f38f4320dd50137e7f8ffdc2808bd1404d8e504f",
       "source": "story/lessons/playtesting-question.k4.yml",
-      "sourceSha256": "bfa1bdf79b2283f71720336edad9ff19d56cc5b3f01d602a051777e6dab209ab",
+      "sourceSha256": "12d16f841365c69901909654564b4ac180f68116f7ffa0bc51352971f87c121f",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -28,10 +28,10 @@
     },
     {
       "filename": "playtesting-observe-4.0.sb3",
-      "bytes": 87547,
-      "sha256": "40949a8b37e4f5093483dc2acf358b594ad5fa76a5a175ddf9209973372eeeb3",
+      "bytes": 87669,
+      "sha256": "9241c43f8a8f4b65f3ebc29b0e173e8ad94e3452b51a5eba008c306d90ffc1c8",
       "source": "story/lessons/playtesting-observe.k4.yml",
-      "sourceSha256": "1c3c7644b8384f424f43aec40e692174cfc8ffc38ced276027e1f40bdca6e12b",
+      "sourceSha256": "7b4e2b6086c691a47181438320c2249a7ab12244608187af806db0c53ef32cb1",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -45,10 +45,10 @@
     },
     {
       "filename": "playtesting-ask-4.0.sb3",
-      "bytes": 87255,
-      "sha256": "246401ceed60e2a71ad0b0aa7c037a454494b722937ef11d6f580cc8b1ff2b14",
+      "bytes": 87363,
+      "sha256": "c8478aeaf5eaac81361f07a6a58e069ce6816a4b853c2c48a9916549b23b9c5d",
       "source": "story/lessons/playtesting-ask.k4.yml",
-      "sourceSha256": "421ac9c1c6b349c5528f2d6748a27aa67fa877cc56da9849d0f7c852003d5460",
+      "sourceSha256": "5c60efbcbf68b8f35361f6094f620c6e8d51b964b01de49c25c6e9e06ec8ac9b",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -62,10 +62,10 @@
     },
     {
       "filename": "playtesting-change-4.0.sb3",
-      "bytes": 87606,
-      "sha256": "cf5351105e1a73b3815ac5ede30ab36b7e0412177002c42eca953bc2a8cf628e",
+      "bytes": 87821,
+      "sha256": "c9934a786cd3c4c10f9d4145e04d7e3cc2afa0191cca320c058c67a6db08ac46",
       "source": "story/lessons/playtesting-change.k4.yml",
-      "sourceSha256": "460a7f8c5c3050b085f426fb2f98ddc4589ad24417af35224ee6510f91357a71",
+      "sourceSha256": "902e04a5b39a6e916ca70ffad6946c5dabd303112685a01c3cecc7b375dbc10a",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -79,10 +79,10 @@
     },
     {
       "filename": "playtesting-again-4.0.sb3",
-      "bytes": 87352,
-      "sha256": "84e2372074b0b89a8638a6bafa9e5306532abfe0cfa36f215163604374413bbc",
+      "bytes": 87517,
+      "sha256": "3b806f53a1672b718cb17a6618bed76d76f470026142669b1291331645339eac",
       "source": "story/lessons/playtesting-again.k4.yml",
-      "sourceSha256": "9f0f2c14babffa2d2ef72b021a1eedb1c5b0ef6b9ff38157ad4be21d2ba5281f",
+      "sourceSha256": "ae29989a247e5652e4e3840ae0de89d94e87e7c6aa636d8ad2503d7cbcf38e6f",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -96,10 +96,10 @@
     },
     {
       "filename": "playtesting-iterate-4.0.sb3",
-      "bytes": 87276,
-      "sha256": "63198182634a18a4445f42c6f78aecda191d5606a69fdd603faa14cfcfc92f49",
+      "bytes": 87391,
+      "sha256": "1687d339aa740c72c408510f9e3b1f17ddeade7d70f1ed6209f69839fb587eef",
       "source": "story/lessons/playtesting-iterate.k4.yml",
-      "sourceSha256": "08202fa89a417407bd4bf976f179c4a948c754841a38292fa2d4dfdb0af401ca",
+      "sourceSha256": "8fafd6f274d48e25c08f9b0994386e7b99c066033b6861f863777f0bbfbc8bd2",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "playtesting-4.0.sb3",
-      "bytes": 125696,
-      "sha256": "86d1837c8ddd1116986656a7379d690a79eae73286419744a65fa4708d1c1fac",
+      "bytes": 126099,
+      "sha256": "2a17548cdf815a813b5691ebb4dbd73d2d58c91436a81956dc5e516a7b5a0eb3",
       "source": "story/playtesting.k4.yml",
-      "sourceSha256": "d632a5f16f0344732d8c052c7e9e24678ea6a6a719fb6640bfede97c9b53b6c0",
+      "sourceSha256": "6b2b6b4295323a3516c8a2ff8d161eb6e169e2d3e8f641d849d9a3caaf983de8",
       "sections": 24,
       "speeches": 109,
       "targets": [
