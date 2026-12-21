@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。
+        text: "止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。ぼくもよく、考えごとをしてるだけなのに眠そうって言われる。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

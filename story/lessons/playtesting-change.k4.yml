@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 説明も速さも色も一度に変えたら、何がよかったのか分からなくなった。
+        text: "説明も速さも色も一度に変えたら、何がよかったのか分からなくなった。髪型も服も靴も一度に変えたら、どこを褒められたか分からないのと同じだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

@@ -46,7 +46,7 @@ scenes:
         styles:
           - moko
         anchor: playtesting-question__want
-        text: 遊んでもらったけれど、何を見ればよいか決めずに感想だけ聞いてしまった。
+        text: 遊んでもらったけれど、何を見ればよいか決めずに感想だけ聞いてしまった。感想は「楽しかった！」だけだったよ。うれしいけど。
         waitFor: advance
     - Pura.say:
         styles:
@@ -266,7 +266,7 @@ scenes:
         styles:
           - moko
         anchor: playtesting-observe__want
-        text: 止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。
+        text: 止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。ぼくもよく、考えごとをしてるだけなのに眠そうって言われる。
         waitFor: advance
     - Pura.say:
         styles:
@@ -488,7 +488,7 @@ scenes:
         styles:
           - moko
         anchor: playtesting-ask__want
-        text: 「Gの説明があればできたよね」と聞いたら、うなずいてくれたけれど本音が分からない。
+        text: 「Gの説明があればできたよね」と聞いたら、うなずいてくれたけれど本音が分からない。「プリン好きだよね？」って聞かれたら、ぼくもうなずいちゃう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -708,7 +708,7 @@ scenes:
         styles:
           - moko
         anchor: playtesting-change__want
-        text: 説明も速さも色も一度に変えたら、何がよかったのか分からなくなった。
+        text: 説明も速さも色も一度に変えたら、何がよかったのか分からなくなった。髪型も服も靴も一度に変えたら、どこを褒められたか分からないのと同じだね。
         waitFor: advance
     - Pura.say:
         styles:
@@ -929,7 +929,7 @@ scenes:
         styles:
           - moko
         anchor: playtesting-again__want
-        text: 案内を足した後、すぐ「改善した」と言い切ってよいか迷った。
+        text: 案内を足した後、すぐ「改善した」と言い切ってよいか迷った。一人が笑っただけで、ギャグ大成功とは言えないもんね。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1145,7 +1145,7 @@ scenes:
         styles:
           - moko
         anchor: playtesting-iterate__want
-        text: 観察メモが増えたけれど、次に何を変えるか決められなくなった。
+        text: 観察メモが増えたけれど、次に何を変えるか決められなくなった。メモの山に埋もれそう。
         waitFor: advance
     - Pura.say:
         styles:
