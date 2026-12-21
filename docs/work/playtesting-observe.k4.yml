@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: プレイテスト：黙って見てみる
   summary: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
@@ -65,7 +68,14 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: 今回は案内が伝わるかを見るので、まず本人が何をするか待とう。困ったらやめられると最初に伝えておく。
+        text:
+          - "今回は案内が伝わるかを見るので、まず"
+          - span: {text: "本人が何をするか待とう", style: keyword}
+          - "。困ったらやめられると最初に伝えておく。"
+        figure:
+          asset: figure_playtesting_observe
+          alt: "黙って見てみるの説明図"
+          caption: "黙って見てみる"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -163,6 +173,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_playtesting_observe:
+    kind: image
+    file: figures/observe.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
