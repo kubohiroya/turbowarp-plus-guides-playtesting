@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 「Gの説明があればできたよね」と聞いたら、うなずいてくれたけれど本音が分からない。
+        text: "「Gの説明があればできたよね」と聞いたら、うなずいてくれたけれど本音が分からない。「プリン好きだよね？」って聞かれたら、ぼくもうなずいちゃう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

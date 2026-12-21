@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 観察メモが増えたけれど、次に何を変えるか決められなくなった。
+        text: "観察メモが増えたけれど、次に何を変えるか決められなくなった。メモの山に埋もれそう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

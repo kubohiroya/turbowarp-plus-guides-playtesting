@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 案内を足した後、すぐ「改善した」と言い切ってよいか迷った。
+        text: "案内を足した後、すぐ「改善した」と言い切ってよいか迷った。一人が笑っただけで、ギャグ大成功とは言えないもんね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

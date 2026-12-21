@@ -25,7 +25,7 @@
         {
           "id": "want",
           "actor": "moko",
-          "text": "観察メモが増えたけれど、次に何を変えるか決められなくなった。",
+          "text": "観察メモが増えたけれど、次に何を変えるか決められなくなった。メモの山に埋もれそう。",
           "placement": {
             "pura": {
               "target": "code.workspace",
