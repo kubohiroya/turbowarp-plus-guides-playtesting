@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 観察メモが増えたけれど、次に何を変えるか決められなくなった。
+        anchor: want
+        text: "観察メモが増えたけれど、次に何を変えるか決められなくなった。メモの山に埋もれそう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 多くの案を一度に入れず、目的に影響する問題から一つ選びたいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。根拠と次の確認方法を一緒に書きたい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 友だち三人の意見を全部取り入れよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "意見を並べて、"
           - span: {text: "同じ困りごとが繰り返し出るか", style: keyword}
@@ -79,12 +79,12 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: 「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残せば、次の改良を考える材料になる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「次に変えることを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -97,28 +97,28 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: 観察した事実を並べ、最初の操作を妨げた問題を選ぼう。作者の好みだけの変更とは分ける。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: 「案内が消えてから読み始めた」なら、次は表示時間だけを変える案を考えるね。どの結果になればよいか先に書く。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: Gの星の数など他の条件を保って変更し、同じ問いで再び観察しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 保存した版、変えた点、実際に確認した結果、次に残した問いを記録するね。Gitや配布講座の版管理と組み合わせられるよ。
         waitFor: advance
     - goto: more
@@ -131,7 +131,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           この場面で試すなら、どちら？
           A：出た意見をすべて一度に反映する
@@ -140,23 +140,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 実際に試していない改善を、効果があったと書かない。予定と結果を分ける。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: すべての指摘を採用する必要はない。目的・制約・観察結果から今回扱う範囲を決める。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
