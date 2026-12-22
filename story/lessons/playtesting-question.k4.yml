@@ -113,6 +113,10 @@ scenes:
         anchor: practice-1
         point: {block: key}
         text: 講座用スプライトのGをコード画面でクリックし、5個の星が出ることを作者側で確認するね。
+        figure:
+          asset: blocks_question_g
+          alt: "「gキーが押されたとき」の台本。帽子と、もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。"
+          caption: "作者側で確かめるG（赤い枠：帽子と星を並べる 5 60）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -172,6 +176,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_question_g:
+    kind: image
+    file: figures/blocks/question-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_playtesting_question:
     kind: image
     file: figures/question.svg

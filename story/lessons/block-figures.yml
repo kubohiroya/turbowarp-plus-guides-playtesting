@@ -1,0 +1,71 @@
+# 会話に添えるブロック図の定義です。npm run figures:blocks で figures/blocks/*.svg を作ります
+# （Playwright が要ります。入っていなければ先に npm i --no-save playwright）。
+# 図は練習作品のブロックを Plus Editor で描き、そのまま静的な SVG に写したものです。PNG は使いません。
+# 観察と聞き取りが中心の単元（observe・ask）には図を付けていません。
+#
+# anchors: 図を添えるセリフ。project: ブロックを読む作品。target: スプライト名。
+# parts: 上から並べる台本。script は帽子ブロックから下まで、block はそのブロックだけ。
+# highlight: 赤い枠で囲むブロック。opcode（カテゴリなしの名前でもよい）・hat（所属する台本の
+#            帽子ブロック）・label（値の一致）・has（値の一部）・nth（何番目か、0から）で選びます。
+output: figures/blocks
+figures:
+  question:
+    - anchors: [practice-1]
+      file: question-g.svg
+      project: docs/work/playtesting-question-4.0.sb3
+      target: 講座：何を知りたい？
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: whenkeypressed, label: g}, {opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 作者側で確かめるG（赤い枠：帽子と星を並べる 5 60）
+      alt: 「gキーが押されたとき」の台本。帽子と、もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。
+  change:
+    - anchors: [practice-0]
+      file: change-h.svg
+      project: docs/work/playtesting-change-4.0.sb3
+      target: 講座：一度に一つ直す
+      parts: [{script: {opcode: whenkeypressed, label: h}}]
+      highlight: [{opcode: whenkeypressed, label: h}, {opcode: say, hat: {opcode: whenkeypressed, label: h}}]
+      caption: 文を表示するHのかたまり（赤い枠：帽子と案内文を言う）
+      alt: 「hキーが押されたとき」の台本。表示する、案内文と言う、3秒待つ、空の文を言う、隠す。帽子と「案内文と言う」が赤い枠で囲まれています。
+    - anchors: [practice-1]
+      file: change-h-wait.svg
+      project: docs/work/playtesting-change-4.0.sb3
+      target: 講座：一度に一つ直す
+      parts: [{script: {opcode: whenkeypressed, label: h}}]
+      highlight: [{opcode: say, hat: {opcode: whenkeypressed, label: h}}, {opcode: wait, label: '3'}]
+      caption: 3秒表示する部分（赤い枠：案内文と言う・3秒待つ）
+      alt: 「hキーが押されたとき」の台本。「案内文と言う」と「3秒待つ」が赤い枠で囲まれています。その後、空の文を言って隠します。
+    - anchors: [practice-3]
+      file: change-text.svg
+      project: docs/work/playtesting-change-4.0.sb3
+      target: 講座：一度に一つ直す
+      parts: [{script: {opcode: whenkeypressed, label: h}}, {script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: variable, label: 案内文}, {opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 変えるのは案内文だけ（赤い枠：案内文・そのままの星を並べる 5 60）
+      alt: 上はHの台本で変数「案内文」が赤い枠、下はGの台本で、変えずに残す「星を並べる 5 60」が赤い枠です。
+  iterate:
+    - anchors: [practice-1]
+      file: iterate-wait.svg
+      project: docs/work/playtesting-iterate-4.0.sb3
+      target: 講座：次に変えることを決める
+      parts: [{script: {opcode: whenkeypressed, label: h}}]
+      highlight: [{opcode: wait, label: '3'}]
+      caption: 表示時間だけを変えるなら（赤い枠：3秒待つ）
+      alt: 「hキーが押されたとき」の台本。案内文と言った後の「3秒待つ」が赤い枠で囲まれています。
+    - anchors: [practice-2]
+      file: iterate-g.svg
+      project: docs/work/playtesting-iterate-4.0.sb3
+      target: 講座：次に変えることを決める
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 保つ条件（赤い枠：星を並べる 5 60）
+      alt: 「gキーが押されたとき」の台本。変えずに保つ「星を並べる 5 60」が赤い枠で囲まれています。
+  again:
+    - anchors: [practice-1]
+      file: again-h.svg
+      project: docs/work/playtesting-again-4.0.sb3
+      target: 講座：もう一度試してもらう
+      parts: [{script: {opcode: whenkeypressed, label: h}}]
+      highlight: [{opcode: whenkeypressed, label: h}, {opcode: say, hat: {opcode: whenkeypressed, label: h}}]
+      caption: 案内文を表示するH（赤い枠：帽子と案内文を言う）
+      alt: 「hキーが押されたとき」の台本。帽子と「案内文と言う」が赤い枠で囲まれています。3秒待ってから文を消して隠します。
