@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ポーズで進む紙芝居をテストしよう｜プラとモコ</title><link rel="stylesheet" href="pose.css"></head>
+<body><turbowarp-plus-header family-only data-guide-family><a href="https://kubohiroya.github.io/turbowarp-plus-packages/" style="display:block;padding:.5rem 1rem;font:600 .92rem/1.6 system-ui,sans-serif">TurboWarp Plus</a></turbowarp-plus-header><script type="module" data-guide-family src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script><main><div role="navigation" aria-label="上位の目次" data-guide-up style="display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;margin:0 0 1rem;font:600 .92rem/2 system-ui,sans-serif"><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/talk-lessons/specialists.html">専門講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a data-catalog href="../index.html">講座トップ</a></div>
+<header><small>プレイテスト講座　発展実習　｜　50分 × 2</small>
+<h1>ポーズを変えていないのに、<br>物語が進んだ？</h1>
+<p>モコ「まだ待ってほしかったのに、背景を替えたら次の場面に行っちゃったよ」<br>プラ「合図を見落とすのと、勝手に進むのと、どちらが多いか調べよう」</p>
+<nav><a href="#train">① 学習</a><a href="#test">② 比較</a><a href="#final">③ 最終確認</a><a href="#teacher">授業案</a></nav></header>
+<section id="train"><h2>① 何を手がかりにした？</h2>
+<p>手児奈のようにポーズで進む紙芝居を想定する。<b>待つ（stand）</b>と<b>進む（kime）</b>は演じ手が意図した合図。腕の高さだけでは区別しにくい例もある。</p>
+<p>撮影不要。架空の24例を、学習用Tの8例、比較用Vの10例、最終確認用Fの6例に分けた。実際のカメラやTeachable Machineの測定値は含まない。</p>
+<p>入力は腕の高さ（0〜100）と背景（青＝0、黄＝100）。棒人形はこの2つの数値を図にしたもの。CSVはBの条件を収録し、Aでは学習例の背景だけを待つ＝青、進む＝黄に置き換える。下の8例で「待つ」と「進む」の背景を比べよう。</p>
+<div id="cards"></div>
+<fieldset id="choices" disabled><legend>判定の方法</legend>
+<label><input type="radio" name="mode" value="biased" checked> A　学習例の背景に偏りあり</label>
+<label><input type="radio" name="mode" value="balanced"> B　両方の背景を同数ずつ学習</label>
+<label><input type="radio" name="mode" value="rule"> C　人が決めたルール（腕が65以上なら進む）</label>
+</fieldset>
+<output id="center">データを読み込んでいます…</output>
+<details><summary>分類の仕組みを手計算する</summary>
+<p>A・Bは正解付きの例からクラスごとに腕と背景の平均を求める。未知の例は近い中心に分類する。距離の二乗＝（腕の差）²＋（背景の差）²。同距離なら待つ。Cは学習を行わず、背景も見ない。</p>
+<p>例えばV02は腕25、背景100。Aでは「待つ」までの距離の二乗は25＋10000、「進む」までは3025。Bに変えて計算し直そう。背景の数値に大きな差を与えたことも結果に効く。</p></details>
+</section>
+<section id="test"><h2>② 同じ10例で比べよう</h2>
+<p>モコ「正解率が同じなら、中身も同じかな？」<br>プラ「V02の背景だけ替えるとどうなる？　予想してから、10例全部で試そう」</p>
+<label><input id="flip" type="checkbox" disabled> 比較用の背景だけ青と黄を入れ替える</label>
+<button id="run" disabled>10例を判定する</button>
+<div id="report" aria-live="polite"></div>
+<details><summary>混同行列の読み方</summary>
+<p>行が正解、列が予測。右上は待ちたいのに進む誤り。左下は合図を見落とす誤り。例えば「待つ」が6例なら、右上を6で割ると「待つ」の誤り率が求まる。両クラスを合計した正解率と区別しよう。</p></details>
+<div id="examples"></div>
+<h3>比較記録</h3><p>条件ごとに1行残る。最初にAの背景だけを替え、元に戻してからB、Cを試そう。どの誤りを優先して減らす？</p>
+<div id="history"></div>
+<p><a class="button" target="_blank" rel="noopener" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-playtesting%2Fpose%2Fpose.sb3">Editorでブロックを調べる</a></p>
+<p>緑の旗で初期化し、ステージを選んで数字の 1（A）、2（B）、3（C）を順番に押す。各回、例が10になるまで待ち、4つの「正解→予測」の数を背景変更前の表と照合する。作品は学習済みの中心を数値として使う。Cの条件を「64より大きい」から「54より大きい」に変え、どの例が動くか確かめよう。</p>
+</section>
+<section id="final"><h2>③ 採用する方法を決めてから確かめよう</h2>
+<p>モコ「一番たくさん当たった方法にする？」<br>プラ「合図が通らないと困る場面もあるよ。理由を先に書いて、まだ使っていない6例で確認しよう」</p>
+<label>優先したいことと採用理由<textarea id="reason" rows="3" placeholder="個人名は書かず、比較記録の数値を根拠にしよう"></textarea></label>
+<label>採用する方法 <select id="pick"><option value="biased">A　偏りあり</option><option value="balanced">B　背景均等</option><option value="rule">C　ルール</option></select></label>
+<button id="reveal" disabled>初めての6例で評価</button>
+<p id="hint">A・B・Cを元の背景で比較し、採用理由を書こう。</p>
+<div id="finalReport" aria-live="polite"></div>
+<p>結果を見てから調整したら、次の評価には別の新しい例が必要。腕の動かし方や撮影条件が変わっても使えるか、ボタンで進める選択肢も含めて提案しよう。</p>
+<button disabled id="reset">比較記録と記入内容を消す</button>
+</section>
+<section id="teacher"><h2>先生へ　授業案と評価例</h2>
+<details><summary>50分×2の進め方と評価</summary>
+<p>1時間目は紙芝居の誤動作の予想10分、中心の計算15分、比較用10例の判定と背景の反転25分。2時間目はEditorで再現15分、方式選択と最終確認20分、利用条件とデータの扱いを発表15分。</p>
+<p>学習例と評価例を区別し、2種類の誤りを正しい分母で説明できれば基本を達成。条件を一つずつ変えた結果から利用の限界と代替操作を提案できれば発展。精度の高さ自体は採点しない。</p>
+<p><a href="https://kubohiroya.github.io/turbowarp-plus-guides-kamishibai-authoring/blocks/pose.html">紙芝居第12単元</a>はポーズで場面を進める制作、本実習は分類の評価、<a href="https://kubohiroya.github.io/turbowarp-plus-guides-vibe-coding/talk-lessons/">バイブコーディング講座</a>はAIの提案を使った開発と検証を扱う。</p></details>
+<details><summary>解答例　最終確認が終わってから開く</summary>
+<p>元の背景でAは待つ誤り3/6、進む誤り2/4。背景を逆にすると正解率50%のまま全10例の予測が逆転。Bでは2/6、1/4で正解率70%。Cは0/6、2/4で80%。勝手に進むのを避けるならC、進む合図の見落としを減らすならBが候補になる。</p>
+<p>最終確認はAが4/6、Bが5/6、Cが4/6正解。少数の架空例で順位を一般化できない。実際のポーズ推定の誤差、体格、カメラ位置、照明、連続フレームの影響は含まれない。</p></details>
+<details><summary>撮影しない授業と、実機へ広げる場合の保存・削除</summary>
+<p>標準実習は撮影・画像送信なし。学習した中心と比較記録はページ内のメモリで扱う。消去ボタンで回答を消し、タブを閉じる。CSVには架空の数値と正解、SB3には比較用数値と学習済み中心が含まれる。保存したファイルは端末から削除し、ごみ箱も空にする。</p>
+<p>発展は任意。学校が利用を認めた環境で、撮影への同意と代替手段を用意する。既存のTeachable Machineポーズモデルを使う場合は、学習に使っていない別の演技で待つ6回・進む4回を試し、背景だけを替えて再試行する。連写を学習と評価にまたがって分けない。未検出も別に記録し、誤り率の分母から黙って外さない。ポーズ推定では背景の影響は間接的で、教材の数値とは一致しない。</p>
+<p>実機では映像の取得と判定を区別する。Camera Sourceのプレビューだけでは分類できない。教員が管理する既存モデルでの推論に限り、新規画像・動画の保存やモデルの公開は行わない。終了時に入力停止、タブを閉じてカメラ権限を解除する。集計紙は授業後に回収・裁断。既存モデルは配布元に残り、端末での削除では消えない。廃止時は管理者が配布先から削除し、URLで取得できないことを確認する。管理できないモデルは使用しない。</p></details>
+<p><a href="poses.csv" download>架空の24例（CSV）</a>　<a href="pose.sb3" download>集計作品（SB3）</a></p></section>
+</main><script type="module" src="lab.mjs"></script></body></html>
