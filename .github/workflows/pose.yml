@@ -1,0 +1,28 @@
+name: Pose evaluation
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'docs/pose/**'
+      - 'scripts/build-pose.py'
+      - 'tests/pose.py'
+      - 'tests/pose.mjs'
+      - '.github/workflows/pose.yml'
+permissions:
+  contents: read
+jobs:
+  pose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build-pose.py && git diff --exit-code docs/pose
+      - run: node tests/pose.mjs
+      - run: pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/pose.py
