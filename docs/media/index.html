@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>いちばん高い塔はどれ？｜プラとモコ</title><link rel="stylesheet" href="style.css"><script type="module" src="lab.mjs"></script></head>
+<body><turbowarp-plus-header family-only data-guide-family><a href="https://kubohiroya.github.io/turbowarp-plus-packages/" style="display:block;padding:.5rem 1rem;font:600 .92rem/1.6 system-ui,sans-serif">TurboWarp Plus</a></turbowarp-plus-header><script type="module" data-guide-family src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script><main><div role="navigation" aria-label="上位の目次" data-guide-up style="display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;margin:0 0 1rem;font:600 .92rem/2 system-ui,sans-serif"><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/talk-lessons/specialists.html">専門講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a data-catalog href="../index.html">講座トップ</a></div>
+<header><small>プレイテスト講座　発展実習 ／ 50分 × 2</small>
+<h1>いちばん高い塔はどれ？</h1>
+<p>プラとモコの港町に、船から見える案内板を作ろう。風景を見せたいときと、高さを比べたいとき、同じ絵が使えるだろうか。</p>
+<a href="#point">座標変換</a>　<a href="#scene">投影と描画</a>　<a href="#test">利用者テスト</a>　<a href="#editor">作品を改造</a></header>
+<section id="point"><h2>01　灯りを動かす</h2>
+<p><b>モコ</b>　原点から右へ40の灯りを、反時計回りに90度回すよ。<br><b>プラ</b>　そのあと右へ20ずらそう。先にずらしてから回すと同じ場所かな？</p>
+<svg viewBox="0 0 300 200" role="img" aria-label="右がx正方向、上がy正方向。白丸は出発点、黄丸は変換後">
+<path d="M5 100H295 M150 5V195" stroke="#94bfc7"/><path d="M150 100h40" stroke="white" stroke-dasharray="3 3"/>
+<g fill="white"><text x="278" y="92">x</text><text x="158" y="18">y</text><circle cx="190" cy="100" r="5"/></g>
+<circle id="dot" r="8" fill="#ffcc4d"/></svg>
+<label>倍率 <select id="scale"><option>1</option><option>2</option></select></label>
+<label>回転 <select id="angle"><option>0</option><option>90</option><option>180</option><option>270</option></select>度</label>
+<label>右へ <select id="shift"><option>0</option><option>20</option></select></label>
+<output id="coords"></output>
+<details><summary>評価例　順序と座標の向き</summary>
+<p>倍率1で回転後に移動すると (20,40)。先に移動すると (0,60)。90度の回転は (x,y) を (−y,x) にする。画面では下が正なので、描くときは中心の縦位置から y を引く。</p></details></section>
+<section id="scene"><h2>02　風景を描く、数値を読む</h2>
+<p><b>プラ</b>　遠くにある塔は小さく見えるよ。<br><b>モコ</b>　見た目の高さだけで選んだらどうなる？　投影を変えて、正面の高さの順位を予想しよう。</p>
+<label>投影 <select id="mode"><option value="depth">透視投影</option><option value="flat">平行投影</option></select></label>
+<label>描画幅 <select id="quality"><option>240</option><option selected>960</option></select></label>
+<div class="stage"><video id="video" muted playsinline aria-hidden="true"></video><canvas id="view" role="img" aria-label="塔の正面の表示高を比較する図"></canvas></div>
+<div id="test">
+<button id="start">高さ当てを開始</button>
+<div id="answers" hidden><button value="A">1　A</button> <button value="B">2　B</button> <button value="C">3　C</button></div>
+<output id="feedback">開始すると高さの表示が消えます。</output></div>
+<output id="size"></output>
+<button id="bench">低・高を計測して自動選択</button><output id="cost"></output>
+<p>図の px は幅480の基準画面での長さ。描画幅を変えても構図は同じ。各幅10回の描画と画素読出しを計測し、高解像度が平均16.67 msを超えるかデータ節約設定を検出したら低解像度にする。これは60回/秒を目安とした選択で、実際の表示回数や消費電力の測定ではない。手動でも切り替えられる。</p>
+<details><summary>評価例　投影・解像度と誤読の関係</summary>
+<p>塔の高さと正面までの距離は A (80,240)、B (120,480)、C (100,300)。焦点距離240で、相似な三角形から画面の高さは 240 × 高さ ÷ 距離。透視では80、60、80になり、最も高いBが最も短く見える。平行投影では距離を使わず、同じ基線から80、120、100と読める。</p>
+<p>正面と見える側面の頂点を投影して遠くから塗る簡易モデル。交差する面の隠れ方は扱わない。幅240から960にすると画素数と非圧縮画像の容量は16倍。斜線や文字の読みやすさ、計測時間も16倍になるか実測値を添えて説明しよう。</p></details></section>
+<section><h2>03　別の端末で遊んでもらう</h2>
+<p><b>モコ</b>　タブレットには数字キーがないよ。カメラを断ったら？<br><b>プラ</b>　ボタンでも遊べるようにしよう。画面の背景を変えて、文字が読めるかも確かめよう。</p>
+<p id="input"></p>
+<button id="camera">カメラを背景にする</button> <button id="off">中止・停止</button>
+<output id="status">初期状態は図のみ。許可は任意です。</output>
+<p>人や私物を映さずに試そう。映像はこのページ内で背景としてだけ使い、記録・送信しない。位置追跡を伴うARは行わない。非対応・拒否時やテスト中は図を使う。</p>
+<ol><li>変更前は透視、改善版は平行に設定。描画幅と端末は固定する。</li>
+<li>答えを見ていない協力者に図と回答ボタンだけを見せ、「実際に一番高い塔は？」と同じ言葉で尋ねる。<a href="#scene">図に戻り</a>、開始して一つ選んでもらう。タップ、クリック、数字1〜3に対応。</li>
+<li>別の協力者で改善版も試す。人数、正答割合、平均秒数を比較し、行動と本人の言葉は分けてメモする。氏名は不要。次に変える点を一つ決める。</li></ol>
+<output id="totals">未記録</output><ol id="history"></ol><button id="clear">試行を消す</button>
+<p>回答と所要時間はこのページを開いている間だけ保持。再読み込みで消える。</p>
+<details><summary>評価例　読みやすさをどう判断する？</summary>
+<p>仮に同じ幅で透視が1/3、平行が3/3なら、比較用には平行を採用する理由になる。少人数で、参加者の違いもある。実施前の予想と実際の記録を区別し、同じ人に繰り返す場合は答えを覚える影響も書こう。</p></details></section>
+<section id="editor"><h2>04　公開Editorで灯りを改造する</h2>
+<p><b>プラ</b>　距離が倍になると、中心からの距離と大きさは？<br><b>モコ</b>　数字キーとタップの両方で確かめて、右にある灯りを左へ移してみよう。</p>
+<a class="go" target="_blank" rel="noopener" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-playtesting%2Fmedia%2Flight.sb3">公開Editorで開く ↗</a>　<a href="light.sb3">作品を保存</a>
+<p>実行画面で緑の旗を押し、1（近く）→2（遠く）→3（平行）の順に試す。灯りを押しても順に切り替わる。灯りのコードで「横位置」を80から−80に変え、緑の旗で再実行しよう。</p>
+<details><summary>評価例　入力を替えても同じか</summary><p>初期の x と大きさは順に (80,100%)、(40,50%)、(80,100%)。改造後の x は −80、−40、−80。距離は正の値を使う。平行では距離による縮小を行わない。</p></details>
+<h3>発展　3Dシーンとデータ構造の違い</h3>
+<p><a href="https://github.com/kubohiroya/turbowarp-scene-graph">scene-graph</a> は物体の親子関係と配置を記述・検証する。旧3d-scene-dslはここに統合済み。<a href="https://github.com/kubohiroya/turbowarp-3d-scene-runtime">3d-scene-runtime</a> は記述を読み、A-Frameで描画し、必要ならARの追跡対象に結び付ける。WebGLが使える環境では、提供元と拡張の権限を確認してから同リポジトリの立方体の例を試し、スペースキーで位置を変えよう。</p>
+<p>配列や木の中身と探索過程を図示する場合は<a href="https://kubohiroya.github.io/turbowarp-plus-guides-algorithms/observation-guide.html">観察パネル</a>を使う。塔の絵やシーンの親子関係とは観察目的が異なる。</p>
+<p>提出時はコア（GVの画素表現・MRの容量計算）と専門選択（GVの投影・可視化、HCIの評価、PBDの端末制約）を分け、予想・操作・実測・根拠を各1例書く。</p></section></main></body></html>
