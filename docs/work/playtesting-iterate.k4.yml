@@ -111,9 +111,9 @@ scenes:
         anchor: practice-1
         text: 「案内が消えてから読み始めた」なら、次は表示時間だけを変える案を考えるね。どの結果になればよいか先に書く。
         figure:
-          asset: blocks_iterate_wait
-          alt: "「hキーが押されたとき」の台本。案内文と言った後の「3秒待つ」が赤い枠で囲まれています。"
-          caption: "表示時間だけを変えるなら（赤い枠：3秒待つ）"
+          asset: result_iterate_practice_1
+          alt: "「3秒待つ」だった部分が6秒に変わり、赤い枠で囲まれている。5秒後も、星は「Gキーで星を出す」と言っている。"
+          caption: "待つ時間だけを6秒に変えた案：5秒たっても、まだ読める"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -177,13 +177,11 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
-  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_iterate_wait:
+  result_iterate_practice_1:
     kind: image
-    file: figures/blocks/iterate-wait.svg
+    file: figures/results/iterate-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_iterate_g:
     kind: image
     file: figures/blocks/iterate-g.svg

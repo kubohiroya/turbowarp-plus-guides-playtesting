@@ -170,9 +170,9 @@ scenes:
           block: key
         text: 講座用スプライトのGをコード画面でクリックし、5個の星が出ることを作者側で確認するね。
         figure:
-          asset: blocks_question_g
-          alt: 「gキーが押されたとき」の台本。帽子と、もしクローンか＝0なら呼ぶ「星を並べる 5 60」が赤い枠で囲まれています。
-          caption: 作者側で確かめるG（赤い枠：帽子と星を並べる 5 60）
+          asset: result_question_practice_1
+          alt: Gのかたまりの帽子が赤い枠で囲まれている。ステージに星が五つ並ぶ。
+          caption: 作者側で確かめた結果：星が5個
         waitFor: advance
     - Pura.say:
         styles:
@@ -847,9 +847,9 @@ scenes:
           block: show
         text: Hを実行すると講座用スプライトが文を3秒表示するね。実行画面で文字と星の場所が読めるか確認する。
         figure:
-          asset: blocks_change_h_wait
-          alt: 「hキーが押されたとき」の台本。「案内文と言う」と「3秒待つ」が赤い枠で囲まれています。その後、空の文を言って隠します。
-          caption: 3秒表示する部分（赤い枠：案内文と言う・3秒待つ）
+          asset: result_change_practice_1
+          alt: Hのかたまりの「案内文と言う」が赤い枠で囲まれている。実行した後は星が「Gキーで星を出す」と言い、3秒を過ぎると消える。
+          caption: Hを実行した結果：案内文が3秒だけ出る
         waitFor: advance
     - Pura.say:
         styles:
@@ -863,9 +863,9 @@ scenes:
         anchor: playtesting-change__practice-3
         text: 文を変える場合は変数「案内文」だけを書き換えるね。星の個数・間隔・消える時間は同じにして比べる。
         figure:
-          asset: blocks_change_text
-          alt: 上はHの台本で変数「案内文」が赤い枠、下はGの台本で、変えずに残す「星を並べる 5 60」が赤い枠です。
-          caption: 変えるのは案内文だけ（赤い枠：案内文・そのままの星を並べる 5 60）
+          asset: result_change_practice_3
+          alt: 変数「案内文」が「Gキーを押そう」に変わっている。Hでは星が新しい文を言い、Gでは五つの星が並ぶ。
+          caption: 案内文だけを変えた後：言葉は変わり、星は5個のまま
         waitFor: advance
     - broadcastMessageAndWait: playtesting-change__講座の操作を確かめる
     - goto: playtesting-change__more
@@ -1075,9 +1075,9 @@ scenes:
           block: hkey
         text: 案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。
         figure:
-          asset: blocks_again_h
-          alt: 「hキーが押されたとき」の台本。帽子と「案内文と言う」が赤い枠で囲まれています。3秒待ってから文を消して隠します。
-          caption: 案内文を表示するH（赤い枠：帽子と案内文を言う）
+          asset: result_again_practice_1
+          alt: Hのかたまりの帽子が赤い枠で囲まれている。ステージの星が「Gキーで星を出す」と言っている。
+          caption: 遊び手に見せる画面：案内文が出ている
         waitFor: advance
     - Pura.say:
         styles:
@@ -1296,9 +1296,9 @@ scenes:
         anchor: playtesting-iterate__practice-1
         text: 「案内が消えてから読み始めた」なら、次は表示時間だけを変える案を考えるね。どの結果になればよいか先に書く。
         figure:
-          asset: blocks_iterate_wait
-          alt: 「hキーが押されたとき」の台本。案内文と言った後の「3秒待つ」が赤い枠で囲まれています。
-          caption: 表示時間だけを変えるなら（赤い枠：3秒待つ）
+          asset: result_iterate_practice_1
+          alt: 「3秒待つ」だった部分が6秒に変わり、赤い枠で囲まれている。5秒後も、星は「Gキーで星を出す」と言っている。
+          caption: 待つ時間だけを6秒に変えた案：5秒たっても、まだ読める
         waitFor: advance
     - Pura.say:
         styles:
@@ -1407,12 +1407,10 @@ assets:
     kind: costume
     target: Heading
     name: Heading
-  blocks_question_g:
+  result_question_practice_1:
     kind: image
-    file: lessons/figures/blocks/question-g.svg
+    file: lessons/figures/results/question-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
   figure_playtesting_question:
     kind: image
     file: lessons/figures/question.svg
@@ -1431,21 +1429,17 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_change_practice_3:
+    kind: image
+    file: lessons/figures/results/change-practice-3.svg
+    delivery: embedded
+  result_change_practice_1:
+    kind: image
+    file: lessons/figures/results/change-practice-1.svg
+    delivery: embedded
   blocks_change_h:
     kind: image
     file: lessons/figures/blocks/change-h.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_change_h_wait:
-    kind: image
-    file: lessons/figures/blocks/change-h-wait.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_change_text:
-    kind: image
-    file: lessons/figures/blocks/change-text.svg
     delivery: embedded
     loading: eager
     retention: story
@@ -1455,24 +1449,20 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
-  blocks_again_h:
+  result_again_practice_1:
     kind: image
-    file: lessons/figures/blocks/again-h.svg
+    file: lessons/figures/results/again-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
   figure_playtesting_again:
     kind: image
     file: lessons/figures/again.svg
     delivery: embedded
     loading: eager
     retention: story
-  blocks_iterate_wait:
+  result_iterate_practice_1:
     kind: image
-    file: lessons/figures/blocks/iterate-wait.svg
+    file: lessons/figures/results/iterate-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
   blocks_iterate_g:
     kind: image
     file: lessons/figures/blocks/iterate-g.svg

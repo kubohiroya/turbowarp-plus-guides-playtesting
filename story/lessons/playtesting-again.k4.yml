@@ -112,9 +112,9 @@ scenes:
         point: {block: hkey}
         text: 案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。
         figure:
-          asset: blocks_again_h
-          alt: "「hキーが押されたとき」の台本。帽子と「案内文と言う」が赤い枠で囲まれています。3秒待ってから文を消して隠します。"
-          caption: "案内文を表示するH（赤い枠：帽子と案内文を言う）"
+          asset: result_again_practice_1
+          alt: "Hのかたまりの帽子が赤い枠で囲まれている。ステージの星が「Gキーで星を出す」と言っている。"
+          caption: "遊び手に見せる画面：案内文が出ている"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -174,13 +174,11 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
-  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-  blocks_again_h:
+  result_again_practice_1:
     kind: image
-    file: figures/blocks/again-h.svg
+    file: figures/results/again-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   figure_playtesting_again:
     kind: image
     file: figures/again.svg
