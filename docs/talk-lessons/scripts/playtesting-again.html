@@ -112,9 +112,9 @@
 <span class="ln" id="L112">112</span>        point: {block: hkey}
 <span class="ln" id="L113">113</span>        text: 案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。
 <span class="ln" id="L114">114</span>        figure:
-<span class="ln" id="L115">115</span>          asset: blocks_again_h
-<span class="ln" id="L116">116</span>          alt: &quot;「hキーが押されたとき」の台本。帽子と「案内文と言う」が赤い枠で囲まれています。3秒待ってから文を消して隠します。&quot;
-<span class="ln" id="L117">117</span>          caption: &quot;案内文を表示するH（赤い枠：帽子と案内文を言う）&quot;
+<span class="ln" id="L115">115</span>          asset: result_again_practice_1
+<span class="ln" id="L116">116</span>          alt: &quot;Hのかたまりの帽子が赤い枠で囲まれている。ステージの星が「Gキーで星を出す」と言っている。&quot;
+<span class="ln" id="L117">117</span>          caption: &quot;遊び手に見せる画面：案内文が出ている&quot;
 <span class="ln" id="L118">118</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#playtesting-again--practice-2">会話で読む</a><span class="ln" id="L119">119</span>    - Pura.say:
 <span class="ln" id="L120">120</span>        styles: [pura]
@@ -174,32 +174,30 @@
 <span class="ln" id="L174">174</span>  # 上部の見出し。単元名と場面名は variables から表示します。
 <span class="ln" id="L175">175</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 <span class="ln" id="L176">176</span>assets:
-<span class="ln" id="L177">177</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L178">178</span>  blocks_again_h:
-<span class="ln" id="L179">179</span>    kind: image
-<span class="ln" id="L180">180</span>    file: figures/blocks/again-h.svg
-<span class="ln" id="L181">181</span>    delivery: embedded
-<span class="ln" id="L182">182</span>    loading: eager
-<span class="ln" id="L183">183</span>    retention: story
-<span class="ln" id="L184">184</span>  figure_playtesting_again:
-<span class="ln" id="L185">185</span>    kind: image
-<span class="ln" id="L186">186</span>    file: figures/again.svg
-<span class="ln" id="L187">187</span>    delivery: embedded
-<span class="ln" id="L188">188</span>    loading: eager
-<span class="ln" id="L189">189</span>    retention: story
-<span class="ln" id="L190">190</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L191">191</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L192">192</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L193">193</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L194">194</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L195">195</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L196">196</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L197">197</span>cover: { backdrop: board }
-<span class="ln" id="L198">198</span>controls:
-<span class="ln" id="L199">199</span>  keymaps:
-<span class="ln" id="L200">200</span>    tutorial:
-<span class="ln" id="L201">201</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L202">202</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L203">203</span>      ArrowUp: history.previousScene
-<span class="ln" id="L204">204</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L177">177</span>  result_again_practice_1:
+<span class="ln" id="L178">178</span>    kind: image
+<span class="ln" id="L179">179</span>    file: figures/results/again-practice-1.svg
+<span class="ln" id="L180">180</span>    delivery: embedded
+<span class="ln" id="L181">181</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L182">182</span>  figure_playtesting_again:
+<span class="ln" id="L183">183</span>    kind: image
+<span class="ln" id="L184">184</span>    file: figures/again.svg
+<span class="ln" id="L185">185</span>    delivery: embedded
+<span class="ln" id="L186">186</span>    loading: eager
+<span class="ln" id="L187">187</span>    retention: story
+<span class="ln" id="L188">188</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L189">189</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L190">190</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L191">191</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L192">192</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L193">193</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L194">194</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L195">195</span>cover: { backdrop: board }
+<span class="ln" id="L196">196</span>controls:
+<span class="ln" id="L197">197</span>  keymaps:
+<span class="ln" id="L198">198</span>    tutorial:
+<span class="ln" id="L199">199</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L200">200</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L201">201</span>      ArrowUp: history.previousScene
+<span class="ln" id="L202">202</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>
