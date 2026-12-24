@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "title": "プラとモコのプレイテスト講座",
-  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "issue": "kubohiroya/turbowarp-plus-guides-editor#5",
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
-    "scripts/build-dsl-lessons.ts": "fb4dc56c2e4fa5dd9a3e7b5f9b68b7c78ee5b14d83256b471bed9536b348260a",
+    "scripts/build-dsl-lessons.ts": "22e4883deaf0c18c033a5ea522e11ded1494ed69c713524be7b2929762379a53",
     "scripts/lesson-dsl.ts": "eed3485a8c594de0be75649d62546563db78c10e52b952b62d79287d0e87704c",
     "story/course.json": "8297a5ccb6ab1a79db2b87207f6d59b496f9d97c19fd3b5041314c3777403276",
     "story/lessons/playtesting-question.k4.yml": "d0321a7f40adbc33a9a260933c6b35507ce1aaf39f1ba92fbb7c65a7416913a1",
