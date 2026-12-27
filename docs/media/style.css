@@ -1,5 +1,5 @@
 body{margin:0;background:#eaf2f3;color:#142945;font:1rem/1.75 system-ui,sans-serif;overflow-wrap:anywhere}
-main{max-width:48rem;margin:auto;padding:1rem}
+main{max-width:1760px;margin:auto;padding:1rem}
 header,section{padding:clamp(.8rem,4vw,2rem);background:white;border-radius:1rem;margin:1rem 0}
 h1,h2{line-height:1.4;margin-top:.2em}b,small{color:#08655f}
 a,summary{color:#08558a}summary{cursor:pointer;font-weight:bold}
