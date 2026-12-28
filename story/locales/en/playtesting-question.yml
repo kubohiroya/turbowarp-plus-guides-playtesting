@@ -1,0 +1,117 @@
+# playtesting-question の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: プレイテスト：何を知りたい？
+    en: "Playtesting: What do you want to know?"
+  - ja: 講座：何を知りたい？
+    en: "Lesson: What do you want to know?"
+  - ja: 作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。
+    en: Instead of judging the whole project, choose one question you can answer by watching.
+lines:
+  want:
+    ja: 遊んでもらったけれど、何を見ればよいか決めずに感想だけ聞いてしまった。感想は「楽しかった！」だけだったよ。うれしいけど。
+    en: I had someone play my game, but I hadn't decided what to look at, and only asked what they thought. All I got was "It was fun!" Not that I'm complaining.
+  clarify:
+    ja: 最初の操作が分かるかなど、具体的な一場面を観察したいのかな？
+    en: So you want to watch one particular moment, such as whether they work out the first thing to do?
+  answer:
+    ja: うん。説明なしで星を出す操作を見つけられるか知りたい。
+    en: Yes. I want to know if they can find out how to make the stars appear without being told.
+  capability:
+    ja: 作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。
+    en: Instead of judging the whole project, you can choose one question you can answer by watching.
+  feature-0:
+    ja: 友だちに感想を聞くよ。「楽しいでしょ？」。
+    en: I'll ask my friend what they think. "It's fun, isn't it?"
+  feature-1:
+    ja: 質問が先に答えを教えているよ。今回は、初めて遊ぶ人が説明なしでGを押すと気づくかを見よう。
+    en:
+      - "That question gives away the answer you want. This time, let's see whether "
+      - span:
+          text: someone playing for the first time
+          style: keyword
+      - " "
+      - span:
+          text: notices that they should press G, without being told
+          style: keyword
+      - .
+    figure:
+      alt:
+        ja: 何を知りたい？の説明図
+        en: A diagram about what you want to know
+      caption:
+        ja: 何を知りたい？
+        en: What do you want to know?
+  feature-2:
+    ja: 好き嫌いも大事だけど、操作が伝わったかを知りたいときは「どこを見た」「何を押した」のような観察を決めておく。
+    en: Likes and dislikes matter too. But when you want to know if the controls are clear, decide what to watch for, like "where did they look?" and "what did they press?"
+  how:
+    ja: 「何を知りたい？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "What do you want to know?" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 問いを「初めての人が、案内なしでGキーを使って星を出せるか」と書こう。楽しさ全体とは別の問いだよ。
+    en: Write the question as "Can someone new make stars appear with the G key, without a hint?" That's a different question from how fun it is.
+  practice-1:
+    ja: 講座用スプライトのGをコード画面でクリックし、5個の星が出ることを作者側で確認するね。
+    en: I'll click the lesson sprite's G in the code area, and check for myself, as the author, that five stars appear.
+    figure:
+      alt:
+        ja: Gのかたまりの帽子が赤い枠で囲まれている。ステージに星が五つ並ぶ。
+        en: The hat of the G script is outlined in red. Five stars are lined up on the stage.
+      caption:
+        ja: 作者側で確かめた結果：星が5個
+        en: "What the author checked: five stars"
+  practice-2:
+    ja: 案内文が空の状態で実行画面を見せ、遊び手に試してもらう。どの操作から始めたかを、答えを先に教えずに記録しよう。
+    en: Show the Run view with the hint empty, and let the player try. Record what they do first, without telling them the answer.
+  practice-3:
+    ja: 一人で試した場合は操作確認だけと記すね。初めての遊び手の反応を実際に観察したことにはしない。
+    en: If I tried it by myself, I'll note that I only checked the controls. That doesn't count as watching how a new player reacts.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：最初に何を押したかを見る
+      B：楽しいはずと先に伝える
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Watch what they press first
+      B: Tell them first that it's sure to be fun
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。知りたいことを具体的にすると、次に変える場所を見つけやすい。
+    en: A. If you make what you want to know specific, it's easier to find what to change next.
+  caution-0:
+    ja: 遊び手が使う入力機器や、実行画面にフォーカスがあるかも条件に含める。キーボードがない環境へ同じ試し方を要求しない。
+    en: Include the input device the player uses, and whether the Run view has the focus, in your conditions. Don't ask for the same test where there's no keyboard.
+  caution-1:
+    ja: 困っている人を長く放置しない。打ち切る条件や説明するタイミングを先に決め、助言した事実も記録する。
+    en: I won't leave someone stuck for long. I'll decide beforehand when to stop and when to explain, and record it if I gave advice.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      知りたいことを具体的にすると、次に変える場所を見つけやすい。
+    en: |-
+      I'll check for myself what I used and what happened.
+      If I make what I want to know specific, it's easier to find what to change next.
+figures:
+  figures/question.svg:
+    - ja: 何を知りたい？
+      en: What do you want to know?
+    - ja: 観察できる質問にする
+      en: Make it a question you can watch
+    - ja: 知りたいこと
+      en: What to find out
+    - ja: 最初に遊び方が分かる？
+      en: Is it clear at first how to play?
+    - ja: 見る場面
+      en: What to watch
+    - ja: 最初に何を押す？
+      en: What do they press first?
+    - ja: 記録する
+      en: What to record
+    - ja: 最初の行動と時刻
+      en: The first action, and when
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G

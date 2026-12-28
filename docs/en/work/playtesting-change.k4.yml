@@ -1,0 +1,358 @@
+# Playtesting: Fix one thing at a time
+# Generated from the Japanese source story/lessons/playtesting-change.k4.yml and story/locales/en/playtesting-change.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Playtesting: Fix one thing at a time"
+  summary: Keep the controls the same, change only the hint, and compare the effect of that change.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I changed the explanation, the speed and the colors all at once, and now I can't tell what helped. If you change your hair, clothes and shoes on the same day, you don't know which one people are praising.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So this time you want to change only how the first step is explained, and keep the number of stars and the key the same?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to try it with a hint, using the same G.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can keep the controls the same, change only the hint, and compare the effect of that change.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: While I was adding the explanation, I changed the sounds, the keys and the background too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "If you change too much, you can't tell what worked. First, set the "
+          - span:
+              text: hint
+              style: keyword
+          - ' to "Press G for stars", and '
+          - span:
+              text: keep the key and the rules the same
+              style: keyword
+          - .
+        figure:
+          asset: figure_playtesting_change
+          alt: A diagram about fixing one thing at a time
+          caption: Fix one thing at a time
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: In this lesson, the H script makes the lesson sprite show the variable "hint" for 3 seconds. Let's compare what people try to do when there's a hint.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Fix one thing at a time" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point:
+          block: hkey
+        text: In this unit, the hint is "Press G for stars". G still makes five stars. Show the text with the H script.
+        figure:
+          asset: blocks_change_h
+          alt: 'The "when h key pressed" script: show, say hint, wait 3 seconds, say nothing, hide. The hat and "say hint" are outlined in red.'
+          caption: The H script, which shows the text (the hat and "say hint" outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: show
+        text: When I run H, the lesson sprite shows the text for 3 seconds. I'll check in the Run view that I can read the text and see where the star is.
+        figure:
+          asset: result_change_practice_1
+          alt: '"say hint" in the H script is outlined in red. After running it, the star says "Press G for stars", and the text is gone after 3 seconds.'
+          caption: "After running H: the hint shows for just 3 seconds"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        text: Let the player try while the hint is showing. Record whether they chose G, and what they did before that.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: If I change the text, I'll change only the variable "hint". I'll keep the number of stars, the spacing and the time before they disappear the same, and compare.
+        figure:
+          asset: result_change_practice_3
+          alt: The variable "hint" has changed to "Try the G key". With H the star says the new text, and with G five stars line up.
+          caption: "After changing only the hint: the words are different, and there are still 5 stars"
+        waitFor: advance
+    - broadcastMessageAndWait: check lesson action
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Change the look, sound and keys at the same time
+          B: Change only the hint first
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. If you change one thing, it's easier to explain the difference between before and after.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: The hint disappears after 3 seconds. Even if you can read this short example, that may not be long enough for everyone.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: Once you've told someone the answer, what they've learned gets mixed in. I'll record how the conditions differ.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I change one thing, it's easier to explain the difference between before and after.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_change_practice_3:
+    kind: image
+    file: figures/results/change-practice-3.svg
+    delivery: embedded
+  result_change_practice_1:
+    kind: image
+    file: figures/results/change-practice-1.svg
+    delivery: embedded
+  blocks_change_h:
+    kind: image
+    file: figures/blocks/change-h.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_playtesting_change:
+    kind: image
+    file: figures/change.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

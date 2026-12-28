@@ -1,0 +1,177 @@
+# 目次と用語索引の英訳。ja を原文（story の各台本、story/terms.tsv）と照合します。
+title:
+  ja: プラとモコのプレイテスト講座
+  en: Playtesting with Pura and Moko
+summary:
+  ja: 遊び手の行動と言葉を分けて記録し、一つの変更を同じ条件で試します。
+  en: Record what players do and say separately, and try one change under the same conditions.
+units:
+  playtesting-question:
+    title:
+      ja: プレイテスト：何を知りたい？
+      en: "Playtesting: What do you want to know?"
+    summary:
+      ja: 作品の良し悪し全体ではなく、観察で答えられる一つの問いを決められます。
+      en: Instead of judging the whole project, choose one question you can answer by watching.
+  playtesting-observe:
+    title:
+      ja: プレイテスト：黙って見てみる
+      en: "Playtesting: Watch without a word"
+    summary:
+      ja: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
+      en: Record what you saw, when, and what was said separately from the reasons you think of.
+  playtesting-ask:
+    title:
+      ja: プレイテスト：遊び手の言葉を聞く
+      en: "Playtesting: Listen to the player's words"
+    summary:
+      ja: 答えを誘導しない質問で、遊び手が期待していたことを聞けます。
+      en: Ask questions that don't lead the answer, and hear what the player was expecting.
+  playtesting-change:
+    title:
+      ja: プレイテスト：一度に一つ直す
+      en: "Playtesting: Fix one thing at a time"
+    summary:
+      ja: 操作ルールを保って案内文だけを変え、その変更の効果を比べられます。
+      en: Keep the controls the same, change only the hint, and compare the effect of that change.
+  playtesting-again:
+    title:
+      ja: プレイテスト：もう一度試してもらう
+      en: "Playtesting: Have them try again"
+    summary:
+      ja: 変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認できます。
+      en: Observe again under the same conditions as before the change, and tell improvements from other problems.
+  playtesting-iterate:
+    title:
+      ja: プレイテスト：次に変えることを決める
+      en: "Playtesting: Decide what to change next"
+    summary:
+      ja: 観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。
+      en: Choose one next change based on what you observed, and note the version you tested and the open questions.
+terms:
+  observation:
+    term:
+      ja: 観察
+      en: observation
+    definition:
+      ja: 遊ぶ人が実際に何をしたか、何を言ったかを注意して見聞きすること。
+      en: Watching and listening carefully to what a player really does and says.
+  question:
+    term:
+      ja: 問い
+      en: question
+    definition:
+      ja: 今回のテストで確かめたいこと。「説明なしでGを押せるか」のように、結果を見て答えられる形にする。
+      en: What you want to find out in this test. Put it so that you can answer it from the result, like "Can they press G without being told?"
+  player:
+    term:
+      ja: 遊び手
+      en: player
+    definition:
+      ja: 作品を実際に操作して試す人。何に気づき、どこで迷うかを見ると、改良の手がかりが得られる。
+      en: Someone who uses your project and tries it out. Seeing what they notice and where they get lost gives you clues for improving it.
+  stage:
+    term:
+      ja: 実行画面
+      en: Run view
+    definition:
+      ja: 作品の動きが見える画面。キーで操作するときは、先にここをクリックして入力先を合わせる。
+      en: The view where you see the project working. When you use keys, click here first so that the input goes to the right place.
+  variable:
+    term:
+      ja: 変数
+      en: variable
+    definition:
+      ja: 数や文字などの値に名前を付けて覚えておき、後から読み出したり変えたりできる仕組み。
+      en: A way to give a name to a value, such as a number or text, so that you can remember it, read it later and change it.
+  interpretation:
+    term:
+      ja: 解釈
+      en: interpretation
+    definition:
+      ja: 見聞きしたことを、自分がどんな意味に受け取ったか。「止まったのは迷ったからだ」など。
+      en: The meaning you give to what you saw or heard, such as "they stopped because they were lost".
+  guess:
+    term:
+      ja: 推測
+      en: guess
+    definition:
+      ja: 分かっていることを手がかりに、まだ確かめていない理由などを考えること。
+      en: Thinking about something you haven't checked yet, such as a reason, from what you do know.
+  fact:
+    term:
+      ja: 事実
+      en: fact
+    definition:
+      ja: 「Spaceを押した」のように、実際に起きたと確かめられること。
+      en: Something you can confirm really happened, such as "they pressed Space".
+  leading:
+    term:
+      ja: 誘導
+      en: leading
+    definition:
+      ja: 質問の仕方によって、相手が特定の答えを選びやすくなること。「案内がほしいよね？」など。
+      en: Asking in a way that makes someone more likely to choose a certain answer, such as "You'd like a hint, wouldn't you?"
+  hypothesis:
+    term:
+      ja: 仮説
+      en: hypothesis
+    definition:
+      ja: 「案内を出せば最初の操作に気づく人が増える」など、これから試して確かめる予想。
+      en: An expectation you are going to test, such as "with a hint, more people will notice the first step".
+  instructions:
+    term:
+      ja: 案内文
+      en: hint
+    definition:
+      ja: 何をすればよいかを遊び手に知らせる短い文。ここでは「Gキーで星を出す」という説明を試す。
+      en: A short text that tells the player what to do. Here we try out "Press G for stars".
+  rules:
+    term:
+      ja: 操作ルール
+      en: controls
+    definition:
+      ja: どの操作で何が起こるかという決まり。案内の効果だけを調べるときは、この決まりを同じにする。
+      en: The rules for which action does what. Keep them the same when you want to test only the effect of the hint.
+  log:
+    term:
+      ja: 観察記録
+      en: observation notes
+    definition:
+      ja: 見聞きした操作や発言を、いつ、どんな条件で起きたかと一緒に残したもの。
+      en: A record of the actions and words you saw and heard, together with when and under what conditions they happened.
+  input-conditions:
+    term:
+      ja: 入力条件
+      en: input conditions
+    definition:
+      ja: 使う機器やキー、どの画面を選んでいるかなど、入力に関わる条件。
+      en: Conditions to do with input, such as the device and keys used and which view is selected.
+  unverified:
+    term:
+      ja: 未確認
+      en: unverified
+    definition:
+      ja: まだ試していない、または結果を確かめられていない状態。失敗した場合と分けて記録する。
+      en: Not tried yet, or with a result you haven't been able to check. Record it separately from a failure.
+  evidence:
+    term:
+      ja: 根拠
+      en: evidence
+    definition:
+      ja: どこを直すかなどの判断を支える、実際に得た記録や結果。
+      en: Records and results you really got that support a decision, such as what to fix.
+  version-control:
+    term:
+      ja: 版管理
+      en: version control
+    definition:
+      ja: どの時点の作品にどんな変更をしたかを残し、後で比べたり、前の状態を取り出したりできるようにすること。
+      en: Keeping track of what you changed and when, so that you can compare later or get back an earlier state.
+  constraints:
+    term:
+      ja: 制約
+      en: constraint
+    definition:
+      ja: 使える時間や機器など、何をどこまで変えられるかに関わる条件。
+      en: A condition that limits what you can change and how far, such as time or equipment.
