@@ -1,0 +1,106 @@
+# playtesting-observe の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: プレイテスト：黙って見てみる
+    en: "Playtesting: Watch without a word"
+  - ja: 講座：黙って見てみる
+    en: "Lesson: Watch without a word"
+  - ja: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
+    en: Record what you saw, when, and what was said separately from the reasons you think of.
+lines:
+  want:
+    ja: 止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。ぼくもよく、考えごとをしてるだけなのに眠そうって言われる。
+    en: I saw a player stop and decided they were bored, but they were just looking for the controls. People often tell me I look sleepy when I'm only thinking.
+  clarify:
+    ja: 観察できたことと、自分の解釈を別の欄へ書きたいのかな？
+    en: So you want to write what you could see and your own interpretation in separate columns?
+  answer:
+    ja: そう。何を見て、何を押したかから記録したい。
+    en: Yes. I want to start by recording where they looked and what they pressed.
+  capability:
+    ja: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
+    en: You can record what you saw, when, and what was said separately from the reasons you think of.
+  feature-0:
+    ja: 止まった！ ぼくが説明する、今すぐGだよ！
+    en: "They've stopped! I'll explain: press G, right now!"
+  feature-1:
+    ja: 今回は案内が伝わるかを見るので、まず本人が何をするか待とう。困ったらやめられると最初に伝えておく。
+    en:
+      - "This time we want to see if the hint gets through, so first "
+      - span:
+          text: let's wait and see what they do
+          style: keyword
+      - . Tell them at the start that they can stop if they get stuck.
+    figure:
+      alt:
+        ja: 黙って見てみるの説明図
+        en: A diagram about watching without a word
+      caption:
+        ja: 黙って見てみる
+        en: Watch without a word
+  feature-2:
+    ja: 「左上を見てからSpaceを押した」は観察。「たぶん嫌い」は推測。分けてメモすると、直す理由が分かりやすい。
+    en: "\"Looked at the top left, then pressed Space\" is an observation. \"They probably don't like it\" is a guess. If you keep the two apart in your notes, it's clearer why you're fixing something."
+  feature-3:
+    ja: 「短い時間に二回押した」は見えたこと。「入口に迷ったかも」は仮説。別々に書いておこう。
+    en: "\"Pressed twice in a short time\" is what I saw. \"Maybe they couldn't tell where to start\" is a hypothesis. I'll write them separately."
+  how:
+    ja: 「黙って見てみる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Watch without a word" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 実行画面と入力条件を揃え、「最初の操作」「結果」「発言」「作者の推測」の欄を用意しよう。
+    en: Set up the Run view and the input conditions, and prepare columns for "first action", "result", "what they said" and "author's guess".
+  practice-1:
+    ja: 遊び手がクリックした場所や押したキーを、見えた順に書くね。G以外で星が出ない場合も、そのまま事実として残す。
+    en: I'll write down where the player clicked and which keys they pressed, in the order I saw them. If they press something other than G and no stars appear, I'll keep that as a fact too.
+  practice-2:
+    ja: 星が出たら、五つ見えたか、消えるまで気づいたかを観察しよう。作者の説明を挟んだ場合は、その箇所も書く。
+    en: When stars appear, watch whether the player saw all five, and noticed them before they disappeared. If the author explained something, write down where.
+  practice-3:
+    ja: 「3秒操作しなかった」と「迷ったように見えた」を分けて読み返すね。理由は次の質問で本人に確かめる。
+    en: I'll read back "did nothing for 3 seconds" and "looked lost" as separate things. I'll ask the player about the reason with my next question.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：たぶん遊ぶ気がない
+      B：Spaceを押し、そのあと何もしなかった
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: They probably don't feel like playing
+      B: They pressed Space, and then did nothing
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。行動を短く書けば、別の人も同じ改善の案を考えられる。
+    en: B. If you write the actions down briefly, someone else can think of ideas for the same improvement.
+  caution-0:
+    ja: 記録や録画を共有する場合は、遊び手に目的と扱いを伝える。必要のない個人情報を集めない。
+    en: If you share notes or a recording, tell the player what it's for and how it will be handled. Don't collect personal information you don't need.
+  caution-1:
+    ja: 作者が操作を代わると、遊び手が自力でできたかは分からなくなる。助けた場合は条件が変わったと記録する。
+    en: If the author takes over the controls, you can't tell whether the player could have done it alone. If I help, I'll record that the conditions changed.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      行動を短く書けば、別の人も同じ改善の案を考えられる。
+    en: |-
+      I'll check for myself what I used and what happened.
+      If I write the actions down briefly, someone else can think of ideas for the same improvement.
+figures:
+  figures/observe.svg:
+    - ja: 黙って見てみる
+      en: Watch without a word
+    - ja: 見えたことを先に書く
+      en: Write what you saw first
+    - ja: 行動
+      en: Action
+    - ja: 同じ場所を 2 回押した
+      en: Pressed the same place twice
+    - ja: 発言
+      en: Words
+    - ja: 「ここから始まる？」
+      en: '"Does it start here?"'
+    - ja: 仮説
+      en: Hypothesis
+    - ja: 入口に気づかなかった？
+      en: Didn't notice where to start?

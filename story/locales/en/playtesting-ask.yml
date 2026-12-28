@@ -1,0 +1,107 @@
+# playtesting-ask の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: プレイテスト：遊び手の言葉を聞く
+    en: "Playtesting: Listen to the player's words"
+  - ja: 講座：遊び手の言葉を聞く
+    en: "Lesson: Listen to the player's words"
+  - ja: 答えを誘導しない質問で、遊び手が期待していたことを聞けます。
+    en: Ask questions that don't lead the answer, and hear what the player was expecting.
+lines:
+  want:
+    ja: 「Gの説明があればできたよね」と聞いたら、うなずいてくれたけれど本音が分からない。「プリン好きだよね？」って聞かれたら、ぼくもうなずいちゃう。
+    en: I asked "You could have done it if G had been explained, right?" and they nodded, but I can't tell what they really think. If someone asked me "You like pudding, don't you?", I'd nod too.
+  clarify:
+    ja: こちらの改善案への同意より、遊び手が何をしようとしていたかを聞きたいのかな？
+    en: So rather than getting them to agree with your idea, you want to hear what they were trying to do?
+  answer:
+    ja: うん。押した理由と期待した結果を知りたい。
+    en: Yes. I want to know why they pressed it, and what they expected to happen.
+  capability:
+    ja: 答えを誘導しない質問で、遊び手が期待していたことを聞けます。
+    en: You can ask questions that don't lead the answer, and hear what the player was expecting.
+  feature-0:
+    ja: Gキーの説明があれば絶対できたよね？
+    en: If the G key had been explained, you'd definitely have managed it, right?
+  feature-1:
+    ja: まず「何をすると始まると思った？」「どこを見た？」と聞く。こちらが思った理由と、遊んだ人の理由は違うかもしれない。
+    en:
+      - First ask "
+      - span:
+          text: What did you think would start it?
+          style: keyword
+      - '" and "'
+      - span:
+          text: Where did you look?
+          style: keyword
+      - "\" The reason we think of may not be the player's reason."
+    figure:
+      alt:
+        ja: 遊び手の言葉を聞くの説明図
+        en: A diagram about listening to the player's words
+      caption:
+        ja: 遊び手の言葉を聞く
+        en: Listen to the player's words
+  feature-2:
+    ja: 説明を読まなかったのか、見えていなかったのか、ボタンだと思ったのか。観察したことに質問を足して確かめる。
+    en: Did they skip the explanation, not see it, or think it was a button? Add questions to what you observed to find out.
+  how:
+    ja: 「遊び手の言葉を聞く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Listen to the player's words" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: まず、観察した操作を一つ選ぼう。たとえば星が出る前に画面をクリックした場面を取り上げる。
+    en: First, choose one action you observed. For example, take the moment when they clicked the screen before the stars appeared.
+  practice-1:
+    ja: 「そのとき何が起きると思いましたか」と聞くね。「Gと書けばよいですよね」のように答えを先に含めない。
+    en: I'll ask "What did you think would happen then?" I won't put the answer in the question, like "We should write G there, shouldn't we?"
+  practice-2:
+    ja: 本人の言葉をできるだけそのまま記録し、作者の解釈と別に置こう。
+    en: Record the player's words as they said them, as far as you can, and keep them apart from the author's interpretation.
+  practice-3:
+    ja: 案内文を足す案は、聞いた内容を読み返してから考えるね。次の変更で何を改善するかを、一つの仮説として書く。
+    en: I'll read back what I heard before I think about adding a hint. I'll write what the next change should improve as one hypothesis.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：何をすると始まると思った？
+      B：分かりにくい説明だったよね？
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: What did you think would start it?
+      B: The explanation was hard to follow, wasn't it?
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。思ったことを自由に答えられる質問なら、こちらの予想と違う理由も出てくる。
+    en: A. If people can answer freely, you also hear reasons you didn't expect.
+  caution-0:
+    ja: 一人の発言だけで、すべての遊び手が同じ理由で止まるとは判断しない。
+    en: Don't decide from one person's words that every player stops for the same reason.
+  caution-1:
+    ja: 答えにくそうな場合は追及しない。分からなかったことも結果として残せる。
+    en: If someone finds it hard to answer, I won't push. "We couldn't find out" can be recorded as a result too.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      思ったことを自由に答えられる質問なら、こちらの予想と違う理由も出てくる。
+    en: |-
+      I'll check for myself what I used and what happened.
+      If people can answer freely, I also hear reasons I didn't expect.
+figures:
+  figures/ask.svg:
+    - ja: 遊び手の言葉を聞く
+      en: Listen to the player's words
+    - ja: 聞き方で答えが変わる
+      en: The way you ask changes the answer
+    - ja: 見た場面
+      en: What you saw
+    - ja: 最初の操作で止まった
+      en: They stopped at the first step
+    - ja: 尋ねる
+      en: What to ask
+    - ja: 「まず何をしようと思った？」
+      en: '"What did you want to do first?"'
+    - ja: 聞いた言葉
+      en: What you heard
+    - ja: そのまま記録する
+      en: Record it word for word

@@ -25,9 +25,9 @@
     "requiredCapability": "direct-story-start-v1"
   },
   "sources": {
-    "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
+    "scripts/build.ts": "a425dea310ac41e1ffc56c345bf57885914fc19ca929069a4c76233b30f15116",
     "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
-    "scripts/build-dsl-lessons.ts": "22e4883deaf0c18c033a5ea522e11ded1494ed69c713524be7b2929762379a53",
+    "scripts/build-dsl-lessons.ts": "e7a2c4fd538374d23d070752a6322c729a2dc62e3eed2ea15c794b1e93121128",
     "scripts/lesson-dsl.ts": "eed3485a8c594de0be75649d62546563db78c10e52b952b62d79287d0e87704c",
     "story/course.json": "8297a5ccb6ab1a79db2b87207f6d59b496f9d97c19fd3b5041314c3777403276",
     "story/lessons/playtesting-question.k4.yml": "6e9285ac639ff03684857d3b7a982c67d6b69e56de3da401a9f5053a9aa4098d",

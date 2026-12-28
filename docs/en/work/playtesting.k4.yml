@@ -1,0 +1,1496 @@
+# The whole course, generated from the translated units. You can edit it inside the project.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+variables:
+  title: Playtesting with Pura and Moko
+  summary: Record what players do and say separately, and try one change under the same conditions.
+scenes:
+  playtesting-question__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: What do you want to know?
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__want
+        text: I had someone play my game, but I hadn't decided what to look at, and only asked what they thought. All I got was "It was fun!" Not that I'm complaining.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__clarify
+        text: So you want to watch one particular moment, such as whether they work out the first thing to do?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__answer
+        text: Yes. I want to know if they can find out how to make the stars appear without being told.
+        waitFor: advance
+    - goto: playtesting-question__feature
+  playtesting-question__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: What do you want to know?
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__capability
+        text: Instead of judging the whole project, you can choose one question you can answer by watching.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__feature-0
+        text: I'll ask my friend what they think. "It's fun, isn't it?"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__feature-1
+        text:
+          - "That question gives away the answer you want. This time, let's see whether "
+          - span:
+              text: someone playing for the first time
+              style: keyword
+          - " "
+          - span:
+              text: notices that they should press G, without being told
+              style: keyword
+          - .
+        figure:
+          asset: figure_playtesting_question
+          alt: A diagram about what you want to know
+          caption: What do you want to know?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__feature-2
+        text: Likes and dislikes matter too. But when you want to know if the controls are clear, decide what to watch for, like "where did they look?" and "what did they press?"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__how
+        text: I want to try "What do you want to know?" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: playtesting-question__practice
+  playtesting-question__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: What do you want to know?
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__practice-0
+        text: Write the question as "Can someone new make stars appear with the G key, without a hint?" That's a different question from how fun it is.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__practice-1
+        point:
+          block: key
+        text: I'll click the lesson sprite's G in the code area, and check for myself, as the author, that five stars appear.
+        figure:
+          asset: result_question_practice_1
+          alt: The hat of the G script is outlined in red. Five stars are lined up on the stage.
+          caption: "What the author checked: five stars"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__practice-2
+        text: Show the Run view with the hint empty, and let the player try. Record what they do first, without telling them the answer.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__practice-3
+        text: If I tried it by myself, I'll note that I only checked the controls. That doesn't count as watching how a new player reacts.
+        waitFor: advance
+    - goto: playtesting-question__more
+  playtesting-question__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: What do you want to know?
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__question
+        text: |-
+          Which would you try here?
+          A: Watch what they press first
+          B: Tell them first that it's sure to be fun
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__explanation
+        text: A. If you make what you want to know specific, it's easier to find what to change next.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-question__caution-0
+        text: Include the input device the player uses, and whether the Run view has the focus, in your conditions. Don't ask for the same test where there's no keyboard.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__caution-1
+        text: I won't leave someone stuck for long. I'll decide beforehand when to stop and when to explain, and record it if I gave advice.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-question__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I make what I want to know specific, it's easier to find what to change next.
+        waitFor: advance
+    - goto: playtesting-observe__motivation
+  playtesting-observe__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Watch without a word
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__want
+        text: I saw a player stop and decided they were bored, but they were just looking for the controls. People often tell me I look sleepy when I'm only thinking.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__clarify
+        text: So you want to write what you could see and your own interpretation in separate columns?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__answer
+        text: Yes. I want to start by recording where they looked and what they pressed.
+        waitFor: advance
+    - goto: playtesting-observe__feature
+  playtesting-observe__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Watch without a word
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__capability
+        text: You can record what you saw, when, and what was said separately from the reasons you think of.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__feature-0
+        text: "They've stopped! I'll explain: press G, right now!"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__feature-1
+        text:
+          - "This time we want to see if the hint gets through, so first "
+          - span:
+              text: let's wait and see what they do
+              style: keyword
+          - . Tell them at the start that they can stop if they get stuck.
+        figure:
+          asset: figure_playtesting_observe
+          alt: A diagram about watching without a word
+          caption: Watch without a word
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__feature-2
+        text: "\"Looked at the top left, then pressed Space\" is an observation. \"They probably don't like it\" is a guess. If you keep the two apart in your notes, it's clearer why you're fixing something."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__feature-3
+        text: "\"Pressed twice in a short time\" is what I saw. \"Maybe they couldn't tell where to start\" is a hypothesis. I'll write them separately."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__how
+        text: I want to try "Watch without a word" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: playtesting-observe__practice
+  playtesting-observe__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Watch without a word
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__practice-0
+        text: Set up the Run view and the input conditions, and prepare columns for "first action", "result", "what they said" and "author's guess".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__practice-1
+        text: I'll write down where the player clicked and which keys they pressed, in the order I saw them. If they press something other than G and no stars appear, I'll keep that as a fact too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__practice-2
+        text: When stars appear, watch whether the player saw all five, and noticed them before they disappeared. If the author explained something, write down where.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__practice-3
+        text: I'll read back "did nothing for 3 seconds" and "looked lost" as separate things. I'll ask the player about the reason with my next question.
+        waitFor: advance
+    - goto: playtesting-observe__more
+  playtesting-observe__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Watch without a word
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__question
+        text: |-
+          Which would you try here?
+          A: They probably don't feel like playing
+          B: They pressed Space, and then did nothing
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__explanation
+        text: B. If you write the actions down briefly, someone else can think of ideas for the same improvement.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-observe__caution-0
+        text: If you share notes or a recording, tell the player what it's for and how it will be handled. Don't collect personal information you don't need.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__caution-1
+        text: If the author takes over the controls, you can't tell whether the player could have done it alone. If I help, I'll record that the conditions changed.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-observe__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I write the actions down briefly, someone else can think of ideas for the same improvement.
+        waitFor: advance
+    - goto: playtesting-ask__motivation
+  playtesting-ask__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Listen to the player's words
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__want
+        text: I asked "You could have done it if G had been explained, right?" and they nodded, but I can't tell what they really think. If someone asked me "You like pudding, don't you?", I'd nod too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__clarify
+        text: So rather than getting them to agree with your idea, you want to hear what they were trying to do?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__answer
+        text: Yes. I want to know why they pressed it, and what they expected to happen.
+        waitFor: advance
+    - goto: playtesting-ask__feature
+  playtesting-ask__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Listen to the player's words
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__capability
+        text: You can ask questions that don't lead the answer, and hear what the player was expecting.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__feature-0
+        text: If the G key had been explained, you'd definitely have managed it, right?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__feature-1
+        text:
+          - First ask "
+          - span:
+              text: What did you think would start it?
+              style: keyword
+          - '" and "'
+          - span:
+              text: Where did you look?
+              style: keyword
+          - "\" The reason we think of may not be the player's reason."
+        figure:
+          asset: figure_playtesting_ask
+          alt: A diagram about listening to the player's words
+          caption: Listen to the player's words
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__feature-2
+        text: Did they skip the explanation, not see it, or think it was a button? Add questions to what you observed to find out.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__how
+        text: I want to try "Listen to the player's words" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: playtesting-ask__practice
+  playtesting-ask__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Listen to the player's words
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__practice-0
+        text: First, choose one action you observed. For example, take the moment when they clicked the screen before the stars appeared.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__practice-1
+        text: I'll ask "What did you think would happen then?" I won't put the answer in the question, like "We should write G there, shouldn't we?"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__practice-2
+        text: Record the player's words as they said them, as far as you can, and keep them apart from the author's interpretation.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__practice-3
+        text: I'll read back what I heard before I think about adding a hint. I'll write what the next change should improve as one hypothesis.
+        waitFor: advance
+    - goto: playtesting-ask__more
+  playtesting-ask__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Listen to the player's words
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__question
+        text: |-
+          Which would you try here?
+          A: What did you think would start it?
+          B: The explanation was hard to follow, wasn't it?
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__explanation
+        text: A. If people can answer freely, you also hear reasons you didn't expect.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-ask__caution-0
+        text: Don't decide from one person's words that every player stops for the same reason.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__caution-1
+        text: If someone finds it hard to answer, I won't push. "We couldn't find out" can be recorded as a result too.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-ask__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If people can answer freely, I also hear reasons I didn't expect.
+        waitFor: advance
+    - goto: playtesting-change__motivation
+  playtesting-change__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Fix one thing at a time
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__want
+        text: I changed the explanation, the speed and the colors all at once, and now I can't tell what helped. If you change your hair, clothes and shoes on the same day, you don't know which one people are praising.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__clarify
+        text: So this time you want to change only how the first step is explained, and keep the number of stars and the key the same?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__answer
+        text: Yes. I want to try it with a hint, using the same G.
+        waitFor: advance
+    - goto: playtesting-change__feature
+  playtesting-change__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Fix one thing at a time
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__capability
+        text: You can keep the controls the same, change only the hint, and compare the effect of that change.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__feature-0
+        text: While I was adding the explanation, I changed the sounds, the keys and the background too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__feature-1
+        text:
+          - "If you change too much, you can't tell what worked. First, set the "
+          - span:
+              text: hint
+              style: keyword
+          - ' to "Press G for stars", and '
+          - span:
+              text: keep the key and the rules the same
+              style: keyword
+          - .
+        figure:
+          asset: figure_playtesting_change
+          alt: A diagram about fixing one thing at a time
+          caption: Fix one thing at a time
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__feature-2
+        text: In this lesson, the H script makes the lesson sprite show the variable "hint" for 3 seconds. Let's compare what people try to do when there's a hint.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__how
+        text: I want to try "Fix one thing at a time" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: playtesting-change__practice
+  playtesting-change__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Fix one thing at a time
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__practice-0
+        point:
+          block: hkey
+        text: In this unit, the hint is "Press G for stars". G still makes five stars. Show the text with the H script.
+        figure:
+          asset: blocks_change_h
+          alt: 'The "when h key pressed" script: show, say hint, wait 3 seconds, say nothing, hide. The hat and "say hint" are outlined in red.'
+          caption: The H script, which shows the text (the hat and "say hint" outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__practice-1
+        point:
+          block: show
+        text: When I run H, the lesson sprite shows the text for 3 seconds. I'll check in the Run view that I can read the text and see where the star is.
+        figure:
+          asset: result_change_practice_1
+          alt: '"say hint" in the H script is outlined in red. After running it, the star says "Press G for stars", and the text is gone after 3 seconds.'
+          caption: "After running H: the hint shows for just 3 seconds"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__practice-2
+        text: Let the player try while the hint is showing. Record whether they chose G, and what they did before that.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__practice-3
+        text: If I change the text, I'll change only the variable "hint". I'll keep the number of stars, the spacing and the time before they disappear the same, and compare.
+        figure:
+          asset: result_change_practice_3
+          alt: The variable "hint" has changed to "Try the G key". With H the star says the new text, and with G five stars line up.
+          caption: "After changing only the hint: the words are different, and there are still 5 stars"
+        waitFor: advance
+    - broadcastMessageAndWait: playtesting-change__check lesson action
+    - goto: playtesting-change__more
+  playtesting-change__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Fix one thing at a time
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__question
+        text: |-
+          Which would you try here?
+          A: Change the look, sound and keys at the same time
+          B: Change only the hint first
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__explanation
+        text: B. If you change one thing, it's easier to explain the difference between before and after.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-change__caution-0
+        text: The hint disappears after 3 seconds. Even if you can read this short example, that may not be long enough for everyone.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__caution-1
+        text: Once you've told someone the answer, what they've learned gets mixed in. I'll record how the conditions differ.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-change__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I change one thing, it's easier to explain the difference between before and after.
+        waitFor: advance
+    - goto: playtesting-again__motivation
+  playtesting-again__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Have them try again
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__want
+        text: After I added the hint, I wondered if I could already say "It's better now". One person laughing doesn't make a joke a hit.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__clarify
+        text: So you want to test the same question again, and also see whether they could read the hint?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__answer
+        text: Yes. I want to tell people who are new from people who already know the answer.
+        waitFor: advance
+    - goto: playtesting-again__feature
+  playtesting-again__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Have them try again
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__capability
+        text: You can observe again under the same conditions as before the change, and tell improvements from other problems.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__feature-0
+        text: My first player already knows about G, so they did the new version right away!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__feature-1
+        text:
+          - "Once someone has learned it, they remember. To compare how people first notice, ask "
+          - span:
+              text: someone else who is new to follow the same steps
+              style: keyword
+          - " if you can."
+        figure:
+          asset: figure_playtesting_again
+          alt: A diagram about having someone try again
+          caption: Have them try again
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__feature-2
+        text: If you ask the same person, choose a question they can answer even if they remember, such as whether the hint is easier to see. Record the conditions of the test too.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__how
+        text: I want to try "Have them try again" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: playtesting-again__practice
+  playtesting-again__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Have them try again
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__practice-0
+        text: Read back the first question and the notes from before the change. What we're comparing is whether they can find G at the start.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__practice-1
+        point:
+          block: hkey
+        text: I'll show the hint with H, and have them try again with the same Run view and input conditions. I'll also record whether they took part before.
+        figure:
+          asset: result_again_practice_1
+          alt: The hat of the H script is outlined in red. The star on the stage says "Press G for stars".
+          caption: "What you show the player: the hint is on the screen"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__practice-2
+        text: "Watch these separately: did they make the stars appear, could they read the hint before it went away, and did they have trouble with anything else?"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__practice-3
+        text: I'll set what happened under which conditions beside the notes from before, not just how many succeeded. Conditions I haven't observed yet are marked unverified.
+        waitFor: advance
+    - goto: playtesting-again__more
+  playtesting-again__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Have them try again
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__question
+        text: |-
+          Which would you try here?
+          A: Ask someone new, under the same conditions
+          B: Someone who already learned it did it, so it's all fixed
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__explanation
+        text: A. If you match who tries it and the conditions, it's easier to judge how well a change worked.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-again__caution-0
+        text: Don't confuse getting used to it with the effect of the change. If only the same person can take part, note that limit.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__caution-1
+        text: I won't treat practice results from a few people as an estimate for all users.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-again__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I match who tries it and the conditions, it's easier to judge how well a change worked.
+        waitFor: advance
+    - goto: playtesting-iterate__motivation
+  playtesting-iterate__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Decide what to change next
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__want
+        text: I have more and more notes, and now I can't decide what to change next. I'm about to be buried under a mountain of paper.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__clarify
+        text: So instead of putting in lots of ideas at once, you want to choose one problem that affects your goal?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__answer
+        text: Yes. I want to write down the evidence and the next way to check, together.
+        waitFor: advance
+    - goto: playtesting-iterate__feature
+  playtesting-iterate__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Decide what to change next
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__capability
+        text: You can choose one next change based on what you observed, and note the version you tested and the open questions.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__feature-0
+        text: Let's use everything my three friends suggested.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__feature-1
+        text:
+          - "Line up the suggestions, and think about "
+          - span:
+              text: whether the same trouble comes up again and again
+              style: keyword
+          - ", and whether it fits this goal. Choose just one first."
+        figure:
+          asset: figure_playtesting_iterate
+          alt: A diagram about deciding what to change next
+          caption: Decide what to change next
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__feature-2
+        text: If you note "Added a hint, and checked whether someone new could press G without being told", it gives you something to work from for the next improvement.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__how
+        text: I want to try "Decide what to change next" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: playtesting-iterate__practice
+  playtesting-iterate__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Decide what to change next
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__practice-0
+        text: Line up the facts you observed, and choose the problem that got in the way of the first step. Keep it apart from changes that are only what the author likes.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__practice-1
+        text: If "they started reading after the hint was gone", I could next change only how long it shows. I'll write down first what result I'm hoping for.
+        figure:
+          asset: result_iterate_practice_1
+          alt: '"wait 3 seconds" has changed to 6, outlined in red. Even after 5 seconds, the star is still saying "Press G for stars".'
+          caption: "Changing only the wait, to 6 seconds: after 5 seconds you can still read it"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__practice-2
+        text: Make the change while keeping the other conditions, such as the number of stars from G, and observe again with the same question.
+        figure:
+          asset: blocks_iterate_g
+          alt: The "when g key pressed" script. "line up stars 5 60", which stays the same, is outlined in red.
+          caption: The condition to keep ("line up stars 5 60" outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__practice-3
+        text: I'll record the version I saved, what I changed, what I really checked, and the questions left for next time. I can combine this with version control from the Git and distribution courses.
+        waitFor: advance
+    - goto: playtesting-iterate__more
+  playtesting-iterate__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Playtesting: Decide what to change next
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__question
+        text: |-
+          Which would you try here?
+          A: Put in every suggestion at once
+          B: Choose a change for the trouble that keeps coming up
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__explanation
+        text: B. If you try things little by little together with players, you can improve without losing sight of the goal.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: playtesting-iterate__caution-0
+        text: Don't write that an improvement worked if you haven't tried it. Keep plans and results apart.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__caution-1
+        text: I don't have to take up every comment. I'll decide what to cover this time from the goal, the constraints and what I observed.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: playtesting-iterate__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          If I try things little by little together with players, I can improve without losing sight of the goal.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+  result_question_practice_1:
+    kind: image
+    file: lessons/figures/results/question-practice-1.svg
+    delivery: embedded
+  figure_playtesting_question:
+    kind: image
+    file: lessons/figures/question.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_playtesting_observe:
+    kind: image
+    file: lessons/figures/observe.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_playtesting_ask:
+    kind: image
+    file: lessons/figures/ask.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_change_practice_3:
+    kind: image
+    file: lessons/figures/results/change-practice-3.svg
+    delivery: embedded
+  result_change_practice_1:
+    kind: image
+    file: lessons/figures/results/change-practice-1.svg
+    delivery: embedded
+  blocks_change_h:
+    kind: image
+    file: lessons/figures/blocks/change-h.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_playtesting_change:
+    kind: image
+    file: lessons/figures/change.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_again_practice_1:
+    kind: image
+    file: lessons/figures/results/again-practice-1.svg
+    delivery: embedded
+  figure_playtesting_again:
+    kind: image
+    file: lessons/figures/again.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_iterate_practice_1:
+    kind: image
+    file: lessons/figures/results/iterate-practice-1.svg
+    delivery: embedded
+  blocks_iterate_g:
+    kind: image
+    file: lessons/figures/blocks/iterate-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_playtesting_iterate:
+    kind: image
+    file: lessons/figures/iterate.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

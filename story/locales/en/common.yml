@@ -1,0 +1,68 @@
+# 全単元に共通する英訳。ja は原文と一致しなければならず、違えばビルドが止まります。
+strings:
+  - ja: プラとモコ
+    en: Pura and Moko
+  - ja: プラ
+    en: Pura
+  - ja: モコ
+    en: Moko
+  - ja: 動機
+    en: Motivation
+  - ja: 機能
+    en: What it does
+  - ja: 使い方
+    en: Try it
+  - ja: 補足
+    en: More
+  - ja: ステージをクリックして進む　Space で一時停止・再生
+    en: Click the stage to continue. Press Space to pause or play.
+  - ja: 講座の操作結果
+    en: "lesson action result "
+  - ja: 講座の操作を確かめる
+    en: check lesson action
+  - ja: やりたいことを考えるモコ
+    en: Moko thinking about what to do
+  - ja: 確認するポイントを整理したモコ
+    en: Moko with the points to check worked out
+  - ja: この単元の詳しい操作と確認事項
+    en: Detailed steps for this unit (Japanese)
+  - ja: 機能ガイド：検索
+    en: "Feature guide: Search and replace"
+  - ja: 機能ガイド：ブレークポイント
+    en: "Feature guide: Blocks and breakpoints"
+  - ja: 機能ガイド：テスト
+    en: "Feature guide: Test projects"
+  - ja: 表示した数
+    en: stars shown
+  - ja: 最後の個数
+    en: last count
+  - ja: 最後の間隔
+    en: last spacing
+  - ja: クローンか
+    en: is clone
+  - ja: 星を並べる %s %s
+    en: line up stars %s %s
+  - ja: '["個数","間隔"]'
+    en: '["count","spacing"]'
+  - ja: 個数
+    en: count
+  - ja: 間隔
+    en: spacing
+  - ja: 星
+    en: star
+  - ja: Gのかたまりをコード画面でクリックして実行します。呼び出しの個数と間隔を一つずつ変更して比べます。変数はこのスプライト専用です。
+    en: Click the G script in the code area to run it. Change the count or the spacing in the call, one at a time, and compare. The variables belong to this sprite only.
+  - ja: 機能ガイド：実行画面
+    en: "Feature guide: Run view"
+  - ja: 機能ガイド：保存
+    en: "Feature guide: Saving"
+  - ja: 案内文
+    en: hint
+  - ja: Gキーで星を出す
+    en: Press G for stars
+  - ja: Gは星を5個並べます。Hは変数「案内文」を3秒表示します。案内文だけを変えて比較し、遊び手の実際の行動と自分の推測を別々に記録します。
+    en: G lines up five stars. H shows the variable "hint" for 3 seconds. Change only the hint to compare, and record what the player really did separately from your own guesses.
+lines:
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
