@@ -2,17 +2,17 @@
   "version": 1,
   "course": "playtesting",
   "app": {
-    "version": "4.0.139",
-    "baseSha256": "741dc32828892dcb468c03ba2f79fa1fd82edc233307660e05719a4a2b8b538a",
-    "runtimeSha256": "a9d9a3165428439bf9b6ea85ef9ab901fe87a1903ca4d0c318f4d24bc91dc014",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.139/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.140",
+    "baseSha256": "30ab3ecd61013394f4568ad34a3ca9e110299090d9ebaaf3c07f715f95e00efe",
+    "runtimeSha256": "2089f3e8e7b5d808ab0dda294c28d0b9c2268cf0207fc3d12edb1a9d4ea5f7ec",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.140/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "playtesting-question-4.0.sb3",
-      "bytes": 90070,
-      "sha256": "d7038a28aeb3b41181cade81bc6a5fa4434ce2e9354484141d34077a3cb9c8fd",
+      "bytes": 90066,
+      "sha256": "224f9a391dc14eccbdbd3dd45e60dab96c62f64452e4de713507c2ba857aef6a",
       "source": "docs/en/work/playtesting-question.k4.yml",
       "sourceSha256": "ef99529ccbe103cf4f2026c395509f51d93e7ff4e6b44a251fc52cf3d41c7fb0",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "playtesting-observe-4.0.sb3",
-      "bytes": 86444,
-      "sha256": "fd0c766391936faca69a40567deb981aef9d314793ce096aa8c5f6f60e00b69b",
+      "bytes": 86436,
+      "sha256": "024ca6b1fedcd1e3ce5229335bb4ff9bbbeefe9836d4dbffb74b565dead2f1eb",
       "source": "docs/en/work/playtesting-observe.k4.yml",
       "sourceSha256": "17b7d1bc7f4b0404bb458370b0f1579ac9bb8297272e1a7cc5d5c9fb9c225520",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "playtesting-ask-4.0.sb3",
-      "bytes": 86188,
-      "sha256": "4a10b014111ee6ebb5aadb8a925c2cb0ea9044db107db572e496e928231b7fe8",
+      "bytes": 86181,
+      "sha256": "32000474188772350e19673510a90caa37878ae58a851712605fe8d1a8887a45",
       "source": "docs/en/work/playtesting-ask.k4.yml",
       "sourceSha256": "4f65b8147360767794bc7dc849f6f2cfaca8f60efcc6e7f6043972d732490cc6",
       "sections": 4,
@@ -63,7 +63,7 @@
     {
       "filename": "playtesting-change-4.0.sb3",
       "bytes": 92527,
-      "sha256": "ada10e45e2454d2a3c2b877f83d68ab012e8b64638b2344055f5061c96f471e4",
+      "sha256": "79ddad8a17cd416f4e4460166ead1089c4a6026a8462dbd8ad7000d39a805464",
       "source": "docs/en/work/playtesting-change.k4.yml",
       "sourceSha256": "e042846c103a336018f3531b933eb9b7e5ba8b4ebafd4f1c3e31f79fc97e6142",
       "sections": 4,
@@ -79,8 +79,8 @@
     },
     {
       "filename": "playtesting-again-4.0.sb3",
-      "bytes": 89651,
-      "sha256": "19f67af22d97b5d26dd0a3331893961ed0767b1cac3aa370ec12d29c47fd9254",
+      "bytes": 89647,
+      "sha256": "8890f1223dfa4ee36ca87569a5e7fcc442ae1e827527357b26ddaf8b0014a003",
       "source": "docs/en/work/playtesting-again.k4.yml",
       "sourceSha256": "3a2bd21c43dc6ed01f12c7b57ba5c70cdcf3845078842cb0aa973ff0166a2c46",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "playtesting-iterate-4.0.sb3",
-      "bytes": 91434,
-      "sha256": "a16553c35ba64da7537900c0143d6b67357488ec1bd5d5cbdef6796769a4efd0",
+      "bytes": 91432,
+      "sha256": "c271ab08a3fa000f7a49ae8f129a04e4263446891fbc51b2a769abcc20f1443d",
       "source": "docs/en/work/playtesting-iterate.k4.yml",
       "sourceSha256": "6c6bd536485a142b5ee65a142f3b92f9cae7aeea7a9bd56709885b5fd105bdcf",
       "sections": 4,
@@ -113,8 +113,8 @@
     },
     {
       "filename": "playtesting-4.0.sb3",
-      "bytes": 137843,
-      "sha256": "ec293c3287a9c60a3ec91e9fe316a3d5b38e97b1c0585efe15228eaf81e5b982",
+      "bytes": 137838,
+      "sha256": "5fd5f9b9f3589256a2fe5a3373c62b0b76288d0d6159acecd06a2c56f44937f4",
       "source": "docs/en/work/playtesting.k4.yml",
       "sourceSha256": "6e2a6c30cb03d2fd6cf5abc22760578df5917bc1eac30079e5a720da21c054ff",
       "sections": 24,
