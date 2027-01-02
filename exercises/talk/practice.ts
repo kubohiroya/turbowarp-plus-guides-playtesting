@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MPL-2.0
-import {block, named, wait} from '../../scripts/talk-sprite-builder.ts';
-import {starPractice} from '../../scripts/talk-star-practice.ts';
+import {block, named, wait} from '@kubohiroya/turbowarp-plus-guides-template/src/talk-sprite-builder.mjs';
+import {starPractice} from '@kubohiroya/turbowarp-plus-guides-template/src/talk-star-practice.mjs';
 export function createPractice(unit: string, title: string) {
     const practice = starPractice('playtesting', unit, title);
     const b = practice.builder;
