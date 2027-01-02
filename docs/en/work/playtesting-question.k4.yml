@@ -69,13 +69,13 @@ scenes:
         styles:
           - pura
         anchor: clarify
-        text: So you want to watch one particular moment, such as whether they work out the first thing to do?
+        text: That is a lovely thing to hear. Next time, shall we watch one particular moment, such as whether they work out the first thing to do?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to know if they can find out how to make the stars appear without being told.
+        text: I want to know that. Can they find out how to make the stars appear without being told?
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: Instead of judging the whole project, you can choose one question you can answer by watching.
+        text: That will make a good question. Instead of judging the whole project, let us choose one question you can answer by watching.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I'll ask my friend what they think. "It's fun, isn't it?"
+        text: OK, I'll go and ask my friend. "It's fun, isn't it?" There, research done!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "That question gives away the answer you want. This time, let's see whether "
+          - "That question gives away the answer you want. This time, let us see whether "
           - span:
               text: someone playing for the first time
               style: keyword
@@ -141,13 +141,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: Likes and dislikes matter too. But when you want to know if the controls are clear, decide what to watch for, like "where did they look?" and "what did they press?"
+        text: Likes and dislikes matter too. But when you want to know if the controls are clear, please decide what to watch for, like "where did they look?" and "what did they press?"
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "What do you want to know?" for myself. What do I use, and what should I check?
+        text: I want to try "What do you want to know?", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -183,13 +183,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view drawer and check where input goes. Please record checking the code by yourself separately from watching someone else.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Write the question as "Can someone new make stars appear with the G key, without a hint?" That's a different question from how fun it is.
+        text: Please write the question as "Can someone new make stars appear with the G key, without a hint?" Remember, that is a different question from how fun it is.
         waitFor: advance
     - Moko.say:
         styles:
@@ -197,7 +197,7 @@ scenes:
         anchor: practice-1
         point:
           block: key
-        text: I'll click the lesson sprite's G in the code area, and check for myself, as the author, that five stars appear.
+        text: First I check it myself, as the author. I click the lesson sprite's G in the code area. ...1, 2, 3, 4, 5, five stars!
         figure:
           asset: result_question_practice_1
           alt: The hat of the G script is outlined in red. Five stars are lined up on the stage.
@@ -207,13 +207,13 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Show the Run view with the hint empty, and let the player try. Record what they do first, without telling them the answer.
+        text: Now please show the Run view with the hint empty, and let the player try. Record what they do first, without telling them the answer.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: If I tried it by myself, I'll note that I only checked the controls. That doesn't count as watching how a new player reacts.
+        text: When I've only tried it by myself, I'll write "only checked the controls". I won't say I watched how a new player reacts when I didn't.
         waitFor: advance
     - goto: more
   more:
@@ -252,25 +252,25 @@ scenes:
           Which would you try here?
           A: Watch what they press first
           B: Tell them first that it's sure to be fun
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If you make what you want to know specific, it's easier to find what to change next.
+        text: The answer is A. If you make what you want to know specific, it is easier to find what to change next.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Include the input device the player uses, and whether the Run view has the focus, in your conditions. Don't ask for the same test where there's no keyboard.
+        text: Please include the input device the player uses, and whether the Run view has the focus, in your conditions. Please do not ask for the same test where there is no keyboard.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: I won't leave someone stuck for long. I'll decide beforehand when to stop and when to explain, and record it if I gave advice.
+        text: I mustn't leave someone stuck for long. I'll decide beforehand when to stop and when to explain. If I give advice, I'll record that too.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -278,8 +278,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If I make what I want to know specific, it's easier to find what to change next.
+          I'll run it and check for myself.
+          "Which topping do you like?" beats "Is it good?" When I know exactly what I want to find out, I can see what to change next!
         waitFor: advance
 bubbleStyles:
   pura:

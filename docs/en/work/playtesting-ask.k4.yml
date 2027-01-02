@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I asked "You could have done it if G had been explained, right?" and they nodded, but I can't tell what they really think. If someone asked me "You like pudding, don't you?", I'd nod too.
+        text: I asked "You could have done it if G had been explained, right?" and they nodded. But did they mean it? If someone asked me "You like pudding, don't you?", I'd nod too.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So rather than getting them to agree with your idea, you want to hear what they were trying to do?
+        text: In your case you would mean it. So rather than getting them to agree with your idea, you want to hear what they were trying to do?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to know why they pressed it, and what they expected to happen.
+        text: Yeah. I want to know why they pressed it, and what they thought would happen.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can ask questions that don't lead the answer, and hear what the player was expecting.
+        text: Here I will show you how to ask questions that do not lead the answer, and hear what the player was expecting.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: If the G key had been explained, you'd definitely have managed it, right?
+        text: OK, I'll ask. If the G key had been explained, you'd definitely have managed it, right? Right?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - First ask "
+          - That leaves them nothing to do but nod. Please first ask "
           - span:
               text: What did you think would start it?
               style: keyword
@@ -141,13 +141,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: Did they skip the explanation, not see it, or think it was a button? Add questions to what you observed to find out.
+        text: Did they skip the explanation, not see it, or think it was a button? Please add questions to what you observed to find out.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Listen to the player's words" for myself. What do I use, and what should I check?
+        text: I'll try "Listen to the player's words", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -183,31 +183,31 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view drawer and check where input goes. Please record checking the code by yourself separately from watching someone else.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: First, choose one action you observed. For example, take the moment when they clicked the screen before the stars appeared.
+        text: First, please choose one action you observed. For example, take the moment when they clicked the screen before the stars appeared.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll ask "What did you think would happen then?" I won't put the answer in the question, like "We should write G there, shouldn't we?"
+        text: I asked "What did you think would happen then?" If I say "We should write G there, shouldn't we?", I've already given the answer.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-2
-        text: Record the player's words as they said them, as far as you can, and keep them apart from the author's interpretation.
+        text: That was well asked. Please record the player's words as they said them, as far as you can, and keep them apart from the author's interpretation.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: I'll read back what I heard before I think about adding a hint. I'll write what the next change should improve as one hypothesis.
+        text: "I want to add a hint right away, but first I read back what I heard. Then I wrote just one hypothesis: what the next change should improve."
         waitFor: advance
     - goto: more
   more:
@@ -246,25 +246,25 @@ scenes:
           Which would you try here?
           A: What did you think would start it?
           B: The explanation was hard to follow, wasn't it?
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If people can answer freely, you also hear reasons you didn't expect.
+        text: The answer is A. If people can answer freely, you also hear reasons you did not expect.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Don't decide from one person's words that every player stops for the same reason.
+        text: Please note that one person's words are not enough to decide that every player stops for the same reason.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If someone finds it hard to answer, I won't push. "We couldn't find out" can be recorded as a result too.
+        text: If someone finds it hard to answer, I won't keep asking. "We couldn't find out" can be written down as a result too.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -272,8 +272,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If people can answer freely, I also hear reasons I didn't expect.
+          I'll run it and check for myself.
+          I ask "What did you think?", not "It was this, right?" Then I hear reasons I never thought of!
         waitFor: advance
 bubbleStyles:
   pura:

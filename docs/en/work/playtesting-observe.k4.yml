@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I saw a player stop and decided they were bored, but they were just looking for the controls. People often tell me I look sleepy when I'm only thinking.
+        text: A player stopped, and I thought "they're bored", but they were just looking for the controls. People often tell me I look sleepy when I'm only thinking.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to write what you could see and your own interpretation in separate columns?
+        text: You cannot always tell by looking. How about writing what you could see and your own interpretation in separate columns?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to start by recording where they looked and what they pressed.
+        text: Good idea. First, where they looked and what they pressed. I'll start with that.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,24 +110,24 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can record what you saw, when, and what was said separately from the reasons you think of.
+        text: Then let us learn to record what you saw, when, and what was said separately from the reasons you think of.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: "They've stopped! I'll explain: press G, right now!"
+        text: Oh, they've stopped! I want to tell them! It's G, press G right now!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "This time we want to see if the hint gets through, so first "
+          - "I know very well how it feels to want to explain. But this time we want to see if the hint gets through, so first "
           - span:
               text: let's wait and see what they do
               style: keyword
-          - . Tell them at the start that they can stop if they get stuck.
+          - . Please tell them at the start that they can stop if they get stuck.
         figure:
           asset: figure_playtesting_observe
           alt: A diagram about watching without a word
@@ -137,19 +137,19 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: "\"Looked at the top left, then pressed Space\" is an observation. \"They probably don't like it\" is a guess. If you keep the two apart in your notes, it's clearer why you're fixing something."
+        text: "\"Looked at the top left, then pressed Space\" is an observation. \"They probably don't like it\" is a guess. If you keep the two apart in your notes, it is clearer why you are fixing something."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-3
-        text: "\"Pressed twice in a short time\" is what I saw. \"Maybe they couldn't tell where to start\" is a hypothesis. I'll write them separately."
+        text: "\"Pressed twice in a short time\": I really saw that. \"Maybe they couldn't tell where to start\": that's in my head, so it's a hypothesis. I'll write them separately."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Watch without a word" for myself. What do I use, and what should I check?
+        text: I'll try "Watch without a word", too. Keeping quiet sounds hard. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -185,31 +185,31 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view drawer and check where input goes. Please record checking the code by yourself separately from watching someone else.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Set up the Run view and the input conditions, and prepare columns for "first action", "result", "what they said" and "author's guess".
+        text: Please set up the Run view and the input conditions, and prepare columns for "first action", "result", "what they said" and "author's guess".
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll write down where the player clicked and which keys they pressed, in the order I saw them. If they press something other than G and no stars appear, I'll keep that as a fact too.
+        text: I wrote down where the player clicked and which keys they pressed, in the order I saw them. They pressed something other than G and no stars appeared? I keep that as a fact too.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-2
-        text: When stars appear, watch whether the player saw all five, and noticed them before they disappeared. If the author explained something, write down where.
+        text: When stars appear, please watch whether the player saw all five, and noticed them before they disappeared. If the author explained something, write down where.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: I'll read back "did nothing for 3 seconds" and "looked lost" as separate things. I'll ask the player about the reason with my next question.
+        text: I read back "did nothing for 3 seconds" and "looked lost" as separate things. Why did they stop? I'll ask the player with my next question!
         waitFor: advance
     - goto: more
   more:
@@ -248,25 +248,25 @@ scenes:
           Which would you try here?
           A: They probably don't feel like playing
           B: They pressed Space, and then did nothing
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. If you write the actions down briefly, someone else can think of ideas for the same improvement.
+        text: The answer is B. If you write the actions down briefly, someone else can think of ideas for the same improvement.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: If you share notes or a recording, tell the player what it's for and how it will be handled. Don't collect personal information you don't need.
+        text: If you share notes or a recording, please tell the player what it is for and how it will be handled. Please do not collect personal information you do not need.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If the author takes over the controls, you can't tell whether the player could have done it alone. If I help, I'll record that the conditions changed.
+        text: If I take over the controls, I can't tell whether they could have done it alone. When I help, I'll write down that the conditions changed.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -274,8 +274,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If I write the actions down briefly, someone else can think of ideas for the same improvement.
+          I'll run it and check for myself.
+          I write down what they did, nice and short. Then other people can come up with ideas too!
         waitFor: advance
 bubbleStyles:
   pura:
