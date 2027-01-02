@@ -7,7 +7,7 @@
 <p>プラとモコの港町に、船から見える案内板を作ろう。風景を見せたいときと、高さを比べたいとき、同じ絵が使えるだろうか。</p>
 <a href="#point">座標変換</a>　<a href="#scene">投影と描画</a>　<a href="#test">利用者テスト</a>　<a href="#editor">作品を改造</a></header>
 <section id="point"><h2>01　灯りを動かす</h2>
-<p><b>モコ</b>　原点から右へ40の灯りを、反時計回りに90度回すよ。<br><b>プラ</b>　そのあと右へ20ずらそう。先にずらしてから回すと同じ場所かな？</p>
+<p><b>モコ</b>　原点から右へ40の灯りを、反時計回りに90度回すよ。<br><b>プラ</b>　そのあと右へ20ずらしましょう。先にずらしてから回すと、同じ場所でしょうか？</p>
 <svg viewBox="0 0 300 200" role="img" aria-label="右がx正方向、上がy正方向。白丸は出発点、黄丸は変換後">
 <path d="M5 100H295 M150 5V195" stroke="#94bfc7"/><path d="M150 100h40" stroke="white" stroke-dasharray="3 3"/>
 <g fill="white"><text x="278" y="92">x</text><text x="158" y="18">y</text><circle cx="190" cy="100" r="5"/></g>
@@ -19,7 +19,7 @@
 <details><summary>評価例　順序と座標の向き</summary>
 <p>倍率1で回転後に移動すると (20,40)。先に移動すると (0,60)。90度の回転は (x,y) を (−y,x) にする。画面では下が正なので、描くときは中心の縦位置から y を引く。</p></details></section>
 <section id="scene"><h2>02　風景を描く、数値を読む</h2>
-<p><b>プラ</b>　遠くにある塔は小さく見えるよ。<br><b>モコ</b>　見た目の高さだけで選んだらどうなる？　投影を変えて、正面の高さの順位を予想しよう。</p>
+<p><b>プラ</b>　遠くにある塔は小さく見えますよ。<br><b>モコ</b>　見た目の高さだけで選んだらどうなる？　投影を変えて、正面の高さの順位を予想しよう。</p>
 <label>投影 <select id="mode"><option value="depth">透視投影</option><option value="flat">平行投影</option></select></label>
 <label>描画幅 <select id="quality"><option>240</option><option selected>960</option></select></label>
 <div class="stage"><video id="video" muted playsinline aria-hidden="true"></video><canvas id="view" role="img" aria-label="塔の正面の表示高を比較する図"></canvas></div>
@@ -34,7 +34,7 @@
 <p>塔の高さと正面までの距離は A (80,240)、B (120,480)、C (100,300)。焦点距離240で、相似な三角形から画面の高さは 240 × 高さ ÷ 距離。透視では80、60、80になり、最も高いBが最も短く見える。平行投影では距離を使わず、同じ基線から80、120、100と読める。</p>
 <p>正面と見える側面の頂点を投影して遠くから塗る簡易モデル。交差する面の隠れ方は扱わない。幅240から960にすると画素数と非圧縮画像の容量は16倍。斜線や文字の読みやすさ、計測時間も16倍になるか実測値を添えて説明しよう。</p></details></section>
 <section><h2>03　別の端末で遊んでもらう</h2>
-<p><b>モコ</b>　タブレットには数字キーがないよ。カメラを断ったら？<br><b>プラ</b>　ボタンでも遊べるようにしよう。画面の背景を変えて、文字が読めるかも確かめよう。</p>
+<p><b>モコ</b>　タブレットには数字キーがないよ。カメラを断ったら？<br><b>プラ</b>　ボタンでも遊べるようにしましょう。画面の背景を変えて、文字が読めるかも確かめましょう。</p>
 <p id="input"></p>
 <button id="camera">カメラを背景にする</button> <button id="off">中止・停止</button>
 <output id="status">初期状態は図のみ。許可は任意です。</output>
@@ -47,7 +47,7 @@
 <details><summary>評価例　読みやすさをどう判断する？</summary>
 <p>仮に同じ幅で透視が1/3、平行が3/3なら、比較用には平行を採用する理由になる。少人数で、参加者の違いもある。実施前の予想と実際の記録を区別し、同じ人に繰り返す場合は答えを覚える影響も書こう。</p></details></section>
 <section id="editor"><h2>04　公開Editorで灯りを改造する</h2>
-<p><b>プラ</b>　距離が倍になると、中心からの距離と大きさは？<br><b>モコ</b>　数字キーとタップの両方で確かめて、右にある灯りを左へ移してみよう。</p>
+<p><b>プラ</b>　距離が倍になると、中心からの距離と大きさはどうなるでしょうか？<br><b>モコ</b>　数字キーとタップの両方で確かめて、右にある灯りを左へ移してみよう。</p>
 <a class="go" target="_blank" rel="noopener" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-playtesting%2Fmedia%2Flight.sb3">公開Editorで開く ↗</a>　<a href="light.sb3">作品を保存</a>
 <p>実行画面で緑の旗を押し、1（近く）→2（遠く）→3（平行）の順に試す。灯りを押しても順に切り替わる。灯りのコードで「横位置」を80から−80に変え、緑の旗で再実行しよう。</p>
 <details><summary>評価例　入力を替えても同じか</summary><p>初期の x と大きさは順に (80,100%)、(40,50%)、(80,100%)。改造後の x は −80、−40、−80。距離は正の値を使う。平行では距離による縮小を行わない。</p></details>
