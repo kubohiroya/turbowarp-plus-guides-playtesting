@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: After I added the hint, I wondered if I could already say "It's better now". One person laughing doesn't make a joke a hit.
+        text: I added the hint, so I can say "It's better now", right? ...But then, one person laughing doesn't make a joke a hit.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to test the same question again, and also see whether they could read the hint?
+        text: I am glad you stopped to think. Shall we test the same question again, and also see whether they could read the hint?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to tell people who are new from people who already know the answer.
+        text: Yeah. And I want to keep people who are new apart from people who already know the answer.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can observe again under the same conditions as before the change, and tell improvements from other problems.
+        text: That matters a lot. Here you will observe again under the same conditions as before the change, and tell improvements from other problems.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: My first player already knows about G, so they did the new version right away!
+        text: I asked my first player again. They already know about G, so they did the new version in a flash! A huge success!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "Once someone has learned it, they remember. To compare how people first notice, ask "
+          - "Once someone has learned it, they remember. To compare how people first notice, please ask "
           - span:
               text: someone else who is new to follow the same steps
               style: keyword
@@ -137,13 +137,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: If you ask the same person, choose a question they can answer even if they remember, such as whether the hint is easier to see. Record the conditions of the test too.
+        text: If you ask the same person, please choose a question they can answer even if they remember, such as whether the hint is easier to see. Record the conditions of the test too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Have them try again" for myself. What do I use, and what should I check?
+        text: I want to try "Have them try again", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -179,13 +179,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view drawer and check where input goes. Please record checking the code by yourself separately from watching someone else.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Read back the first question and the notes from before the change. What we're comparing is whether they can find G at the start.
+        text: Please read back the first question and the notes from before the change. Remember, what we are comparing is whether they can find G at the start.
         waitFor: advance
     - Moko.say:
         styles:
@@ -193,7 +193,7 @@ scenes:
         anchor: practice-1
         point:
           block: hkey
-        text: I'll show the hint with H, and have them try again with the same Run view and input conditions. I'll also record whether they took part before.
+        text: I show the hint with H, and keep the same Run view and input conditions as before. Now I have them try again. And I note whether they took part before.
         figure:
           asset: result_again_practice_1
           alt: The hat of the H script is outlined in red. The star on the stage says "Press G for stars".
@@ -203,13 +203,13 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: "Watch these separately: did they make the stars appear, could they read the hint before it went away, and did they have trouble with anything else?"
+        text: Did they make the stars appear? Could they read the hint before it went away? Did they have trouble with anything else? Please watch these three separately.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: I'll set what happened under which conditions beside the notes from before, not just how many succeeded. Conditions I haven't observed yet are marked unverified.
+        text: I put what happened under which conditions beside the notes from before, not just how many succeeded. Conditions I haven't seen yet, I mark "unverified".
         waitFor: advance
     - goto: more
   more:
@@ -248,25 +248,25 @@ scenes:
           Which would you try here?
           A: Ask someone new, under the same conditions
           B: Someone who already learned it did it, so it's all fixed
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If you match who tries it and the conditions, it's easier to judge how well a change worked.
+        text: The answer is A. If you match who tries it and the conditions, it is easier to judge how well a change worked.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Don't confuse getting used to it with the effect of the change. If only the same person can take part, note that limit.
+        text: One more important thing. Please do not confuse getting used to it with the effect of the change. If only the same person can take part, note that limit.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: I won't treat practice results from a few people as an estimate for all users.
+        text: I can't take results from a few friends and say "this share of all users can do it". You can't judge a whole bakery from three cookies.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -274,8 +274,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          If I match who tries it and the conditions, it's easier to judge how well a change worked.
+          I'll run it and check for myself.
+          I match the people and the conditions. Then I can tell if it really got better!
         waitFor: advance
 bubbleStyles:
   pura:

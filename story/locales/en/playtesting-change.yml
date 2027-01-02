@@ -11,24 +11,24 @@ strings:
     en: Click the search box and look for the line "Press G for stars". You can change just the text it shows.
 lines:
   want:
-    ja: 説明も速さも色も一度に変えたら、何がよかったのか分からなくなった。髪型も服も靴も一度に変えたら、どこを褒められたか分からないのと同じだね。
-    en: I changed the explanation, the speed and the colors all at once, and now I can't tell what helped. If you change your hair, clothes and shoes on the same day, you don't know which one people are praising.
+    ja: 説明も速さも色も一度に変えたら、何がよかったのか分かんなくなった。髪型も服も靴も一度に変えて、どこを褒められたか分かんない感じ。
+    en: I changed the explanation, the speed and the colors all at once, and now I can't tell what helped. It's like changing your hair, clothes and shoes on the same day, and not knowing which one people are praising.
   clarify:
-    ja: 今回は最初の操作の説明だけを変えて、星の数やキーは揃えたいのかな？
-    en: So this time you want to change only how the first step is explained, and keep the number of stars and the key the same?
+    ja: 大変身でしたね。今回は最初の操作の説明だけを変えて、星の数やキーは揃えておく、ということでどうでしょう？
+    en: That was quite a makeover. This time, how about changing only how the first step is explained, and keeping the number of stars and the key the same?
   answer:
-    ja: そう。案内文がある場合を、同じGの操作で試したい。
-    en: Yes. I want to try it with a hint, using the same G.
+    ja: それでいこう。キーは同じGのまま、案内文があるとどうなるか試したい。
+    en: Let's do that. The key stays G, and I want to see what happens with a hint.
   capability:
-    ja: 操作ルールを保って案内文だけを変え、その変更の効果を比べられます。
-    en: You can keep the controls the same, change only the hint, and compare the effect of that change.
+    ja: はい。操作ルールを保って案内文だけを変えれば、その変更の効果を比べられます。
+    en: Certainly. If you keep the controls the same and change only the hint, you can compare the effect of that change.
   feature-0:
-    ja: 説明を増やすついでに、音もキーも背景も変えたよ。
-    en: While I was adding the explanation, I changed the sounds, the keys and the background too.
+    ja: ……説明を増やすついでに、音もキーも背景も変えちゃった。まとめてやったほうが楽だと思って。
+    en: ...While I was adding the explanation, I changed the sounds, the keys and the background too. I thought it'd be easier to do it all at once.
   feature-1:
-    ja: 変えすぎると何が効いたか分からない。まず案内文を「Gキーで星を出す」にして、キーやルールは保とう。
+    ja: おやおや。変えすぎると、何が効いたか分かりません。まず案内文を「Gキーで星を出す」にして、キーやルールは保とう、と決めておきましょう。
     en:
-      - "If you change too much, you can't tell what worked. First, set the "
+      - "Oh dear. If you change too much, you cannot tell what worked. First, please set the "
       - span:
           text: hint
           style: keyword
@@ -45,14 +45,14 @@ lines:
         ja: 一度に一つ直す
         en: Fix one thing at a time
   feature-2:
-    ja: この教材ではHのかたまりで、講座用スプライトが変数「案内文」を3秒表示する。案内がある場合に、どう操作しようとするか比べよう。
-    en: In this lesson, the H script makes the lesson sprite show the variable "hint" for 3 seconds. Let's compare what people try to do when there's a hint.
+    ja: この教材ではHのかたまりで、講座用スプライトが変数「案内文」を3秒表示します。案内がある場合に、どう操作しようとするか比べましょう。
+    en: In this lesson, the H script makes the lesson sprite show the variable "hint" for 3 seconds. Let us compare what people try to do when there is a hint.
   how:
-    ja: 「一度に一つ直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Fix one thing at a time" for myself. What do I use, and what should I check?
+    ja: 「一度に一つ直す」、今度こそやる。どこを触って、何を見ればいいの？
+    en: "\"Fix one thing at a time\". I'll really do it this time. What do I touch, and what do I look at?"
   practice-0:
-    ja: この単元の案内文は「Gキーで星を出す」になっている。Gで5個出ることは変えず、Hのかたまりで文を表示しよう。
-    en: In this unit, the hint is "Press G for stars". G still makes five stars. Show the text with the H script.
+    ja: この単元の案内文は「Gキーで星を出す」になっています。Gで5個出ることは変えず、Hのかたまりで文を表示してください。
+    en: In this unit, the hint is "Press G for stars". G still makes five stars. Please show the text with the H script.
     figure:
       alt:
         ja: 「hキーが押されたとき」の台本。表示する、案内文と言う、3秒待つ、空の文を言う、隠す。帽子と「案内文と言う」が赤い枠で囲まれています。
@@ -61,8 +61,8 @@ lines:
         ja: 文を表示するHのかたまり（赤い枠：帽子と案内文を言う）
         en: The H script, which shows the text (the hat and "say hint" outlined in red)
   practice-1:
-    ja: Hを実行すると講座用スプライトが文を3秒表示するね。実行画面で文字と星の場所が読めるか確認する。
-    en: When I run H, the lesson sprite shows the text for 3 seconds. I'll check in the Run view that I can read the text and see where the star is.
+    ja: Hを実行したら、講座用スプライトが文を3秒しゃべった！ 実行画面で、文字が読めるか、星の場所が分かるかも見とくね。
+    en: I ran H, and the lesson sprite showed the text for 3 seconds! I'll also check in the Run view that I can read the text and see where the star is.
     figure:
       alt:
         ja: Hのかたまりの「案内文と言う」が赤い枠で囲まれている。実行した後は星が「Gキーで星を出す」と言い、3秒を過ぎると消える。
@@ -71,11 +71,11 @@ lines:
         ja: Hを実行した結果：案内文が3秒だけ出る
         en: "After running H: the hint shows for just 3 seconds"
   practice-2:
-    ja: 遊び手には案内が見える状態で試してもらい、Gを選べたかと、その前の行動を記録しよう。
-    en: Let the player try while the hint is showing. Record whether they chose G, and what they did before that.
+    ja: 遊び手には、案内が見える状態で試してもらいましょう。Gを選べたかと、その前の行動を記録してください。
+    en: Please let the player try while the hint is showing. Record whether they chose G, and what they did before that.
   practice-3:
-    ja: 文を変える場合は変数「案内文」だけを書き換えるね。星の個数・間隔・消える時間は同じにして比べる。
-    en: If I change the text, I'll change only the variable "hint". I'll keep the number of stars, the spacing and the time before they disappear the same, and compare.
+    ja: 文を変えたいときは、変数「案内文」だけ書き換える。星の個数も、間隔も、消える時間も、そのまんま。がまん、がまん。
+    en: If I want to change the text, I change only the variable "hint". The number of stars, the spacing and the time before they disappear all stay the same. Hands off, hands off.
     figure:
       alt:
         ja: 変数「案内文」が「Gキーを押そう」に変わっている。Hでは星が新しい文を言い、Gでは五つの星が並ぶ。
@@ -85,31 +85,31 @@ lines:
         en: "After changing only the hint: the words are different, and there are still 5 stars"
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：見た目も音もキーも同時に変える
       B：最初は案内文だけを変える
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Change the look, sound and keys at the same time
       B: Change only the hint first
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。一つ変えると、前と後の違いを説明しやすい。
-    en: B. If you change one thing, it's easier to explain the difference between before and after.
+    ja: 答えはBです。一つ変えると、前と後の違いを説明しやすくなります。変える条件を一つに絞るのは実験の基本でして、これがまた奥深く……いえ、次へ進みましょう。
+    en: The answer is B. If you change one thing, it is easier to explain the difference between before and after. Changing just one condition is a basic rule of experiments, and it goes so deep that... no, let us go on.
   caution-0:
-    ja: 案内文は3秒で消える。この短い例で読めることを確認しても、すべての人に十分な時間だとは限らない。
-    en: The hint disappears after 3 seconds. Even if you can read this short example, that may not be long enough for everyone.
+    ja: 念のため、案内文は3秒で消えます。この短い例で読めることを確認しても、すべての人に十分な時間だとは限りません。
+    en: Please note that the hint disappears after 3 seconds. Even if you can read this short example, that may not be long enough for everyone.
   caution-1:
-    ja: 同じ人に前の答えを教えた後では、学習した影響が混ざる。条件の違いを記録する。
-    en: Once you've told someone the answer, what they've learned gets mixed in. I'll record how the conditions differ.
+    ja: 答えを教えちゃった人にもう一回頼むと、覚えた分も混ざっちゃう。味見した後の目かくしクイズみたい。条件が違うって書いとくね。
+    en: If I ask someone I've already told the answer, what they've learned gets mixed in. It's like a blind tasting after you've seen the food. I'll write down how the conditions differ.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      一つ変えると、前と後の違いを説明しやすい。
+      ぼくも動かして確かめるね。
+      変えるのは一つだけ。そしたら、前と後で何が違うか、ぼくでも説明できる！
     en: |-
-      I'll check for myself what I used and what happened.
-      If I change one thing, it's easier to explain the difference between before and after.
+      I'll run it and check for myself.
+      Change just one thing. Then even I can explain the difference between before and after!
 figures:
   figures/change.svg:
     - ja: 一度に一つ直す

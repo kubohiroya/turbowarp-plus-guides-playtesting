@@ -9,24 +9,24 @@ strings:
     en: Choose one next change based on what you observed, and note the version you tested and the open questions.
 lines:
   want:
-    ja: 観察メモが増えたけれど、次に何を変えるか決められなくなった。メモの山に埋もれそう。
-    en: I have more and more notes, and now I can't decide what to change next. I'm about to be buried under a mountain of paper.
+    ja: 観察メモが増えすぎて、次に何を変えればいいか決められない。メモの山に埋もれそう。助けて、プラ。
+    en: I have so many notes that I can't decide what to change next. I'm about to be buried under a mountain of paper. Help, Pura!
   clarify:
-    ja: 多くの案を一度に入れず、目的に影響する問題から一つ選びたいのかな？
-    en: So instead of putting in lots of ideas at once, you want to choose one problem that affects your goal?
+    ja: お任せください。多くの案を一度に入れず、目的に影響する問題から一つ選ぶ、というのはいかがでしょう？
+    en: Please leave it to me. Instead of putting in lots of ideas at once, how about choosing one problem that affects your goal?
   answer:
-    ja: うん。根拠と次の確認方法を一緒に書きたい。
-    en: Yes. I want to write down the evidence and the next way to check, together.
+    ja: 一つでいいの？ やった。じゃあ、なんでそれにしたかの根拠と、次にどう確かめるかも一緒に書くね。
+    en: Just one? Yay. Then I'll also write down the evidence for choosing it, and how I'll check next time.
   capability:
-    ja: 観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。
-    en: You can choose one next change based on what you observed, and note the version you tested and the open questions.
+    ja: すばらしいです。ここでは、観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せるようになります。
+    en: Wonderful. Here you will learn to choose one next change based on what you observed, and to note the version you tested and the open questions.
   feature-0:
-    ja: 友だち三人の意見を全部取り入れよう。
-    en: Let's use everything my three friends suggested.
+    ja: でも選ぶの、めんどくさいな。友だち三人の意見、全部取り入れちゃおう。全部のせ！
+    en: But choosing is a pain. Let's just use everything my three friends suggested. One with everything on it!
   feature-1:
-    ja: 意見を並べて、同じ困りごとが繰り返し出るか、今回の目標に合うか考えよう。まず一つだけ選ぶ。
+    ja: 全部のせは、味が分からなくなりますよ。意見を並べて、同じ困りごとが繰り返し出るか、今回の目標に合うかを考えましょう。まず一つだけ選んでください。
     en:
-      - "Line up the suggestions, and think about "
+      - "With everything on it, you cannot tell the flavors apart. Please line up the suggestions, and think about "
       - span:
           text: whether the same trouble comes up again and again
           style: keyword
@@ -39,17 +39,17 @@ lines:
         ja: 次に変えることを決める
         en: Decide what to change next
   feature-2:
-    ja: 「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残せば、次の改良を考える材料になる。
+    ja: 「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残しておけば、次の改良を考える材料になります。
     en: If you note "Added a hint, and checked whether someone new could press G without being told", it gives you something to work from for the next improvement.
   how:
-    ja: 「次に変えることを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Decide what to change next" for myself. What do I use, and what should I check?
+    ja: 「次に変えることを決める」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Decide what to change next", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 観察した事実を並べ、最初の操作を妨げた問題を選ぼう。作者の好みだけの変更とは分ける。
-    en: Line up the facts you observed, and choose the problem that got in the way of the first step. Keep it apart from changes that are only what the author likes.
+    ja: 観察した事実を並べ、最初の操作を妨げた問題を選んでください。作者の好みだけの変更とは、分けておきましょう。
+    en: Please line up the facts you observed, and choose the problem that got in the way of the first step. Keep it apart from changes that are only what the author likes.
   practice-1:
-    ja: 「案内が消えてから読み始めた」なら、次は表示時間だけを変える案を考えるね。どの結果になればよいか先に書く。
-    en: If "they started reading after the hint was gone", I could next change only how long it shows. I'll write down first what result I'm hoping for.
+    ja: 「案内が消えてから読み始めた」って書いてある。じゃあ次は、表示時間だけ変えてみようかな。どうなったら成功かも、先に書いとく。
+    en: It says "they started reading after the hint was gone". So next I could change only how long it shows. I'll write down first what result I'm hoping for.
     figure:
       alt:
         ja: 「3秒待つ」だった部分が6秒に変わり、赤い枠で囲まれている。5秒後も、星は「Gキーで星を出す」と言っている。
@@ -58,8 +58,8 @@ lines:
         ja: 待つ時間だけを6秒に変えた案：5秒たっても、まだ読める
         en: "Changing only the wait, to 6 seconds: after 5 seconds you can still read it"
   practice-2:
-    ja: Gの星の数など他の条件を保って変更し、同じ問いで再び観察しよう。
-    en: Make the change while keeping the other conditions, such as the number of stars from G, and observe again with the same question.
+    ja: よい案ですね。Gの星の数など、他の条件は保って変更し、同じ問いで再び観察してください。
+    en: That is a good idea. Please make the change while keeping the other conditions, such as the number of stars from G, and observe again with the same question.
     figure:
       alt:
         ja: 「gキーが押されたとき」の台本。変えずに保つ「星を並べる 5 60」が赤い枠で囲まれています。
@@ -68,35 +68,35 @@ lines:
         ja: 保つ条件（赤い枠：星を並べる 5 60）
         en: The condition to keep ("line up stars 5 60" outlined in red)
   practice-3:
-    ja: 保存した版、変えた点、実際に確認した結果、次に残した問いを記録するね。Gitや配布講座の版管理と組み合わせられるよ。
-    en: I'll record the version I saved, what I changed, what I really checked, and the questions left for next time. I can combine this with version control from the Git and distribution courses.
+    ja: 保存した版、変えた点、ほんとに確かめた結果、次に残した問い。この四つを記録したよ。Gitとか配布講座の版管理とも組み合わせられるんだって。
+    en: The version I saved, what I changed, what I really checked, and the questions left for next time. I recorded those four. They say you can combine this with version control from the Git and distribution courses.
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：出た意見をすべて一度に反映する
       B：同じ困りごとに関わる変更を選ぶ
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Put in every suggestion at once
       B: Choose a change for the trouble that keeps coming up
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
-    en: B. If you try things little by little together with players, you can improve without losing sight of the goal.
+    ja: 答えはBです。遊び手と一緒に少しずつ試すと、目標から外れずに改良できます。
+    en: The answer is B. If you try things little by little together with players, you can improve without losing sight of the goal.
   caution-0:
-    ja: 実際に試していない改善を、効果があったと書かない。予定と結果を分ける。
-    en: Don't write that an improvement worked if you haven't tried it. Keep plans and results apart.
+    ja: 大事なことなので、もう一つ。実際に試していない改善を、効果があったと書かないでください。予定と結果は分けましょう。
+    en: One more important thing. Please do not write that an improvement worked if you have not tried it. Keep plans and results apart.
   caution-1:
-    ja: すべての指摘を採用する必要はない。目的・制約・観察結果から今回扱う範囲を決める。
-    en: I don't have to take up every comment. I'll decide what to cover this time from the goal, the constraints and what I observed.
+    ja: 言われたこと、全部やらなくていいんだ。ほっとした。目的と、制約と、見たことから、今回どこまでやるか決めるね。
+    en: I don't have to do everything people say. Phew. I'll decide how much to do this time from the goal, the constraints and what I observed.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
+      ぼくも動かして確かめるね。
+      遊び手と一緒に、ちょっとずつ試す。そしたら、どこへ向かってたか忘れない！
     en: |-
-      I'll check for myself what I used and what happened.
-      If I try things little by little together with players, I can improve without losing sight of the goal.
+      I'll run it and check for myself.
+      Try things little by little together with players. Then I don't forget where I was heading!
 figures:
   figures/iterate.svg:
     - ja: 次に変えることを決める

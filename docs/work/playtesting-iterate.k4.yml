@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "観察メモが増えたけれど、次に何を変えるか決められなくなった。メモの山に埋もれそう。"
+        text: "観察メモが増えすぎて、次に何を変えればいいか決められない。メモの山に埋もれそう。助けて、プラ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 多くの案を一度に入れず、目的に影響する問題から一つ選びたいのかな？
+        text: "お任せください。多くの案を一度に入れず、目的に影響する問題から一つ選ぶ、というのはいかがでしょう？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。根拠と次の確認方法を一緒に書きたい。
+        text: "一つでいいの？ やった。じゃあ、なんでそれにしたかの根拠と、次にどう確かめるかも一緒に書くね。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せます。
+        text: "すばらしいです。ここでは、観察に基づいて次の変更を一つ選び、試した版と未解決の問いを残せるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 友だち三人の意見を全部取り入れよう。
+        text: "でも選ぶの、めんどくさいな。友だち三人の意見、全部取り入れちゃおう。全部のせ！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "意見を並べて、"
+          - "全部のせは、味が分からなくなりますよ。意見を並べて、"
           - span: {text: "同じ困りごとが繰り返し出るか", style: keyword}
-          - "、今回の目標に合うか考えよう。まず一つだけ選ぶ。"
+          - "、今回の目標に合うかを考えましょう。まず一つだけ選んでください。"
         figure:
           asset: figure_playtesting_iterate
           alt: "次に変えることを決めるの説明図"
@@ -80,12 +80,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残せば、次の改良を考える材料になる。
+        text: "「案内を追加し、初めての人が説明なしでGを押せるか確認した」と残しておけば、次の改良を考える材料になります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「次に変えることを決める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「次に変えることを決める」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -99,17 +99,17 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは星を五つ並べ、Hは変数「案内文」を3秒表示します。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しましょう。一人でのコード確認と、別の人の観察は区別して記録してください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 観察した事実を並べ、最初の操作を妨げた問題を選ぼう。作者の好みだけの変更とは分ける。
+        text: "観察した事実を並べ、最初の操作を妨げた問題を選んでください。作者の好みだけの変更とは、分けておきましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: 「案内が消えてから読み始めた」なら、次は表示時間だけを変える案を考えるね。どの結果になればよいか先に書く。
+        text: "「案内が消えてから読み始めた」って書いてある。じゃあ次は、表示時間だけ変えてみようかな。どうなったら成功かも、先に書いとく。"
         figure:
           asset: result_iterate_practice_1
           alt: "「3秒待つ」だった部分が6秒に変わり、赤い枠で囲まれている。5秒後も、星は「Gキーで星を出す」と言っている。"
@@ -118,7 +118,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: Gの星の数など他の条件を保って変更し、同じ問いで再び観察しよう。
+        text: "よい案ですね。Gの星の数など、他の条件は保って変更し、同じ問いで再び観察してください。"
         figure:
           asset: blocks_iterate_g
           alt: "「gキーが押されたとき」の台本。変えずに保つ「星を並べる 5 60」が赤い枠で囲まれています。"
@@ -127,7 +127,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 保存した版、変えた点、実際に確認した結果、次に残した問いを記録するね。Gitや配布講座の版管理と組み合わせられるよ。
+        text: "保存した版、変えた点、ほんとに確かめた結果、次に残した問い。この四つを記録したよ。Gitとか配布講座の版管理とも組み合わせられるんだって。"
         waitFor: advance
     - goto: more
   more:
@@ -141,33 +141,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：出た意見をすべて一度に反映する
           B：同じ困りごとに関わる変更を選ぶ
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
+        text: "答えはBです。遊び手と一緒に少しずつ試すと、目標から外れずに改良できます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 実際に試していない改善を、効果があったと書かない。予定と結果を分ける。
+        text: "大事なことなので、もう一つ。実際に試していない改善を、効果があったと書かないでください。予定と結果は分けましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: すべての指摘を採用する必要はない。目的・制約・観察結果から今回扱う範囲を決める。
+        text: "言われたこと、全部やらなくていいんだ。ほっとした。目的と、制約と、見たことから、今回どこまでやるか決めるね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          遊び手と一緒に少しずつ試すと、目標から外れずに改良できる。
+          ぼくも動かして確かめるね。
+          遊び手と一緒に、ちょっとずつ試す。そしたら、どこへ向かってたか忘れない！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

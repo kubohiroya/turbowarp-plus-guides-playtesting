@@ -9,24 +9,24 @@ strings:
     en: Observe again under the same conditions as before the change, and tell improvements from other problems.
 lines:
   want:
-    ja: 案内を足した後、すぐ「改善した」と言い切ってよいか迷った。一人が笑っただけで、ギャグ大成功とは言えないもんね。
-    en: After I added the hint, I wondered if I could already say "It's better now". One person laughing doesn't make a joke a hit.
+    ja: 案内を足したから、もう「改善した」って言っていいよね？ ……でも、一人が笑っただけでギャグ大成功とは言えないか。
+    en: I added the hint, so I can say "It's better now", right? ...But then, one person laughing doesn't make a joke a hit.
   clarify:
-    ja: 同じ問いをもう一度試し、案内を読めたかも見たいのかな？
-    en: So you want to test the same question again, and also see whether they could read the hint?
+    ja: よく踏みとどまりました。同じ問いをもう一度試して、案内を読めたかも見てみましょうか？
+    en: I am glad you stopped to think. Shall we test the same question again, and also see whether they could read the hint?
   answer:
-    ja: そう。初めての人と、すでに答えを知っている人を区別したい。
-    en: Yes. I want to tell people who are new from people who already know the answer.
+    ja: うん。初めての人と、もう答えを知ってる人は、分けて考えたいな。
+    en: Yeah. And I want to keep people who are new apart from people who already know the answer.
   capability:
-    ja: 変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認できます。
-    en: You can observe again under the same conditions as before the change, and tell improvements from other problems.
+    ja: 大切なところです。ここでは、変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認します。
+    en: That matters a lot. Here you will observe again under the same conditions as before the change, and tell improvements from other problems.
   feature-0:
-    ja: 一人目はもうGを知ってるから、改良版はすぐできた！
-    en: My first player already knows about G, so they did the new version right away!
+    ja: 一人目の子にまた頼んだよ。もうGを知ってるから、改良版は一瞬でできた！ 大成功！
+    en: I asked my first player again. They already know about G, so they did the new version in a flash! A huge success!
   feature-1:
-    ja: 同じ人は一度学ぶと覚えている。最初の気づき方を比べるなら、できれば初めての別の人に同じ手順で試してもらう。
+    ja: 一度学ぶと、覚えているものなんです。最初の気づき方を比べるなら、できれば初めての別の人に同じ手順で試してもらいましょう。
     en:
-      - "Once someone has learned it, they remember. To compare how people first notice, ask "
+      - "Once someone has learned it, they remember. To compare how people first notice, please ask "
       - span:
           text: someone else who is new to follow the same steps
           style: keyword
@@ -39,17 +39,17 @@ lines:
         ja: もう一度試してもらう
         en: Have them try again
   feature-2:
-    ja: 同じ人に頼む場合は、案内が見やすくなったかなど、覚えていても聞ける質問を選ぶ。試した条件も記録する。
-    en: If you ask the same person, choose a question they can answer even if they remember, such as whether the hint is easier to see. Record the conditions of the test too.
+    ja: 同じ人に頼む場合は、案内が見やすくなったかなど、覚えていても聞ける質問を選んでください。試した条件も記録しておきましょう。
+    en: If you ask the same person, please choose a question they can answer even if they remember, such as whether the hint is easier to see. Record the conditions of the test too.
   how:
-    ja: 「もう一度試してもらう」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Have them try again" for myself. What do I use, and what should I check?
+    ja: 「もう一度試してもらう」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Have them try again", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 最初の問いと、変更前の観察記録を読み返そう。比較するのは最初にGを見つけられるかだよ。
-    en: Read back the first question and the notes from before the change. What we're comparing is whether they can find G at the start.
+    ja: 最初の問いと、変更前の観察記録を読み返しましょう。念のため、比較するのは最初にGを見つけられるかですよ。
+    en: Please read back the first question and the notes from before the change. Remember, what we are comparing is whether they can find G at the start.
   practice-1:
-    ja: 案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。
-    en: I'll show the hint with H, and have them try again with the same Run view and input conditions. I'll also record whether they took part before.
+    ja: Hで案内文を出して、実行画面も入力条件も前と同じ。これでもう一回試してもらうね。前にやった人かどうかもメモ、っと。
+    en: I show the hint with H, and keep the same Run view and input conditions as before. Now I have them try again. And I note whether they took part before.
     figure:
       alt:
         ja: Hのかたまりの帽子が赤い枠で囲まれている。ステージの星が「Gキーで星を出す」と言っている。
@@ -58,38 +58,38 @@ lines:
         ja: 遊び手に見せる画面：案内文が出ている
         en: "What you show the player: the hint is on the screen"
   practice-2:
-    ja: 星を出せたか、説明が消える前に読めたか、別の操作で困らなかったかを分けて観察しよう。
-    en: "Watch these separately: did they make the stars appear, could they read the hint before it went away, and did they have trouble with anything else?"
+    ja: 星を出せたか、説明が消える前に読めたか、別の操作で困らなかったか。この三つを分けて観察しましょう。
+    en: Did they make the stars appear? Could they read the hint before it went away? Did they have trouble with anything else? Please watch these three separately.
   practice-3:
-    ja: 成功した人数だけでなく、どの条件で何が起きたかを変更前と並べるね。まだ観察できていない条件は未確認とする。
-    en: I'll set what happened under which conditions beside the notes from before, not just how many succeeded. Conditions I haven't observed yet are marked unverified.
+    ja: できた人数だけじゃなくて、どんな条件で何が起きたかを、変更前と並べたよ。まだ見てない条件は「未確認」って書いとく。
+    en: I put what happened under which conditions beside the notes from before, not just how many succeeded. Conditions I haven't seen yet, I mark "unverified".
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：初めての人に同じ条件で頼む
       B：一度覚えた人の成功で全部直ったと決める
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Ask someone new, under the same conditions
       B: Someone who already learned it did it, so it's all fixed
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。試す相手と条件をそろえると、改良の効果を判断しやすい。
-    en: A. If you match who tries it and the conditions, it's easier to judge how well a change worked.
+    ja: 答えはAです。試す相手と条件をそろえると、改良の効果を判断しやすくなります。
+    en: The answer is A. If you match who tries it and the conditions, it is easier to judge how well a change worked.
   caution-0:
-    ja: 再試行で慣れた効果と、変更の効果を混同しない。同じ人しか参加できない場合は、その制約を残す。
-    en: Don't confuse getting used to it with the effect of the change. If only the same person can take part, note that limit.
+    ja: 大事なことなので、もう一つ。再試行で慣れた効果と、変更の効果を混同しないでください。同じ人しか参加できない場合は、その制約を残しましょう。
+    en: One more important thing. Please do not confuse getting used to it with the effect of the change. If only the same person can take part, note that limit.
   caution-1:
-    ja: 少人数の練習結果を、利用者全体の割合の推定として扱わない。
-    en: I won't treat practice results from a few people as an estimate for all users.
+    ja: ぼくの友だち何人かの結果で「みんなの何割ができる」とか言っちゃダメだよね。クッキー三枚で、お店の味は全部分かんないもん。
+    en: I can't take results from a few friends and say "this share of all users can do it". You can't judge a whole bakery from three cookies.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      試す相手と条件をそろえると、改良の効果を判断しやすい。
+      ぼくも動かして確かめるね。
+      頼む人と条件をそろえる。そしたら、ほんとによくなったのか分かる！
     en: |-
-      I'll check for myself what I used and what happened.
-      If I match who tries it and the conditions, it's easier to judge how well a change worked.
+      I'll run it and check for myself.
+      I match the people and the conditions. Then I can tell if it really got better!
 figures:
   figures/again.svg:
     - ja: もう一度試してもらう

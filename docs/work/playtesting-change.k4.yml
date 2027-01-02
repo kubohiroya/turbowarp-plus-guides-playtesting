@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "説明も速さも色も一度に変えたら、何がよかったのか分からなくなった。髪型も服も靴も一度に変えたら、どこを褒められたか分からないのと同じだね。"
+        text: "説明も速さも色も一度に変えたら、何がよかったのか分かんなくなった。髪型も服も靴も一度に変えて、どこを褒められたか分かんない感じ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 今回は最初の操作の説明だけを変えて、星の数やキーは揃えたいのかな？
+        text: "大変身でしたね。今回は最初の操作の説明だけを変えて、星の数やキーは揃えておく、ということでどうでしょう？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。案内文がある場合を、同じGの操作で試したい。
+        text: "それでいこう。キーは同じGのまま、案内文があるとどうなるか試したい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 操作ルールを保って案内文だけを変え、その変更の効果を比べられます。
+        text: "はい。操作ルールを保って案内文だけを変えれば、その変更の効果を比べられます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 説明を増やすついでに、音もキーも背景も変えたよ。
+        text: "……説明を増やすついでに、音もキーも背景も変えちゃった。まとめてやったほうが楽だと思って。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "変えすぎると何が効いたか分からない。まず"
+          - "おやおや。変えすぎると、何が効いたか分かりません。まず"
           - span: {text: "案内文", style: keyword}
           - "を「Gキーで星を出す」にして、"
           - span: {text: "キーやルールは保とう", style: keyword}
-          - "。"
+          - "、と決めておきましょう。"
         figure:
           asset: figure_playtesting_change
           alt: "一度に一つ直すの説明図"
@@ -82,12 +82,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: この教材ではHのかたまりで、講座用スプライトが変数「案内文」を3秒表示する。案内がある場合に、どう操作しようとするか比べよう。
+        text: "この教材ではHのかたまりで、講座用スプライトが変数「案内文」を3秒表示します。案内がある場合に、どう操作しようとするか比べましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「一度に一つ直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「一度に一つ直す」、今度こそやる。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -101,13 +101,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは星を五つ並べ、Hは変数「案内文」を3秒表示します。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しましょう。一人でのコード確認と、別の人の観察は区別して記録してください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: {block: hkey}
-        text: この単元の案内文は「Gキーで星を出す」になっている。Gで5個出ることは変えず、Hのかたまりで文を表示しよう。
+        text: "この単元の案内文は「Gキーで星を出す」になっています。Gで5個出ることは変えず、Hのかたまりで文を表示してください。"
         figure:
           asset: blocks_change_h
           alt: "「hキーが押されたとき」の台本。表示する、案内文と言う、3秒待つ、空の文を言う、隠す。帽子と「案内文と言う」が赤い枠で囲まれています。"
@@ -117,7 +117,7 @@ scenes:
         styles: [moko]
         anchor: practice-1
         point: {block: show}
-        text: Hを実行すると講座用スプライトが文を3秒表示するね。実行画面で文字と星の場所が読めるか確認する。
+        text: "Hを実行したら、講座用スプライトが文を3秒しゃべった！ 実行画面で、文字が読めるか、星の場所が分かるかも見とくね。"
         figure:
           asset: result_change_practice_1
           alt: "Hのかたまりの「案内文と言う」が赤い枠で囲まれている。実行した後は星が「Gキーで星を出す」と言い、3秒を過ぎると消える。"
@@ -126,12 +126,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 遊び手には案内が見える状態で試してもらい、Gを選べたかと、その前の行動を記録しよう。
+        text: "遊び手には、案内が見える状態で試してもらいましょう。Gを選べたかと、その前の行動を記録してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 文を変える場合は変数「案内文」だけを書き換えるね。星の個数・間隔・消える時間は同じにして比べる。
+        text: "文を変えたいときは、変数「案内文」だけ書き換える。星の個数も、間隔も、消える時間も、そのまんま。がまん、がまん。"
         figure:
           asset: result_change_practice_3
           alt: "変数「案内文」が「Gキーを押そう」に変わっている。Hでは星が新しい文を言い、Gでは五つの星が並ぶ。"
@@ -150,33 +150,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：見た目も音もキーも同時に変える
           B：最初は案内文だけを変える
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。一つ変えると、前と後の違いを説明しやすい。
+        text: "答えはBです。一つ変えると、前と後の違いを説明しやすくなります。変える条件を一つに絞るのは実験の基本でして、これがまた奥深く……いえ、次へ進みましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 案内文は3秒で消える。この短い例で読めることを確認しても、すべての人に十分な時間だとは限らない。
+        text: "念のため、案内文は3秒で消えます。この短い例で読めることを確認しても、すべての人に十分な時間だとは限りません。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 同じ人に前の答えを教えた後では、学習した影響が混ざる。条件の違いを記録する。
+        text: "答えを教えちゃった人にもう一回頼むと、覚えた分も混ざっちゃう。味見した後の目かくしクイズみたい。条件が違うって書いとくね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          一つ変えると、前と後の違いを説明しやすい。
+          ぼくも動かして確かめるね。
+          変えるのは一つだけ。そしたら、前と後で何が違うか、ぼくでも説明できる！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

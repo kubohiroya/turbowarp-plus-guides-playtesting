@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#playtesting-again--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;案内を足した後、すぐ「改善した」と言い切ってよいか迷った。一人が笑っただけで、ギャグ大成功とは言えないもんね。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;案内を足したから、もう「改善した」って言っていいよね？ ……でも、一人が笑っただけでギャグ大成功とは言えないか。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#playtesting-again--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 同じ問いをもう一度試し、案内を読めたかも見たいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;よく踏みとどまりました。同じ問いをもう一度試して、案内を読めたかも見てみましょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#playtesting-again--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: そう。初めての人と、すでに答えを知っている人を区別したい。
+<span class="ln" id="L48">48</span>        text: &quot;うん。初めての人と、もう答えを知ってる人は、分けて考えたいな。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,20 +58,20 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#playtesting-again--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認できます。
+<span class="ln" id="L61">61</span>        text: &quot;大切なところです。ここでは、変更前後の条件を揃えて再度観察し、改善と別の問題を分けて確認します。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#playtesting-again--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 一人目はもうGを知ってるから、改良版はすぐできた！
+<span class="ln" id="L66">66</span>        text: &quot;一人目の子にまた頼んだよ。もうGを知ってるから、改良版は一瞬でできた！ 大成功！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#playtesting-again--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;同じ人は一度学ぶと覚えている。最初の気づき方を比べるなら、できれば&quot;
+<span class="ln" id="L72">72</span>          - &quot;一度学ぶと、覚えているものなんです。最初の気づき方を比べるなら、できれば&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;初めての別の人に同じ手順&quot;, style: keyword}
-<span class="ln" id="L74">74</span>          - &quot;で試してもらう。&quot;
+<span class="ln" id="L74">74</span>          - &quot;で試してもらいましょう。&quot;
 <span class="ln" id="L75">75</span>        figure:
 <span class="ln" id="L76">76</span>          asset: figure_playtesting_again
 <span class="ln" id="L77">77</span>          alt: &quot;もう一度試してもらうの説明図&quot;
@@ -80,12 +80,12 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#playtesting-again--feature-2">会話で読む</a><span class="ln" id="L80">80</span>    - Pura.say:
 <span class="ln" id="L81">81</span>        styles: [pura]
 <span class="ln" id="L82">82</span>        anchor: feature-2
-<span class="ln" id="L83">83</span>        text: 同じ人に頼む場合は、案内が見やすくなったかなど、覚えていても聞ける質問を選ぶ。試した条件も記録する。
+<span class="ln" id="L83">83</span>        text: &quot;同じ人に頼む場合は、案内が見やすくなったかなど、覚えていても聞ける質問を選んでください。試した条件も記録しておきましょう。&quot;
 <span class="ln" id="L84">84</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#playtesting-again--how">会話で読む</a><span class="ln" id="L85">85</span>    - Moko.say:
 <span class="ln" id="L86">86</span>        styles: [moko]
 <span class="ln" id="L87">87</span>        anchor: how
-<span class="ln" id="L88">88</span>        text: 「もう一度試してもらう」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L88">88</span>        text: &quot;「もう一度試してもらう」、ぼくもやってみたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L89">89</span>        waitFor: advance
 </div><span class="ln" id="L90">90</span>    - goto: practice
 <span class="ln" id="L91">91</span><span id="scene-practice"></span>  practice:
@@ -99,18 +99,18 @@
 <span class="ln" id="L99">99</span>        styles: [pura]
 <span class="ln" id="L100">100</span>        anchor: prepare
 <span class="ln" id="L101">101</span>        point: code.workspace
-<span class="ln" id="L102">102</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+<span class="ln" id="L102">102</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは星を五つ並べ、Hは変数「案内文」を3秒表示します。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しましょう。一人でのコード確認と、別の人の観察は区別して記録してください。&quot;
 <span class="ln" id="L103">103</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#playtesting-again--practice-0">会話で読む</a><span class="ln" id="L104">104</span>    - Pura.say:
 <span class="ln" id="L105">105</span>        styles: [pura]
 <span class="ln" id="L106">106</span>        anchor: practice-0
-<span class="ln" id="L107">107</span>        text: 最初の問いと、変更前の観察記録を読み返そう。比較するのは最初にGを見つけられるかだよ。
+<span class="ln" id="L107">107</span>        text: &quot;最初の問いと、変更前の観察記録を読み返しましょう。念のため、比較するのは最初にGを見つけられるかですよ。&quot;
 <span class="ln" id="L108">108</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#playtesting-again--practice-1">会話で読む</a><span class="ln" id="L109">109</span>    - Moko.say:
 <span class="ln" id="L110">110</span>        styles: [moko]
 <span class="ln" id="L111">111</span>        anchor: practice-1
 <span class="ln" id="L112">112</span>        point: {block: hkey}
-<span class="ln" id="L113">113</span>        text: 案内文をHで表示し、同じ実行画面と入力条件で再度試してもらうね。前に参加した人かどうかも記録する。
+<span class="ln" id="L113">113</span>        text: &quot;Hで案内文を出して、実行画面も入力条件も前と同じ。これでもう一回試してもらうね。前にやった人かどうかもメモ、っと。&quot;
 <span class="ln" id="L114">114</span>        figure:
 <span class="ln" id="L115">115</span>          asset: result_again_practice_1
 <span class="ln" id="L116">116</span>          alt: &quot;Hのかたまりの帽子が赤い枠で囲まれている。ステージの星が「Gキーで星を出す」と言っている。&quot;
@@ -119,12 +119,12 @@
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#playtesting-again--practice-2">会話で読む</a><span class="ln" id="L119">119</span>    - Pura.say:
 <span class="ln" id="L120">120</span>        styles: [pura]
 <span class="ln" id="L121">121</span>        anchor: practice-2
-<span class="ln" id="L122">122</span>        text: 星を出せたか、説明が消える前に読めたか、別の操作で困らなかったかを分けて観察しよう。
+<span class="ln" id="L122">122</span>        text: &quot;星を出せたか、説明が消える前に読めたか、別の操作で困らなかったか。この三つを分けて観察しましょう。&quot;
 <span class="ln" id="L123">123</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#playtesting-again--practice-3">会話で読む</a><span class="ln" id="L124">124</span>    - Moko.say:
 <span class="ln" id="L125">125</span>        styles: [moko]
 <span class="ln" id="L126">126</span>        anchor: practice-3
-<span class="ln" id="L127">127</span>        text: 成功した人数だけでなく、どの条件で何が起きたかを変更前と並べるね。まだ観察できていない条件は未確認とする。
+<span class="ln" id="L127">127</span>        text: &quot;できた人数だけじゃなくて、どんな条件で何が起きたかを、変更前と並べたよ。まだ見てない条件は「未確認」って書いとく。&quot;
 <span class="ln" id="L128">128</span>        waitFor: advance
 </div><span class="ln" id="L129">129</span>    - goto: more
 <span class="ln" id="L130">130</span><span id="scene-more"></span>  more:
@@ -138,33 +138,33 @@
 <span class="ln" id="L138">138</span>        styles: [pura]
 <span class="ln" id="L139">139</span>        anchor: question
 <span class="ln" id="L140">140</span>        text: |-
-<span class="ln" id="L141">141</span>          この場面で試すなら、どちら？
+<span class="ln" id="L141">141</span>          この場面で試すなら、どちらでしょうか？
 <span class="ln" id="L142">142</span>          A：初めての人に同じ条件で頼む
 <span class="ln" id="L143">143</span>          B：一度覚えた人の成功で全部直ったと決める
-<span class="ln" id="L144">144</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L144">144</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L145">145</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#playtesting-again--explanation">会話で読む</a><span class="ln" id="L146">146</span>    - Pura.say:
 <span class="ln" id="L147">147</span>        styles: [pura]
 <span class="ln" id="L148">148</span>        anchor: explanation
-<span class="ln" id="L149">149</span>        text: A。試す相手と条件をそろえると、改良の効果を判断しやすい。
+<span class="ln" id="L149">149</span>        text: &quot;答えはAです。試す相手と条件をそろえると、改良の効果を判断しやすくなります。&quot;
 <span class="ln" id="L150">150</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#playtesting-again--caution-0">会話で読む</a><span class="ln" id="L151">151</span>    - Pura.say:
 <span class="ln" id="L152">152</span>        styles: [pura]
 <span class="ln" id="L153">153</span>        anchor: caution-0
-<span class="ln" id="L154">154</span>        text: 再試行で慣れた効果と、変更の効果を混同しない。同じ人しか参加できない場合は、その制約を残す。
+<span class="ln" id="L154">154</span>        text: &quot;大事なことなので、もう一つ。再試行で慣れた効果と、変更の効果を混同しないでください。同じ人しか参加できない場合は、その制約を残しましょう。&quot;
 <span class="ln" id="L155">155</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#playtesting-again--caution-1">会話で読む</a><span class="ln" id="L156">156</span>    - Moko.say:
 <span class="ln" id="L157">157</span>        styles: [moko]
 <span class="ln" id="L158">158</span>        anchor: caution-1
-<span class="ln" id="L159">159</span>        text: 少人数の練習結果を、利用者全体の割合の推定として扱わない。
+<span class="ln" id="L159">159</span>        text: &quot;ぼくの友だち何人かの結果で「みんなの何割ができる」とか言っちゃダメだよね。クッキー三枚で、お店の味は全部分かんないもん。&quot;
 <span class="ln" id="L160">160</span>        waitFor: advance
 </div><span class="ln" id="L161">161</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#playtesting-again--takeaway">会話で読む</a><span class="ln" id="L162">162</span>    - Moko.say:
 <span class="ln" id="L163">163</span>        styles: [moko]
 <span class="ln" id="L164">164</span>        anchor: takeaway
 <span class="ln" id="L165">165</span>        text: |-
-<span class="ln" id="L166">166</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L167">167</span>          試す相手と条件をそろえると、改良の効果を判断しやすい。
+<span class="ln" id="L166">166</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L167">167</span>          頼む人と条件をそろえる。そしたら、ほんとによくなったのか分かる！
 <span class="ln" id="L168">168</span>        waitFor: advance
 </div><span class="ln" id="L169">169</span>bubbleStyles:
 <span class="ln" id="L170">170</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

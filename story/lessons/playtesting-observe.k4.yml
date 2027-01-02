@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。ぼくもよく、考えごとをしてるだけなのに眠そうって言われる。"
+        text: "遊んでた子が止まったから「退屈した」って決めつけたら、操作方法を探してただけだった。ぼくもよく、考えごとしてるだけなのに眠そうって言われる。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 観察できたことと、自分の解釈を別の欄へ書きたいのかな？
+        text: "見た目だけでは分からないものですね。観察できたことと、自分の解釈を、別の欄へ書いてみるのはいかがですか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。何を見て、何を押したかから記録したい。
+        text: "いいね。まず、何を見て、何を押したか。そこから書く。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
+        text: "では、見えた操作・時刻・発言と、作者が考えた理由を、分けて記録できるようになりましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 止まった！ ぼくが説明する、今すぐGだよ！
+        text: "あっ、止まった！ 教えたい、教えたい！ Gだよ、今すぐG！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "今回は案内が伝わるかを見るので、まず"
+          - "教えたくなるお気持ち、とてもよく分かります。でも今回は案内が伝わるかを見るので、まず"
           - span: {text: "本人が何をするか待とう", style: keyword}
-          - "。困ったらやめられると最初に伝えておく。"
+          - "、と決めておきましょう。困ったらやめられることは、最初に伝えてくださいね。"
         figure:
           asset: figure_playtesting_observe
           alt: "黙って見てみるの説明図"
@@ -80,17 +80,17 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 「左上を見てからSpaceを押した」は観察。「たぶん嫌い」は推測。分けてメモすると、直す理由が分かりやすい。
+        text: "「左上を見てからSpaceを押した」は観察です。「たぶん嫌い」は推測です。分けてメモすると、直す理由が分かりやすくなりますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-3
-        text: 「短い時間に二回押した」は見えたこと。「入口に迷ったかも」は仮説。別々に書いておこう。
+        text: "「短い時間に二回押した」は、ほんとに見た。「入口に迷ったかも」は、ぼくの想像、つまり仮説だね。別々に書いとこう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「黙って見てみる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「黙って見てみる」、ぼくもやってみる。しゃべらないの、大変そう。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -104,27 +104,27 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは星を五つ並べ、Hは変数「案内文」を3秒表示します。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しましょう。一人でのコード確認と、別の人の観察は区別して記録してください。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 実行画面と入力条件を揃え、「最初の操作」「結果」「発言」「作者の推測」の欄を用意しよう。
+        text: "実行画面と入力条件を揃え、「最初の操作」「結果」「発言」「作者の推測」の欄を用意してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: 遊び手がクリックした場所や押したキーを、見えた順に書くね。G以外で星が出ない場合も、そのまま事実として残す。
+        text: "クリックした場所と押したキーを、見えた順に書いたよ。G以外を押して星が出なかったのも、そのまま事実として残しとく。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 星が出たら、五つ見えたか、消えるまで気づいたかを観察しよう。作者の説明を挟んだ場合は、その箇所も書く。
+        text: "星が出たら、五つ見えたか、消えるまでに気づいたかを観察しましょう。作者の説明を挟んだ場合は、その箇所も書いてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 「3秒操作しなかった」と「迷ったように見えた」を分けて読み返すね。理由は次の質問で本人に確かめる。
+        text: "「3秒操作しなかった」と「迷ったように見えた」は、別々に読み返すね。なんで止まったかは、次の質問で本人に聞く！"
         waitFor: advance
     - goto: more
   more:
@@ -138,33 +138,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：たぶん遊ぶ気がない
           B：Spaceを押し、そのあと何もしなかった
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。行動を短く書けば、別の人も同じ改善の案を考えられる。
+        text: "答えはBです。行動を短く書けば、別の人も同じ改善の案を考えられます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 記録や録画を共有する場合は、遊び手に目的と扱いを伝える。必要のない個人情報を集めない。
+        text: "記録や録画を共有する場合は、遊び手に目的と扱いを伝えてください。必要のない個人情報は、集めないでください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 作者が操作を代わると、遊び手が自力でできたかは分からなくなる。助けた場合は条件が変わったと記録する。
+        text: "ぼくが代わりに操作しちゃったら、その子が自分でできたか分かんなくなるよね。助けたときは、条件が変わったって書いとく。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          行動を短く書けば、別の人も同じ改善の案を考えられる。
+          ぼくも動かして確かめるね。
+          やったことを短く書いとく。そしたら、ほかの人にも案を考えてもらえる！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

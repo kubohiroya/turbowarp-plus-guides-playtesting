@@ -64,5 +64,5 @@ strings:
     en: G lines up five stars. H shows the variable "hint" for 3 seconds. Change only the hint to compare, and record what the player really did separately from your own guesses.
 lines:
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view and check where the input goes. Record checking the code by yourself separately from watching someone else.
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは星を五つ並べ、Hは変数「案内文」を3秒表示します。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しましょう。一人でのコード確認と、別の人の観察は区別して記録してください。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. G lines up five stars, and H shows the variable "hint" for 3 seconds. When a player tries it, open the Run view drawer and check where input goes. Please record checking the code by yourself separately from watching someone else.

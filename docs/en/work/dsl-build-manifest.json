@@ -11,10 +11,10 @@
   "artifacts": [
     {
       "filename": "playtesting-question-4.0.sb3",
-      "bytes": 90066,
-      "sha256": "224f9a391dc14eccbdbd3dd45e60dab96c62f64452e4de713507c2ba857aef6a",
+      "bytes": 90390,
+      "sha256": "c83642d1e861ca5640e1d4cf469f02cfa16a8d80fc97aaa0432ff967967ca7c6",
       "source": "docs/en/work/playtesting-question.k4.yml",
-      "sourceSha256": "ef99529ccbe103cf4f2026c395509f51d93e7ff4e6b44a251fc52cf3d41c7fb0",
+      "sourceSha256": "74cad22aa3fef5f2433ebb1dad90dcf9353a49165001e9bc4841fcf4f8a64554",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -28,10 +28,10 @@
     },
     {
       "filename": "playtesting-observe-4.0.sb3",
-      "bytes": 86436,
-      "sha256": "024ca6b1fedcd1e3ce5229335bb4ff9bbbeefe9836d4dbffb74b565dead2f1eb",
+      "bytes": 86810,
+      "sha256": "8d748436ce4acf4b407ae7af0e9ae1187d1ad977b15ce504df5c41812a867d7a",
       "source": "docs/en/work/playtesting-observe.k4.yml",
-      "sourceSha256": "17b7d1bc7f4b0404bb458370b0f1579ac9bb8297272e1a7cc5d5c9fb9c225520",
+      "sourceSha256": "ef986b2b18005e471227c51795064cb4ac319d16c924d23a256ce0b37c8b9ce4",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -45,10 +45,10 @@
     },
     {
       "filename": "playtesting-ask-4.0.sb3",
-      "bytes": 86181,
-      "sha256": "32000474188772350e19673510a90caa37878ae58a851712605fe8d1a8887a45",
+      "bytes": 86449,
+      "sha256": "efe111a5f1d59ff35547d54f2e7c490f15d7bdc34f822c445c5df4cff3dffabd",
       "source": "docs/en/work/playtesting-ask.k4.yml",
-      "sourceSha256": "4f65b8147360767794bc7dc849f6f2cfaca8f60efcc6e7f6043972d732490cc6",
+      "sourceSha256": "ed97d5853e02dfd5a679394977d410bc55c5c65271f7ce6e2b6b3ff5079f0bcd",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -62,10 +62,10 @@
     },
     {
       "filename": "playtesting-change-4.0.sb3",
-      "bytes": 92527,
-      "sha256": "79ddad8a17cd416f4e4460166ead1089c4a6026a8462dbd8ad7000d39a805464",
+      "bytes": 93050,
+      "sha256": "ca00d9d63ba6f98f0c41001d961e0985747bff7661caf73e2820d43baddd35c7",
       "source": "docs/en/work/playtesting-change.k4.yml",
-      "sourceSha256": "e042846c103a336018f3531b933eb9b7e5ba8b4ebafd4f1c3e31f79fc97e6142",
+      "sourceSha256": "bb00a5f29509f22cff7a805f2fd6de63945d17af7eff5d017dd2ba16310974ad",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -79,10 +79,10 @@
     },
     {
       "filename": "playtesting-again-4.0.sb3",
-      "bytes": 89647,
-      "sha256": "8890f1223dfa4ee36ca87569a5e7fcc442ae1e827527357b26ddaf8b0014a003",
+      "bytes": 89940,
+      "sha256": "619a0c752917d7e25acbdae67dcf91181861b6bc3baa47555806c48255198047",
       "source": "docs/en/work/playtesting-again.k4.yml",
-      "sourceSha256": "3a2bd21c43dc6ed01f12c7b57ba5c70cdcf3845078842cb0aa973ff0166a2c46",
+      "sourceSha256": "6a6d0164b763c1a8d126fdbc4585c5339eb142c7ff0d703c64309d29b031132a",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -96,10 +96,10 @@
     },
     {
       "filename": "playtesting-iterate-4.0.sb3",
-      "bytes": 91432,
-      "sha256": "c271ab08a3fa000f7a49ae8f129a04e4263446891fbc51b2a769abcc20f1443d",
+      "bytes": 91821,
+      "sha256": "0c88465c459bd5369d396ebadd80d70ade44dedfa04922a5ca977b3c519c2c76",
       "source": "docs/en/work/playtesting-iterate.k4.yml",
-      "sourceSha256": "6c6bd536485a142b5ee65a142f3b92f9cae7aeea7a9bd56709885b5fd105bdcf",
+      "sourceSha256": "1a6327348d9a61c47f6b57de1d78d824e437509baff283e85a855e1a2869b318",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "playtesting-4.0.sb3",
-      "bytes": 137838,
-      "sha256": "5fd5f9b9f3589256a2fe5a3373c62b0b76288d0d6159acecd06a2c56f44937f4",
+      "bytes": 139744,
+      "sha256": "1faf5aacdf4a130824a463602f92689b99fb7a0261fa4ae7a19513e892cbfddf",
       "source": "docs/en/work/playtesting.k4.yml",
-      "sourceSha256": "6e2a6c30cb03d2fd6cf5abc22760578df5917bc1eac30079e5a720da21c054ff",
+      "sourceSha256": "48278b36b6a5145416c37123c3208801aa2520185fc43e58a8238f4dce791853",
       "sections": 24,
       "speeches": 109,
       "targets": [

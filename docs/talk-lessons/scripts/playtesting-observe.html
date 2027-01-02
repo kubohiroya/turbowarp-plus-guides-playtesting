@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;止まった人を見て「退屈した」と決めつけたら、操作方法を探していただけだった。ぼくもよく、考えごとをしてるだけなのに眠そうって言われる。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;遊んでた子が止まったから「退屈した」って決めつけたら、操作方法を探してただけだった。ぼくもよく、考えごとしてるだけなのに眠そうって言われる。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 観察できたことと、自分の解釈を別の欄へ書きたいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;見た目だけでは分からないものですね。観察できたことと、自分の解釈を、別の欄へ書いてみるのはいかがですか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: そう。何を見て、何を押したかから記録したい。
+<span class="ln" id="L48">48</span>        text: &quot;いいね。まず、何を見て、何を押したか。そこから書く。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,20 +58,20 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 見えた操作・時刻・発言と、作者が考えた理由を分けて記録できます。
+<span class="ln" id="L61">61</span>        text: &quot;では、見えた操作・時刻・発言と、作者が考えた理由を、分けて記録できるようになりましょう。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 止まった！ ぼくが説明する、今すぐGだよ！
+<span class="ln" id="L66">66</span>        text: &quot;あっ、止まった！ 教えたい、教えたい！ Gだよ、今すぐG！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;今回は案内が伝わるかを見るので、まず&quot;
+<span class="ln" id="L72">72</span>          - &quot;教えたくなるお気持ち、とてもよく分かります。でも今回は案内が伝わるかを見るので、まず&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;本人が何をするか待とう&quot;, style: keyword}
-<span class="ln" id="L74">74</span>          - &quot;。困ったらやめられると最初に伝えておく。&quot;
+<span class="ln" id="L74">74</span>          - &quot;、と決めておきましょう。困ったらやめられることは、最初に伝えてくださいね。&quot;
 <span class="ln" id="L75">75</span>        figure:
 <span class="ln" id="L76">76</span>          asset: figure_playtesting_observe
 <span class="ln" id="L77">77</span>          alt: &quot;黙って見てみるの説明図&quot;
@@ -80,17 +80,17 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--feature-2">会話で読む</a><span class="ln" id="L80">80</span>    - Pura.say:
 <span class="ln" id="L81">81</span>        styles: [pura]
 <span class="ln" id="L82">82</span>        anchor: feature-2
-<span class="ln" id="L83">83</span>        text: 「左上を見てからSpaceを押した」は観察。「たぶん嫌い」は推測。分けてメモすると、直す理由が分かりやすい。
+<span class="ln" id="L83">83</span>        text: &quot;「左上を見てからSpaceを押した」は観察です。「たぶん嫌い」は推測です。分けてメモすると、直す理由が分かりやすくなりますよ。&quot;
 <span class="ln" id="L84">84</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--feature-3">会話で読む</a><span class="ln" id="L85">85</span>    - Moko.say:
 <span class="ln" id="L86">86</span>        styles: [moko]
 <span class="ln" id="L87">87</span>        anchor: feature-3
-<span class="ln" id="L88">88</span>        text: 「短い時間に二回押した」は見えたこと。「入口に迷ったかも」は仮説。別々に書いておこう。
+<span class="ln" id="L88">88</span>        text: &quot;「短い時間に二回押した」は、ほんとに見た。「入口に迷ったかも」は、ぼくの想像、つまり仮説だね。別々に書いとこう。&quot;
 <span class="ln" id="L89">89</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--how">会話で読む</a><span class="ln" id="L90">90</span>    - Moko.say:
 <span class="ln" id="L91">91</span>        styles: [moko]
 <span class="ln" id="L92">92</span>        anchor: how
-<span class="ln" id="L93">93</span>        text: 「黙って見てみる」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L93">93</span>        text: &quot;「黙って見てみる」、ぼくもやってみる。しゃべらないの、大変そう。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L94">94</span>        waitFor: advance
 </div><span class="ln" id="L95">95</span>    - goto: practice
 <span class="ln" id="L96">96</span><span id="scene-practice"></span>  practice:
@@ -104,27 +104,27 @@
 <span class="ln" id="L104">104</span>        styles: [pura]
 <span class="ln" id="L105">105</span>        anchor: prepare
 <span class="ln" id="L106">106</span>        point: code.workspace
-<span class="ln" id="L107">107</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。Gは星を五つ並べ、Hは変数「案内文」を3秒表示する。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しよう。一人でのコード確認と、別の人の観察は区別して記録する。
+<span class="ln" id="L107">107</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。Gは星を五つ並べ、Hは変数「案内文」を3秒表示します。遊び手に試してもらう場合は実行画面の引出しを開き、入力する場所を確認しましょう。一人でのコード確認と、別の人の観察は区別して記録してください。&quot;
 <span class="ln" id="L108">108</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--practice-0">会話で読む</a><span class="ln" id="L109">109</span>    - Pura.say:
 <span class="ln" id="L110">110</span>        styles: [pura]
 <span class="ln" id="L111">111</span>        anchor: practice-0
-<span class="ln" id="L112">112</span>        text: 実行画面と入力条件を揃え、「最初の操作」「結果」「発言」「作者の推測」の欄を用意しよう。
+<span class="ln" id="L112">112</span>        text: &quot;実行画面と入力条件を揃え、「最初の操作」「結果」「発言」「作者の推測」の欄を用意してください。&quot;
 <span class="ln" id="L113">113</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--practice-1">会話で読む</a><span class="ln" id="L114">114</span>    - Moko.say:
 <span class="ln" id="L115">115</span>        styles: [moko]
 <span class="ln" id="L116">116</span>        anchor: practice-1
-<span class="ln" id="L117">117</span>        text: 遊び手がクリックした場所や押したキーを、見えた順に書くね。G以外で星が出ない場合も、そのまま事実として残す。
+<span class="ln" id="L117">117</span>        text: &quot;クリックした場所と押したキーを、見えた順に書いたよ。G以外を押して星が出なかったのも、そのまま事実として残しとく。&quot;
 <span class="ln" id="L118">118</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--practice-2">会話で読む</a><span class="ln" id="L119">119</span>    - Pura.say:
 <span class="ln" id="L120">120</span>        styles: [pura]
 <span class="ln" id="L121">121</span>        anchor: practice-2
-<span class="ln" id="L122">122</span>        text: 星が出たら、五つ見えたか、消えるまで気づいたかを観察しよう。作者の説明を挟んだ場合は、その箇所も書く。
+<span class="ln" id="L122">122</span>        text: &quot;星が出たら、五つ見えたか、消えるまでに気づいたかを観察しましょう。作者の説明を挟んだ場合は、その箇所も書いてください。&quot;
 <span class="ln" id="L123">123</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--practice-3">会話で読む</a><span class="ln" id="L124">124</span>    - Moko.say:
 <span class="ln" id="L125">125</span>        styles: [moko]
 <span class="ln" id="L126">126</span>        anchor: practice-3
-<span class="ln" id="L127">127</span>        text: 「3秒操作しなかった」と「迷ったように見えた」を分けて読み返すね。理由は次の質問で本人に確かめる。
+<span class="ln" id="L127">127</span>        text: &quot;「3秒操作しなかった」と「迷ったように見えた」は、別々に読み返すね。なんで止まったかは、次の質問で本人に聞く！&quot;
 <span class="ln" id="L128">128</span>        waitFor: advance
 </div><span class="ln" id="L129">129</span>    - goto: more
 <span class="ln" id="L130">130</span><span id="scene-more"></span>  more:
@@ -138,33 +138,33 @@
 <span class="ln" id="L138">138</span>        styles: [pura]
 <span class="ln" id="L139">139</span>        anchor: question
 <span class="ln" id="L140">140</span>        text: |-
-<span class="ln" id="L141">141</span>          この場面で試すなら、どちら？
+<span class="ln" id="L141">141</span>          この場面で試すなら、どちらでしょうか？
 <span class="ln" id="L142">142</span>          A：たぶん遊ぶ気がない
 <span class="ln" id="L143">143</span>          B：Spaceを押し、そのあと何もしなかった
-<span class="ln" id="L144">144</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L144">144</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L145">145</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--explanation">会話で読む</a><span class="ln" id="L146">146</span>    - Pura.say:
 <span class="ln" id="L147">147</span>        styles: [pura]
 <span class="ln" id="L148">148</span>        anchor: explanation
-<span class="ln" id="L149">149</span>        text: B。行動を短く書けば、別の人も同じ改善の案を考えられる。
+<span class="ln" id="L149">149</span>        text: &quot;答えはBです。行動を短く書けば、別の人も同じ改善の案を考えられます。&quot;
 <span class="ln" id="L150">150</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--caution-0">会話で読む</a><span class="ln" id="L151">151</span>    - Pura.say:
 <span class="ln" id="L152">152</span>        styles: [pura]
 <span class="ln" id="L153">153</span>        anchor: caution-0
-<span class="ln" id="L154">154</span>        text: 記録や録画を共有する場合は、遊び手に目的と扱いを伝える。必要のない個人情報を集めない。
+<span class="ln" id="L154">154</span>        text: &quot;記録や録画を共有する場合は、遊び手に目的と扱いを伝えてください。必要のない個人情報は、集めないでください。&quot;
 <span class="ln" id="L155">155</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--caution-1">会話で読む</a><span class="ln" id="L156">156</span>    - Moko.say:
 <span class="ln" id="L157">157</span>        styles: [moko]
 <span class="ln" id="L158">158</span>        anchor: caution-1
-<span class="ln" id="L159">159</span>        text: 作者が操作を代わると、遊び手が自力でできたかは分からなくなる。助けた場合は条件が変わったと記録する。
+<span class="ln" id="L159">159</span>        text: &quot;ぼくが代わりに操作しちゃったら、その子が自分でできたか分かんなくなるよね。助けたときは、条件が変わったって書いとく。&quot;
 <span class="ln" id="L160">160</span>        waitFor: advance
 </div><span class="ln" id="L161">161</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#playtesting-observe--takeaway">会話で読む</a><span class="ln" id="L162">162</span>    - Moko.say:
 <span class="ln" id="L163">163</span>        styles: [moko]
 <span class="ln" id="L164">164</span>        anchor: takeaway
 <span class="ln" id="L165">165</span>        text: |-
-<span class="ln" id="L166">166</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L167">167</span>          行動を短く書けば、別の人も同じ改善の案を考えられる。
+<span class="ln" id="L166">166</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L167">167</span>          やったことを短く書いとく。そしたら、ほかの人にも案を考えてもらえる！
 <span class="ln" id="L168">168</span>        waitFor: advance
 </div><span class="ln" id="L169">169</span>bubbleStyles:
 <span class="ln" id="L170">170</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
